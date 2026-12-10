@@ -1,0 +1,8 @@
+{
+  "width": 1280, "height": 720, "fps": 25,
+  "scenes": [
+    {"style": "LO38", "duration": 3, "title": "Od obrotu do ruchu", "subtitle": "Mechanizm korbowy"},
+    {"style": "AD01", "duration": 12},
+    {"style": "BR04", "duration": 5, "title": "Trzy elementy", "labels": ["Korba", "Korbowód", "Suwak"]}
+  ]
+}

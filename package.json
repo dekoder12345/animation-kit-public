@@ -1,0 +1,24 @@
+{
+  "name": "animation-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Biblioteka 92 stylów animacji do lokalnego generowania i montażu",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "animation-kit": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "mcp": "node mcp.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node tests/check.mjs",
+    "catalog": "node src/catalog.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.63.0",
+    "esbuild": "0.25.12"
+  }
+}

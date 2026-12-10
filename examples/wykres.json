@@ -1,0 +1,13 @@
+{
+  "style": "CA01",
+  "title": "Produkcja energii",
+  "subtitle": "Przykład · MWh",
+  "duration": 5,
+  "fps": 25,
+  "width": 720,
+  "height": 1280,
+  "labels": ["Styczeń", "Luty", "Marzec", "Kwiecień"],
+  "values": [12, 15, 32, 46],
+  "value": 46,
+  "unit": "MWh"
+}

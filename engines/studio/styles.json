@@ -1,0 +1,191 @@
+[
+  {
+    "id": "cut-paper",
+    "name": "Wycinanka",
+    "description": "Nakładane warstwy papieru, krajobraz i rozwijające się kwiaty.",
+    "use": "Historia, rozwój pomysłu, otwarcie rozdziału.",
+    "direction": "Zmieniaj głębię ruchem planów i podkreślaj skalę poszarpaną krawędzią.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "crosshatch",
+    "name": "Kreskowanie tuszem",
+    "description": "Księżyc z grawerowanym światłocieniem i satelitą na eliptycznej orbicie.",
+    "use": "Astronomia, fizyka i historia odkryć.",
+    "direction": "Utrzymaj pojedynczy akcent na czerni. Buduj półton gęstością kreski.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "riso",
+    "name": "Risograf",
+    "description": "Plakat drukowany przesuniętymi warstwami barw z rastrem i koszem owoców.",
+    "use": "Kultura, rynek i sezonowość.",
+    "direction": "Oddziel tła od figur kolorem farby, pokaż raster przy zbliżeniu.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "sketchbook",
+    "name": "Szkicownik",
+    "description": "Na kartce w spirali pojawia się szkic rośliny z dopiskami.",
+    "use": "Etapy wzrostu i notatki popularnonaukowe.",
+    "direction": "Najpierw kreśl kontur, potem dodawaj wypełnienia i wskazówki.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "math",
+    "name": "Matematyka",
+    "description": "Okrąg jednostkowy, obracający się promień i zmienne rzuty na osie.",
+    "use": "Trygonometria, zależności matematyczne.",
+    "direction": "Wiąż współrzędne i kolorowe odcinki z tą samą wartością kąta.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "pixel",
+    "name": "Pixel art",
+    "description": "Pikselowa rakieta startuje nad nocnym miastem wśród gwiazd.",
+    "use": "Technologia, gry i osiągnięcia.",
+    "direction": "Buduj scenę na stałej siatce i unikaj rozmycia krawędzi.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "isometric",
+    "name": "Izometria",
+    "description": "Moduły architektury wyrastają na przestrzennej makiecie.",
+    "use": "Infrastruktura, urbanistyka, skalowanie.",
+    "direction": "Zachowaj wspólny rzut osi, kierunek światła i kolejność zasłaniania brył.",
+    "tool": "animate",
+    "format": "9:16"
+  },
+  {
+    "id": "graph",
+    "name": "Wykres z licznikiem",
+    "description": "Wykres z punktem biegnącym po danych i aktualizowaną wartością.",
+    "use": "Zmiana w czasie, wyniki badań i metryki.",
+    "direction": "Nie wygładzaj załamań danych. Pokaż jednostkę oraz czytelne wartości graniczne.",
+    "tool": "claude-animation-skills",
+    "format": "9:16"
+  },
+  {
+    "id": "map-route",
+    "name": "Trasa na mapie",
+    "description": "Droga między punktami na schematycznym planie miasta z przestrzenną zabudową.",
+    "use": "Dojazd, przemieszczanie i logistyka.",
+    "direction": "Prowadź widza ciągłym śladem trasy. Ten plan jest poglądowy.",
+    "tool": "claude-animation-skills",
+    "format": "9:16"
+  },
+  {
+    "id": "breakdown",
+    "name": "Rozłożenie na części",
+    "description": "Warstwy telefonu rozsuwają się z jednego obrysu. Podpisy wskazują konkretne części.",
+    "use": "Budowa urządzenia i prezentacja produktu.",
+    "direction": "Przypinaj każdą linię do właściwej powierzchni w trakcie ruchu.",
+    "tool": "claude-animation-skills",
+    "format": "9:16"
+  },
+  {
+    "id": "minimalistic-graphics",
+    "name": "Minimalistyczna kreska",
+    "description": "Jasny punkt przeskakuje po kilku stopniach na czerni.",
+    "use": "Prosty proces, postęp i krótka puenta.",
+    "direction": "Wykorzystaj puste tło i jedną rzecz w ruchu.",
+    "tool": "claude-animation-skills",
+    "format": "9:16"
+  },
+  {
+    "id": "stick-figure",
+    "name": "Rysowane ludziki",
+    "description": "Kilka prostych postaci podskakuje w różnych fazach w otwartym plenerze.",
+    "use": "Objaśnienie zachowania grupy i krótkie historie.",
+    "direction": "Zsynchronizuj odbicie, lot, lądowanie i cień postaci.",
+    "tool": "claude-animation-skills",
+    "format": "9:16"
+  },
+  {
+    "id": "zach-d-films",
+    "name": "Kreskówka przestrzenna",
+    "description": "Stylizowany przekrój planety z tunelem i podróżnikiem. Przestrzenne cieniowanie Canvas.",
+    "use": "Pytania co by było, gdyby i przekroje obiektów.",
+    "direction": "Zmieniaj przekrój wraz z akcją. To ilustracja poglądowa z umowną skalą czasu.",
+    "tool": "claude-animation-skills",
+    "format": "9:16"
+  },
+  {
+    "id": "A01",
+    "name": "Licznik",
+    "description": "Licznik na papierowej etykiecie i parujący kubek.",
+    "use": "Liczba, cena, rekord, wzrost.",
+    "direction": "Prowadź licznik do konkretnej wartości. Wyróżnij jednostkę.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A02",
+    "name": "Wykres liniowy",
+    "description": "Ręcznie stawiana linia i ruchoma etykieta na papierowej siatce.",
+    "use": "Trend, skok, historia ceny.",
+    "direction": "Zachowaj proporcje osi, a etykietę przesuń wraz z punktem.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A03",
+    "name": "Mapa ze strzałkami",
+    "description": "Poglądowe kontynenty, znaczniki dwóch regionów i fizyczna trasa między nimi.",
+    "use": "Łańcuch dostaw i powiązania geograficzne.",
+    "direction": "Dobierz współrzędne do źródeł. Kontury są celowo schematyczne.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A04",
+    "name": "Stos haseł",
+    "description": "Kolejne wydarte paski z hasłami i prostymi strzałkami.",
+    "use": "Przyczyny zjawiska, lista i argumenty.",
+    "direction": "Odsłaniaj po jednej pozycji we wspólnym rytmie.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A05",
+    "name": "Rozdarcie papieru",
+    "description": "Nieregularna krawędź odsłania wynik i jednostkę na kontrastowej warstwie.",
+    "use": "Zaskakująca liczba i zmiana punktu widzenia.",
+    "direction": "Zgraj rozdarty papier z ujawnieniem wyniku.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A06",
+    "name": "Anatomia ceny",
+    "description": "Słupek dzieli się na kolorowe części z opisami i udziałami.",
+    "use": "Budżet, struktura kosztów i skład produktu.",
+    "direction": "Długość każdego segmentu wynika z jego wartości. Udziały są obliczane z sumy.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A07",
+    "name": "Porównanie dwóch obiektów",
+    "description": "Dwa kubki o powierzchni proporcjonalnej do wartości na wspólnej podstawie.",
+    "use": "Zestawienie kosztów, zakresów i wyników.",
+    "direction": "Porównuj tę samą jednostkę i nazwij obie strony.",
+    "tool": "brolle",
+    "format": "16:9"
+  },
+  {
+    "id": "A08",
+    "name": "Tekst kinetyczny",
+    "description": "Kolejne części wypowiedzi wchodzą na ekran, po czym czerwony marker zaznacza puentę.",
+    "use": "Cytat, sprostowanie, wniosek.",
+    "direction": "Podziel tekst na krótkie frazy. Zostaw czas na końcowe słowo.",
+    "tool": "brolle",
+    "format": "16:9"
+  }
+]

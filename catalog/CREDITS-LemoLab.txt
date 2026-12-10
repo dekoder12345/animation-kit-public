@@ -1,0 +1,2334 @@
+Lemo Opuscar   /   66 stylów filmowych
+
+Dema i kadry © LemoLab. Licencja Creative Commons Uznanie autorstwa 4.0 Międzynarodowe (CC BY 4.0).
+Źródło: https://github.com/lemomo-ai/lemo-opuscar
+Licencja: https://creativecommons.org/licenses/by/4.0/
+Oświadczenie autora: https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/README.md#licence
+
+Zmiany w tej galerii: polskie nazwy, zmniejszenie obrazu do 720p, usunięcie dźwięku. Sceny i kadry pochodzą z oryginalnych pokazów LemoLab.
+Sześć nagrań lektorskich (chalkboard, circuit-board, desktop-flythrough, isometric-picture-book, printed-long-take, news-package) jest wyłączonych z licencji autorów i nie są załączone w tych kopiach.
+Materiały innych autorów zachowują własne licencje. Poniżej znajdują się podpisy źródłowe dla każdego filmu. Opisy głosów i dźwięku odnoszą się wyłącznie do oryginałów.
+Przy przekazywaniu klipu dalej dołącz jego podpisy, link do oryginału, licencję i informację o zmianach.
+
+═════════════════════════════════════════════════════════════════
+01. Lemo Opuscar — Newsy z napisami (caption-news)
+LemoLab · The Bee Ledger · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/caption-news.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/caption-news/demo/CREDITS
+
+Caption News — "The Bee Ledger" (蜜蜂账本), library demo
+Every third-party asset in the film, with its source and licence. Full trail (URL, date, seconds used): SOURCES.md / SOURCES.jsonl.
+An unofficial film. The channel "简闻" is fictional; the film is not made by or endorsed by USDA.
+
+DATA
+- "Honey Bee Colonies" (ISSN 2470-993X), released August 3, 2026, USDA National Agricultural Statistics Service (NASS).
+  U.S. federal government work, public domain. https://release.nass.usda.gov/reports/hcny0726.pdf
+  Page 1 shown as a document close-up; every number in the film is from its tables (see FACTS.md).
+- US state outlines: Natural Earth "Admin 1 – States, Provinces" 1:110m, public domain.
+  https://www.naturalearthdata.com/downloads/110m-cultural-vectors/  (projected to Albers, Alaska and Hawaii left out)
+
+FOOTAGE (Wikimedia Commons; cropped, scaled at most 1.5x, colour-graded, captions and graphics added)
+- "Te veel bijen in de Biesbosch door bijenkasten in de Noordwaard - Altena TV" by Altena TV (A-TV), CC BY 3.0
+  https://creativecommons.org/licenses/by/3.0/ · https://commons.wikimedia.org/wiki/File:Te_veel_bijen_in_de_Biesbosch_door_bijenkasten_in_de_Noordwaard_-_Altena_TV.webm
+  Changes: cropped to exclude the station logo; a beekeeper's name and phone number on two hives blurred; desaturated in the split screen.
+- "Apis mellifera flying x40 SlowMotion01" by Phonon.b, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://commons.wikimedia.org/wiki/File:Apis_mellifera_flying_x40_SlowMotion01.webm
+- "Slow Motion Bee Flight - Close-up video of honey bees" by Martin J. Calabrese, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Slow_Motion_Bee_Flight_-_Close-up_video_of_honey_bees.webm
+  Changes: one frame frozen, desaturated and annotated.
+- "Bees flying in HD in slow motion" by Midsummer Bees, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Bees_flying_in_HD_in_slow_motion.webm   (a 40 s segment from 400 s)
+- "People's Garden Apiary and Pollinator Garden" (20130522-NRCS-LSC-0226-v6), USDA, public domain
+  https://commons.wikimedia.org/wiki/File:People%27s_Garden_Apiary_and_Pollinator_Garden_(20130522-NRCS-LSC-0226-v6).webm
+  Shots with burned-in text and the close-ups of a face were not used.
+
+PHOTOGRAPHS (Wikimedia Commons)
+- "Three bee packages for Park" by vastateparksstaff (Virginia State Parks), CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  https://commons.wikimedia.org/wiki/File:Three_bee_packages_for_Park_(16272512611).jpg   Changes: cropped, graded.
+- "Varroa destructor on honeybee host", Eric Erbe and Christopher Pooley, USDA ARS Electron Microscopy Unit, public domain
+  https://commons.wikimedia.org/wiki/File:Varroa_destructor_on_honeybee_host.jpg
+- "Queen Bee" (16545241268), U.S. Geological Survey Bee Inventory and Monitoring Lab, public domain
+  https://commons.wikimedia.org/wiki/File:Queen_Bee_(16545241268).jpg   (the 1920 px Commons thumbnail)
+- "20140225-OC-DK-0002" (bee on an almond blossom, McFarland, California), USDA, public domain
+  https://commons.wikimedia.org/wiki/File:20140225-OC-DK-0002_(12813166013).jpg
+
+SOUND
+- Natural sound: "Рій на землі 02" by Сарапулов, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — the video's own audio (swarm buzz)
+  https://commons.wikimedia.org/wiki/File:%D0%A0%D1%96%D0%B9_%D0%BD%D0%B0_%D0%B7%D0%B5%D0%BC%D0%BB%D1%96_02.webm
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, CC BY 4.0
+- Other instruments: VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner), Versilian Community Sample
+  Library, FreePats (electric bass) — CC0 1.0. Score and foley composed for this film (audio/mix.py, core/audio/sfx.py).
+- Voice: Kokoro TTS (kokoro-onnx, Apache 2.0), voice af_bella.
+
+FONTS (SIL Open Font License 1.1, subsets in fonts/ with the licence texts)
+- Noto Sans SC (Google), weights 500 and 900.
+- Inter Tight (Rasmus Andersson), weights 500, 800 and 600 italic.
+
+═════════════════════════════════════════════════════════════════
+02. Lemo Opuscar — Kronika filmowa lat 20. (newsreel)
+LemoLab · Knock-Knee Alert · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/newsreel.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/newsreel/demo/CREDITS
+
+1920s Newsreel — "Knock-Knee Alert" (library demo)
+Every third-party asset in the film, with its source and licence. An unofficial film made from real
+archive material; no newsreel company, studio or brand is imitated ("THE SPOTLIGHT NEWS" is invented).
+
+ARCHIVE FILM (U.S. National Archives, Ford Motor Company Film Collection; Internet Archive FedFlix copies,
+720x480 transfers; graded, cropped to 1.37, upscaled 2.31x with hqdn3d -> lanczos -> unsharp, film grain added)
+Rights: Ford Motor Company transferred all rights to the National Archives on 28 Nov 1962; NARA (Prologue,
+Winter 2014): "these films are now owned by the American people and are copyright- and royalty-free".
+- FC-4158 "Second Annual Picnic and Outing Given by Employees of Ford Motor Company" (1924)
+  https://archive.org/details/fc-fc-4158  — pavilion dancing, tap dancing, kids doing the Charleston
+- FC-2275(a) "Small Orchestra Playing" (1926)  https://archive.org/details/fc-fc-2275a-b
+- FC-2307(a) "Man Dancing" (1925)  https://archive.org/details/fc-fc-2307a-b
+- FC-2292(c) "Dancing at Botsford Inn" (1927)  https://archive.org/details/fc-fc-2292a-c
+
+PRINT (all US publications before 1931: public domain in the US)
+- The Austin Statesman, Friday, March 5, 1926, page 6 (top fold only), scan on Wikimedia Commons (PD-US-expired)
+  https://commons.wikimedia.org/wiki/File:Austin_American_Statesman_1926-03-05_(page_6).jpg
+- Photoplay, October 1925, "Bessie Love – Charleston step 1–9", nine photographs on Wikimedia Commons (PD-US-expired)
+  https://commons.wikimedia.org/wiki/File:Photoplay_1925-10_-_Bessie_Love_-_Charleston_step_1.jpg (… step_9.jpg)
+- "Good Morning": After a Sleep of Twenty-five Years, Old-fashioned Dancing is Being Revived by Mr. and Mrs.
+  Henry Ford, Dearborn Publishing Company, 1926 — title page and page 30; scan: Internet Archive
+  https://archive.org/details/goodmorning0000unse
+  Changes to all print: converted to greyscale, levels; pencil marks added on screen are the film's own.
+
+RECORDING
+- "Charleston" (James P. Johnson / Cecil Mack, 1923), Golden Gate Orchestra [California Ramblers],
+  Edison Diamond Disc 51542, matrix 10292, recorded 2 April 1925; transfer: UC Santa Barbara Library,
+  https://archive.org/details/edison-51542_01_10292
+  Public domain in the US: the composition (1923) since 2019; the sound recording (published 1925) since
+  1 January 2026 under the Music Modernization Act (pre-1947 recordings: 100 years after publication).
+  Used: the last ~12.9 s (last chorus and ending), sped up 1.06% to sit on the film's 200 BPM grid.
+
+MAP
+- Natural Earth, 1:110m admin-1 states and provinces (public domain), https://www.naturalearthdata.com
+  Projected (Albers) and drawn in code.
+
+FONTS (SIL Open Font License 1.1; licence texts in fonts/)
+- Limelight (Nicole Fally / Sorkin Type), Oswald (Vernon Adams et al.), Noto Sans SC and Noto Serif SC (Adobe / Google).
+
+VOICE
+- Kokoro-82M (kokoro-onnx, Apache 2.0), a blend of the voices am_liam (0.6) and bm_george (0.4).
+
+MUSIC AND SOUND
+- Original score and foley written for this film (core/audio/sampler.py, pluck.py, sfx.py).
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian
+  Studios), Versilian Community Sample Library (Versilian Studios). Banjo: physical model (core/audio/pluck.py).
+
+═════════════════════════════════════════════════════════════════
+03. Lemo Opuscar — Odliczanie na dzielonym ekranie (countdown)
+LemoLab · Counting Itself Down · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/countdown.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/countdown/demo/CREDITS
+
+Live Countdown Split-screen — "Counting Itself Down" / 自己倒数 (library demo)
+Every third-party asset in the film, with its source and licence. Per-second usage is in SOURCES.md.
+
+This is an unofficial film made from NASA's own launch-day material. NASA did not make, review or endorse it.
+No NASA insignia is used as a graphic; NASA marks appear only where they are painted on the real rocket or
+printed on the real fact sheet. NASA media guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+FOOTAGE (NASA, U.S. federal government works, public domain in the United States; excerpts only, graded,
+cropped to avoid on-screen bugs and camera IDs, re-timed only where noted)
+- "Artemis II Live Launch Coverage - 4K", NASA/Jori Kates and Ryan Darden, 2026-04-01
+  https://images.nasa.gov/details/KSC-20260401-VP-JCR01-0001-Artemis_II_Live_Launch_Coverage_4K-M19183
+  Picture (CAM 1, tracking camera) and the broadcast audio: launch commentary and loop call-outs, used throughout.
+- "Artemis II Launch - Firing Room 1, LCC", NASA/Glenn Benson, 2026-04-01
+  https://images.nasa.gov/details/KSC-20260401-MH-GEB01-0002-Artemis_II_Launch_Firing_Room_1_LCC_Rover-M19183
+  CAM 2. Edited footage without a clock: shown as "same window", not frame-synced.
+- "Artemis II Live Launch Coverage - SLS Launch Vehicle Camera, Switched Feed", NASA, 2026-04-01
+  https://images.nasa.gov/details/KSC-20260401-MH-AJN01-0001-Artemis_II_Launch_ISO_SLS_Launch_Vehicle_Camera_Switched_Feed_720p
+  CAM 3. Synced by its burned-in timer; the timer was blurred out (delogo) after syncing.
+- "Orion Camera View of Artemis II Liftoff", NASA (JSC), 2026-04-01
+  https://images.nasa.gov/details/art002m1200912222_Liftoff_1
+  CAM 4. Rotated 90 degrees.
+- "Artemis II Live Launch Coverage - UAS / Drone", NASA/Juan Busto, 2026-04-01
+  https://images.nasa.gov/details/KSC-20260401-MH-JMB01-0001-Artemis_II_Launch_UAS_4K-M19183
+  CAM 5.
+- "Artemis II Launch From Banana Creek", NASA/Cory S Huston (catalogue date 2026-03-20; the clip is the 2026-04-01 launch)
+  https://images.nasa.gov/details/KSC-20260401-MH-CSH01-0002-Artemis_II_Launch_Banana_Creek-M19183.mp4
+  CAM 6. The clip's opening slate (with NASA insignia) is not used.
+- "Artemis II Launch from OSB II Balcony - Slo Mo", NASA/Brandon Hancock, 2026-04-01
+  https://images.nasa.gov/details/KSC-04012026-C4829
+  CAM 7. Slowed 2.5x in the source; played back at real-time speed (setpts/2.5).
+
+PHOTOGRAPH AND DOCUMENT (NASA, public domain)
+- "Artemis II Launch Crew Walkout", NASA/John Kraus, 2026-04-01 — https://images.nasa.gov/details/NHQ20260401_admin_0004
+  Cropped, graded.
+- Artemis II one-pager, NASA fact sheet AIIFS-08.27.25, page 1, via Wikimedia Commons (PD-USGov-NASA)
+  https://commons.wikimedia.org/wiki/File:Artemis_II_One_pager_082725_508_(1974822455374).pdf
+  Shown as a document close-up (rows "10 DAY TEST FLIGHT", "2 EARTH ORBITS"); the page's logos are outside the window.
+
+FONTS (SIL Open Font License 1.1; texts in fonts/; fetched by tools/fetch_fonts.py from Google Fonts)
+- Barlow and Barlow Condensed, Jeremy Tribby
+- IBM Plex Mono, IBM
+- Noto Sans SC, Adobe / Google (subset to the film's characters)
+
+VOICE
+- Narrator (two lines): Kokoro-82M text-to-speech (Apache-2.0), voice bf_emma, run offline with kokoro-onnx (MIT).
+  Every other voice in the film is NASA's broadcast audio.
+- Speech checks and word timings: faster-whisper (MIT).
+
+MUSIC AND SOUND
+- Original score and procedural sound design written for this film (audio/mix.py).
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  (timpani, gran cassa, bass drum, toms, snare, hi-hat, crash, tuba, trombone, horn, tubular bells, glockenspiel, contrabass pizzicato)
+
+TOOLS
+- Rendering: headless Chromium (Playwright); ffmpeg.
+
+FACTS
+- Every claim on screen and in the voice is sourced in FACTS.md.
+
+═════════════════════════════════════════════════════════════════
+04. Lemo Opuscar — Symfonia miasta (timelapse) (city-symphony)
+LemoLab · One Day in New York · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/city-symphony.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/city-symphony/demo/CREDITS
+
+Time-lapse Symphony — "One Day in New York" (library demo)
+Every third-party asset in the film, with its source and licence. Full per-second usage: SOURCES.md / SOURCES.jsonl.
+Unofficial film; no person, institution or rights holder named here endorses it.
+
+FOOTAGE · CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/) and CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+All of it was cut, retimed (sped up with frame blending, speed-ramped, slowed with frame interpolation), cropped,
+reframed in grids and split screens, and colour-graded with grain and a 1.85:1 matte. No sound from it is used.
+Only files whose licence has been checked: a passed review on Wikimedia Commons (VimeoReview / LicenseReview /
+Flickrreview), or the author's own source page still showing the licence.
+- "New York in Motion" by Scott Herder (2018), CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:New_York_in_Motion.webm  (from https://vimeo.com/272678388; VimeoReview passed)
+  Changes: every shot scaled 1.18× from the centre so the author's corner logo is out of frame; title, kaleidoscope,
+  whip transitions and end card not used.
+- "Time-lapse of New York City skyline July 2023" by David Schwab, CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Time-lapse_of_New_York_City_skyline_July_2023.webm
+  (1080p transcode; from YouTube "New York City Skyline Timelapse 4K", RwKjos0lwi8, which still shows CC BY)
+- "Empty New York city" by Longfellow Films (2020), CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Empty_New_York_city.webm  (from https://vimeo.com/408504731; VimeoReview passed)
+  Changes: downscaled from 4K and cropped so the "© Longfellow Films" corner mark is out of frame.
+- "DIS:CONNECTED - NYC DURING COVID-19" by Joe Cavallini (2020), CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:DIS-CONNECTED_-_NYC_DURING_COVID-19.webm  (from https://vimeo.com/421319675;
+  VimeoReview passed). Burnt-in subtitle and end credits not used.
+- "Aerial Footage - People's Climate March" by 350.org (2014), CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Aerial_Footage_-_People%27s_Climate_March.webm  (from https://vimeo.com/107517186;
+  LicenseReview passed)
+- "Earth Hour Set At Times Square" by Branded Cities (2019), CC BY 3.0
+  https://commons.wikimedia.org/wiki/File:Earth_Hour_Set_At_Times_Square.webm  (from https://vimeo.com/327177357;
+  VimeoReview passed). Only the night view from above (84.25–85.75 s); the watermarked tail is not used.
+- "42nd Time Lapse" by Steven Kelley (2012), CC BY 2.0
+  https://www.flickr.com/photos/yukonblizzard/6817133180/  (also on Commons as "Time-lapse looking down on 42nd and 7th
+  in Times Square", Flickrreview passed; the 720p Flickr stream is used)
+- "steel beams | N over the Manhattan Bridge" by Jason Eppink (2012), CC BY 2.0
+  https://www.flickr.com/photos/jasoneppink/6655180315  via
+  https://commons.wikimedia.org/wiki/File:Manhattan_Bridge_N_train_vc.ogv  (Flickrreview passed)
+- "5 seconds of Times Square" by Sunny Ripert (2010), CC BY 2.0
+  https://www.flickr.com/photos/sunfox/5251933908/  (author's own Flickr page, still CC BY 2.0)
+
+ARCHIVE FILM · public domain
+- "New Brooklyn to New York via Brooklyn Bridge, no. 2" (Edison, copyright 1899; camera credited to James H. White),
+  Library of Congress, Motion Picture, Broadcasting and Recorded Sound Division, digital ID ntscrm.00045645,
+  via https://commons.wikimedia.org/wiki/File:New_Brooklyn_to_New_York_via_Brooklyn_Bridge,_no._2_(1899).webm
+  Public domain: published in the US before 1931. Changes: excerpt 23.4–26.4 s, slowed to 0.75× with frame crossfades,
+  light denoise and sharpening, centre-cropped to a half-frame panel. Not restored, not colourised.
+
+FOOTAGE · public domain
+- "Parade of Ships B-Roll - Fleet Week NYC 2016", U.S. Marine Corps, DVIDS https://www.dvidshub.net/video/465706/parade-ships-b-roll
+  via https://commons.wikimedia.org/wiki/File:Parade_of_Ships_B-Roll_-_Fleet_Week_NYC_2016.webm  (PD-USMC: work of the
+  U.S. federal government; LicenseReview passed). Downloaded excerpt 100–200 s; used: Lower Manhattan and the Empire State
+  Building seen from the water.
+
+PHOTOGRAPHS · public domain
+- "ISS-47 New York City at night" (ISS047), NASA, photographed by astronaut Tim Kopra. Public domain (NASA).
+  https://commons.wikimedia.org/wiki/File:ISS-47_New_York_City_at_night.jpg
+- Carol M. Highsmith Archive, Library of Congress (dedicated to the public domain by the photographer):
+  "Concourse clock at Grand Central Station, New York, New York" (LCCN2011634940)
+  "Interior, Grand Central Station, New York, New York" (LCCN2010630085)
+  "Times Square, New York, New York" (LCCN2011635107)
+  "Times Square, which is actually triangular, in New York, New York" (LCCN2011632416)
+  via Wikimedia Commons (pages listed in SOURCES.md). Changes: cropped to 16:9, slow pushes, colour-graded.
+
+TEXT · public domain
+- Walt Whitman, "Crossing Brooklyn Ferry", Leaves of Grass (Boston: Thayer and Eldridge, 1860), p. 380, section 6.
+  Scan: University of California Libraries / Internet Archive (NOT_IN_COPYRIGHT)
+  https://archive.org/details/whitleavesofgrass00whitrich/page/380
+  Chinese translation of the quoted line: our own.
+
+DATA (facts, not licensed material; see FACTS.md)
+- U.S. Census Bureau, 2020 Census (QuickFacts, New York city, New York).
+- NYC Department of Transportation, Brooklyn Bridge page (2024 daily averages).
+- Times Square Alliance, market research page (2024 daily pedestrians).
+
+MUSIC
+- Original score (tools/music.py), played with sampled instruments, CC0 1.0:
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — organ, organ pedal, strings, winds, horn, percussion;
+  Versilian Community Sample Library (Versilian Studios) — glockenspiel, bowed vibraphone, concert bass drum, cymbal.
+
+FONTS · SIL Open Font License 1.1 (fonts/OFL-*.txt)
+- Michroma (Vernon Adams), Noto Sans SC (Adobe / Google).
+
+Library demo sign-off on the end card: "LemoLab × Claude Opus 5.5" (library demos only).
+
+═════════════════════════════════════════════════════════════════
+05. Lemo Opuscar — Śledztwo wizualne (visual-investigation)
+LemoLab · The Hindenburg: Four Minutes, 32 Seconds · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/visual-investigation.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/visual-investigation/demo/CREDITS
+
+Visual Investigation — "The Hindenburg: Four Minutes, 32 Seconds" (library demo; an unofficial film)
+Every third-party asset in the film, with its source and licence. All archival material is in the public domain;
+no CC BY material is used. build.sh downloads each file again into raw/ (SOURCES.jsonl keeps the licence trail).
+
+MOVING IMAGE AND ARCHIVAL SOUND
+- "Special Release - Zeppelin Explodes Scores Dead", Universal Newsreel, 1937-05-10. Universal Newsreels collection,
+  donated to the U.S. National Archives and placed in the public domain; Internet Archive copy:
+  https://archive.org/details/1937-05-10_Special_Release_Zeppelin_Explodes
+  Used: the flight over New York, the approach, the fire shot, three frozen frames; two short pieces of the original
+  narration (src 78.10–81.56 s and 40.38–44.72 s), band-passed. The release's own title cards are not used.
+  Changes: deinterlaced, black borders cropped, deblocked, upscaled 1.6× (lanczos), lightly sharpened, greyscale, grain.
+
+PHOTOGRAPHS (public domain, U.S. federal government works)
+- "Hindenburg burning, 1937", Gus Pasquarella, U.S. Navy, NAS Lakehurst, 1937-05-06.
+  https://commons.wikimedia.org/wiki/File:Hindenburg_burning,_1937.jpg
+- NH 57973 "Airship HINDENBURG Disaster, 6 May 1937", U.S. Navy / Naval History and Heritage Command.
+  https://commons.wikimedia.org/wiki/File:NH_57973_Airship_HINDENBURG_Disaster,_6_May_1937.png
+- "German airship 'Hindenburg' at Lakehurst, New Jersey", U.S. Navy; U.S. National Archives NAID 518856.
+  https://commons.wikimedia.org/wiki/File:German_airship_%22Hindenburg%22_at_Lakehurst,_New_Jersey._-_NARA_-_518856.jpg
+  Changes: only the bow and the mooring mast are shown (cropped); greyscale grade and grain on all three.
+
+DOCUMENTS
+- FBI file "Hindenburg", part 1 (1937), pages 13 and 39, Federal Bureau of Investigation (public domain);
+  Internet Archive copy: https://archive.org/details/HindenburgFBI
+- U.S. Department of Commerce, "Report of Airship 'Hindenburg' Accident Investigation", Air Commerce Bulletin
+  vol. 9 no. 2, 1937-08-15 (public domain). Quoted and re-typeset from the transcription at
+  https://www.airships.net/?p=2041 ; the radiograms on screen are typeset from this text, not scans.
+
+MAP
+- U.S. Geological Survey, Lakehurst, NJ 1:24,000 quadrangle, 1947 (public domain), via The National Map:
+  https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/NJ/24000/NJ_Lakehurst_254519_1947_24000_geo.pdf
+  Changes: cropped to the Naval Air Station, greyscale, inverted.
+
+The plan, the side schematic, the wind chart, the dot matrix and every label are drawn in code.
+No image is generated; nothing is coloured or restored.
+
+FONTS (SIL Open Font License 1.1; subsets from Google Fonts, fetched by tools/fonts.py)
+- Noto Sans SC, Noto Serif SC (Google / Adobe)
+- IBM Plex Mono (IBM)
+- Source Serif 4 (Adobe)
+
+VOICE
+- Narration: Kokoro-82M text-to-speech (Apache-2.0), voice am_michael, run offline with kokoro-onnx (MIT).
+- Speech check: faster-whisper (MIT).
+
+MUSIC AND SOUND
+- Original score and procedural sound design written for this film (audio/mix.py).
+- Samples (CC0 1.0): VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios)
+  (cellos, violas, violins, contrabass, harp, timpani, gran cassa, suspended cymbal, woodblock, glockenspiel, vibraphone).
+
+═════════════════════════════════════════════════════════════════
+06. Lemo Opuscar — Montaż konstruktywistyczny (kino-montage)
+LemoLab · 410 Days · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/kino-montage.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/kino-montage/demo/CREDITS
+
+Constructivist Montage — "410 Days" (library demo)
+Every third-party asset in the film, with its source and licence. Download links and the seconds used: SOURCES.md / SOURCES.jsonl.
+An unofficial film made from public archives; it is not affiliated with or endorsed by the Empire State Building or any company named here.
+
+MOVING IMAGE
+- "Empires of Steel: The Story of a Supreme Achievement in Steel Construction" (1930–31), presented by the American Bridge
+  Company (subsidiary of the United States Steel Corporation), a Pathescope Production. Silent, black and white.
+  Public domain in the United States: published 1930–31 with no copyright notice on its title, credit or end cards;
+  Internet Archive marks it Public Domain Mark 1.0; listed as a 1930 film by the Harvard Business School Baker Library
+  U.S. Steel exhibit (https://www.library.hbs.edu/special-collections-and-archives/exhibits/us-steel/films-tv).
+  https://archive.org/details/EmpiresOfSteel  (16 mm transfer, end card "Source: Margaret P. Pierson")
+  Changes: excerpts only, gate edge cropped, denoised, scaled (lanczos, at most 2.5x of the source on screen), graded to
+  the ink / paper duotone; the film's own title, credit and end cards and its intertitles are not shown.
+
+PHOTOGRAPHS (Lewis Hine, 1930–31; graded to the duotone, cut out with u2net_human_seg and a paper border)
+- "Photograph of a Workman on the Framework of the Empire State Building", Lewis Hine. U.S. National Archives,
+  NAID 518290 (Records of the Work Projects Administration, RG 69). Public domain.
+  https://commons.wikimedia.org/wiki/File:Photograph_of_a_Workman_on_the_Framework_of_the_Empire_State_Building_-_NARA_-_518290.jpg
+- "Icarus, Empire State Building", Lewis Hine, 1930. The Metropolitan Museum of Art, released under CC0 1.0
+  (https://creativecommons.org/publicdomain/zero/1.0/) through the Met's Open Access donation to Wikimedia Commons.
+  https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg
+- "Empire State Building", Lewis Hine, 1930s. The Metropolitan Museum of Art, CC0 1.0 (as above).
+  https://commons.wikimedia.org/wiki/File:Empire_State_Building_MET_DP106404.jpg
+
+DOCUMENT
+- "What Everybody Wants to Know About Empire State: Facts and Figures About the World's Greatest Structure",
+  Empire State, Inc., 1931 (catalogued "[1930?]"). Columbia University Libraries, Durst Old York Library:
+  "Digital version available with no restrictions". Public domain (US publication with no copyright notice).
+  https://archive.org/details/ldpd_11290475_000
+  Used: the statistics page (two sentences marked in red), the four scale outlines of its height comparison (lifted
+  off the page and stood on one ground line), the map, the heading "The Men Who Did the Job", a strip of the chronology.
+
+SOUND
+- "WWS Rivetingmachine" by Work With Sounds / Konrad Gutkowski, licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). https://commons.wikimedia.org/wiki/File:WWS_Rivetingmachine.ogg
+  Changes: short slices, levelled.
+- "Steam Whistle at Georgia Tech" by Zeroping, CC0 1.0. https://commons.wikimedia.org/wiki/File:Steam_Whistle_at_Georgia_Tech.ogg
+- "Construction" by Dsw4, public domain. https://commons.wikimedia.org/wiki/File:Construction.ogg (ambience bed)
+
+MUSIC
+- Original score written for this film (audio/mix.py).
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios).
+
+VOICE
+- Narration: Kokoro-82M text-to-speech (Apache-2.0), voice am_michael, run offline with kokoro-onnx (MIT).
+- Speech check: faster-whisper (MIT).
+
+FONTS (SIL Open Font License 1.1; texts in fonts/; from github.com/google/fonts, fetched by tools/fonts.py)
+- Noto Sans SC, Adobe / Google (subset)
+- Oswald, The Oswald Project Authors
+- Space Mono, The Space Mono Project Authors
+
+TOOLS
+- Cut-outs: U²-Net human segmentation (u2net_human_seg, Apache-2.0; ONNX from https://github.com/danielgatis/rembg/releases),
+  run through onnxruntime (MIT).
+- Rendering: headless Chromium (Playwright); ffmpeg.
+
+FACTS
+- Every fact on screen and in the voice-over is sourced in FACTS.md (claim, URL, quoted wording).
+
+═════════════════════════════════════════════════════════════════
+07. Lemo Opuscar — Analiza sportowa (telestrator) (telestrator)
+LemoLab · Freeze Frame · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/telestrator.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/telestrator/demo/CREDITS
+
+定格 Freeze Frame — Sports Telestrator · 体育战术板 (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+An unofficial fan analysis of a real match: Beşiktaş 3–3 Fenerbahçe, Süper Lig, Vodafone Park, Istanbul,
+25 February 2019 — Fenerbahçe's three second-half goals (55′ Zajc, 61′ Sadık Çiftpınar, 67′ Hasan Ali Kaldırım).
+Made from openly licensed footage and photos; no AI-generated images, no stock footage. Every line, ring, label,
+the shot map and the show packaging ("定格 FREEZE FRAME" is a fictional show) are drawn in code (index.html).
+beIN SPORTS did not make or endorse this film. Sources accessed 2026-10-18 and 2026-10-21; full records in
+SOURCES.md / SOURCES.jsonl; licence check in SOURCES.md ("许可核实") and tools/license-evidence.json.
+The first five lines below are also burned into the end card.
+
+FOOTAGE (CC BY 3.0) — both from the same release by the broadcaster's own verified YouTube channel
+- "Beşiktaş 3 - 3 Fenerbahçe | Maç Özeti | 2018/19" by beIN SPORTS Türkiye (YouTube, @beINSPORTSTürkiye),
+  published 24 July 2019 under the YouTube Creative Commons Attribution licence (CC BY 3.0,
+  https://creativecommons.org/licenses/by/3.0/). https://www.youtube.com/watch?v=sYfsd9Hv7hc
+  Used: the 55′ and 61′ goals (main camera and high reverse replay), 110–148 s, and match sound.
+- "Kaldırım scored the goal for a 3-3 draw (Beşiktaş-Fenerbahçe Derby - February 2019)" by beIN SPORTS Türkiye,
+  a 14 s cut of the video above, via Wikimedia Commons, licensed under CC BY 3.0.
+  https://commons.wikimedia.org/wiki/File:Kald%C4%B1r%C4%B1m_scored_the_goal_for_a_3-3_draw_(Be%C5%9Fikta%C5%9F-Fenerbah%C3%A7e_Derby_-_February_2019).webm
+  Changes (both): cut and re-ordered, reversed, slowed and frozen, shown side by side, one frame flattened into
+  a top-down pitch by a perspective transform, upscaled 1.5×, deblocked and colour-graded, tactical graphics and
+  show packaging overlaid (the corner bug and score bar sit over the broadcaster's logo and URL), original
+  commentary and crowd sound edited into the mix. On-screen Turkish commentary transcript by the film's author.
+
+PHOTOS
+- "Hasan Ali Kaldırım 2013 1.jpg" by Thomas Rodenbücher, via Wikimedia Commons, licensed under CC BY 2.0
+  (https://creativecommons.org/licenses/by/2.0/). https://commons.wikimedia.org/wiki/File:Hasan_Ali_Kald%C4%B1r%C4%B1m_2013_1.jpg
+  Changes: cropped and placed in a polaroid frame.
+- "Vodafone Park, Istanbul (from outside).jpg" by Olos88, via Wikimedia Commons, CC0.
+  https://commons.wikimedia.org/wiki/File:Vodafone_Park,_Istanbul_(from_outside).jpg — cropped to 16:9, darkened.
+
+MUSIC & SOUND (original score in tools/mix.py, sampled instruments through core/audio/sampler.py)
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/)
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios),
+  Versilian Community Sample Library (Versilian Studios) — electric bass, trumpet and trombone staccato, timpani,
+  horn, cellos, glockenspiel
+- Sound effects (marker squeak, shutter, thump, pen, whoosh, stopwatch, tape rewind): synthesised in tools/mix.py
+  with core/audio/sfx.py
+
+VOICE
+- Kokoro-82M (hexgrad), voice bm_george, Apache License 2.0; run locally via kokoro-onnx (MIT) through core/tts/tts.py.
+  Speech check: faster-whisper base.en (MIT; OpenAI Whisper weights, MIT).
+
+FACTS
+- Score, date, venue, goal times and how each goal was scored: beIN SPORTS Türkiye (video description and
+  beinsports.com.tr match report), Habertürk, Hürriyet Daily News, beIN Sports — quoted in FACTS.md.
+- Timings (0.84 s, ≈0.9 s) counted frame by frame at 25 fps; shot distances (≈9, ≈8, ≈27 m) measured from each
+  shot's own frame with a perspective transform fitted to the pitch markings (tools/homography.py).
+
+FONTS (SIL Open Font License 1.1; tools/fonts.py subsets each face from Google Fonts with &text=)
+- Noto Sans SC — Google / Adobe · Barlow Condensed — The Barlow Project Authors · IBM Plex Mono — IBM
+
+═════════════════════════════════════════════════════════════════
+08. Lemo Opuscar — Materiał do wiadomości TV (news-package)
+LemoLab · The Week in AI · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/news-package.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/news-package/demo/CREDITS
+
+Broadcast News Package (电视新闻包装) — library demo
+本周 AI 四件事 · The Week in AI — LEMO AI NEWS, week 42 (12–18 Oct 2026)
+LemoLab × Claude Opus 5.5
+An unofficial film. LEMO AI NEWS is LemoLab's own channel brand; no company in the news made or endorsed it.
+
+News sources (per fact, with quoted wording: FACTS.md)
+- Google: Gemini API changelog and latest-model page (ai.google.dev); blog.google "Gemini 4 Argon" (30 Sep 2026)
+- Korea Exchange KOSPI daily closes, retrieved via Naver Finance (data/kospi_daily.csv)
+- The Korea Herald (15 Oct 2026); The Korea Times (16 Oct 2026); Bloomberg (15 Oct 2026, headline and summary)
+- Euronews, Luca Bertuzzi (14 Oct 2026) — only for the requests sent to OpenAI and Anthropic
+- Meta AI research blog "Muse Spark Open" (15 Oct 2026)
+- European Commission Press Corner, speech by Executive Vice-President Henna Virkkunen, International AI Summit, Dublin (14 Oct 2026)
+
+Data
+- KOSPI daily closing prices 15 Sep – 15 Oct 2026: Korea Exchange index data as served by Naver Finance's chart API
+  (api.stock.naver.com/chart/domestic/index/KOSPI); raw responses kept in data/. Facts, not a creative work.
+
+Map data
+- Natural Earth 1:50m Admin 0 countries — public domain (naturalearthdata.com), via world-atlas 2.0.2 (ISC licence,
+  https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json). Only the 27 EU member states are drawn as
+  separate shapes; all other land is merged into one shape with no borders inside it (tools/prep.py).
+
+Music samples
+- VS Chamber Orchestra: Community Edition, Versilian Studios / Sam Gossner — CC0 1.0 (github.com/sgossner/VSCO-2-CE)
+- Versilian Community Sample Library, Versilian Studios — CC0 1.0 (github.com/sgossner/VCSL)
+  Score composed for this film; sound effects synthesised in code (core/audio/sfx.py).
+
+Voice
+- Chinese narration generated with Doubao TTS 2.0 (Volcengine seed-tts-2.0), voice 解说小明 2.0
+  (zh_male_jieshuoxiaoming_uranus_bigtts), via tools/tts_doubao.py. Subject to Volcengine's service terms.
+  The library's free default voice is Kokoro (core/tts/tts.py, Apache 2.0).
+
+Fonts (SIL Open Font License 1.1, subsets from Google Fonts)
+- Noto Sans SC (Google); Barlow Condensed (Jeremy Tribby); IBM Plex Mono (IBM)
+
+Images
+- Two illustrative background plates (data-centre aisle, silicon wafer): AI-generated with the Codex CLI image tool
+  (image_gen) from the prompts in tools/gen_plates.sh; committed as assets/plates/plate_datacenter.jpg and
+  assets/plates/plate_wafer.jpg. They are illustrations, not news pictures: they show no real place, event,
+  person, text or logo, and carry an "ILLUSTRATION / 示意 · AI 生成画面" tag whenever they are on screen.
+- Charts, maps, documents, the quote card, the spec card and the LEMO plate are drawn in code. No third-party logos;
+  company names are set in type.
+
+═════════════════════════════════════════════════════════════════
+09. Lemo Opuscar — Odprawa satelitarna (satellite-briefing)
+LemoLab · The Map Still Says Sea · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/satellite-briefing.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/satellite-briefing/demo/CREDITS
+
+The Map Still Says Sea (地图上还写着海) — Satellite Briefing (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+No AI-generated images, no stock footage, no Google/Bing/Esri/Mapbox basemaps. Every pixel of ground is a
+public-domain satellite image; every line is drawn in code. Exact download URLs (one per request, with the
+access date) are logged in assets/raw/manifest.jsonl; the Landsat scene IDs behind every plate and pixel are
+in assets/plates/plates.json and assets/raw/landsat/<plate>.npz (key "src").
+
+IMAGERY (burned-in credit, bottom right, whole film: "影像 Landsat · USGS/NASA  Blue Marble · NASA")
+- Landsat 2 MSS (1977), Landsat 4/5 TM (1989, 2001, 2009), Landsat 7 ETM+ (2000), Landsat 8/9 OLI (2014, 2025):
+  U.S. Geological Survey / NASA, Collection 2 Level-1 (MSS) and Level-2 surface reflectance (TM/ETM+/OLI).
+  Public domain ("federally created data and therefore reside in the public domain", USGS data citation page).
+  Credit: "Landsat imagery courtesy of the U.S. Geological Survey."
+  Accessed 2026-10-15 through the Microsoft Planetary Computer STAC + data API
+  (https://planetarycomputer.microsoft.com, collections landsat-c2-l1 and landsat-c2-l2), which reprojects
+  each scene to a lon/lat box; the scenes were composited, colour-normalised and graded by tools/ in this folder.
+- NASA Blue Marble: Next Generation (globe and Central Asia), via NASA GIBS WMS
+  (https://gibs.earthdata.nasa.gov, layer BlueMarble_NextGeneration). NASA imagery, free to reuse with credit.
+  "We acknowledge the use of imagery provided by services from NASA's Global Imagery Browse Services (GIBS),
+  part of NASA's Earth Science Data and Information System (ESDIS)."
+- Modifications: reprojection, mosaicking, per-scene gain matching, MSS scan-line dropout repair, grading to
+  grey, water masks and shorelines derived from the imagery. The credits above still apply.
+
+VECTORS
+- Natural Earth, ne_10m_lakes_historic ("Aral Sea", historic extent) and ne_10m_rivers_lake_centerlines (Amu Darya,
+  Syr Darya) — the printed-map layer (paper, waterlines and graticule are drawn in the shader). Public domain.
+  https://github.com/nvkelso/natural-earth-vector
+
+FACTS
+- See FACTS.md: NASA Earth Observatory, USGS EROS Earthshots, NASA MODIS gallery, World Bank (Feature Story 2008;
+  Implementation Completion Report ICR0000874, 2011). Measured values are labelled as measured on screen.
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/; Chinese fonts subset with the Google Fonts API &text=)
+- Barlow Condensed — The Barlow Project Authors (readouts, English subtitle line)
+- IBM Plex Mono — IBM (instruments, year labels, credit line)
+- Noto Sans SC — Google / Adobe (Chinese labels and subtitle line)
+- Noto Serif SC — Google / Adobe (the map layer and the title)
+
+VOICE
+- Kokoro-82M (hexgrad), voice bf_emma, Apache License 2.0; run locally via kokoro-onnx (MIT) through the
+  library's core/tts/tts.py. Speech check: faster-whisper small.en (MIT; OpenAI Whisper weights, MIT).
+
+MUSIC & SOUND
+- Original score and sound design, written for this film in mix.py: synthesis in numpy (pulse bass, FM telemetry
+  plucks and pings, filtered-noise beds and sweeps, synthesized wind, water, ship horn, ratchet) plus sampled
+  instruments played through the library's core/audio/sampler.py:
+  timpani, concert bass drum, gran cassa, tam-tam (reversed), gong, suspended cymbal (bowed, stick, crescendo,
+  reversed hit), clash cymbals, closed hi-hat, vibraphone, bowed vibraphone, glass harp, French horn (sustain and
+  staccato), trombone (sustain and staccato), tuba (sustain and staccato).
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian
+  Studios), Versilian Community Sample Library (Versilian Studios).
+- Procedural helpers (click, whoosh, creak, compress, limit) from the library's core/audio/sfx.py.
+
+═════════════════════════════════════════════════════════════════
+10. Lemo Opuscar — Tablica inżynierska (briefing-board)
+LemoLab · The Ship Decides · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/briefing-board.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/briefing-board/demo/CREDITS
+
+Engineering Briefing Board — "The Ship Decides" (library demo)
+Every third-party asset in the film, with its source and licence.
+
+PHOTOGRAPHS (Wikimedia Commons; cut out at the photo's own resolution with BiRefNet, graded, and modified as noted)
+- Container ship from above (kit object "ship")
+  "Containerschiffe auf der Elbe zwischen Wedel und Hamburg" by BAW_Bundesanstalt für Wasserbau,
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://commons.wikimedia.org/wiki/File:Containerschiffe_auf_der_Elbe_zwischen_Wedel_und_Hamburg_(55103130595).jpg
+  Changes: rotated, cropped to the hull, background and shadow removed, colour graded.
+- Container ship, side view (kit objects "ship_side", "print_ship")
+  "Ship Harrison (1)" by Tvabutzku1234, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  https://commons.wikimedia.org/wiki/File:Ship_Harrison_(1).jpg
+  Changes: the ship's name, hull markings and the container operators' logos wiped with a median filter so that
+  no lettering is readable; cut out, colour graded; also shown uncut (lettering wiped) as a pinned print.
+- Beam bridge (kit object "beam")
+  "Kiiminkiriver Bridge 20100705" by Estormiz, public domain (PD-self)
+  https://commons.wikimedia.org/wiki/File:Kiiminkiriver_Bridge_20100705.JPG
+  Changes: cut out, desaturated.
+- Arch bridge (kit objects "arch", "print_arch")
+  "Fort Henry Bridge, Wheeling, West Virginia" by Carol M. Highsmith, Library of Congress, public domain (PD-Highsmith)
+  https://commons.wikimedia.org/wiki/File:Fort_Henry_Bridge)_Wheeling,_West_Virginia_LCCN2015632042.tif
+  Changes: cut out; a road sign under the arch removed; hangers lost against the hills continued down to the deck
+  at their measured positions.
+- Cable-stayed bridge (kit objects "cable", "print_cable")
+  "East Huntington bridge, Huntington, West Virginia" by Carol M. Highsmith, Library of Congress, public domain (PD-Highsmith)
+  https://commons.wikimedia.org/wiki/File:East_Huntington_bridge,_Huntington,_West_Virginia_LCCN2015631874.tif
+  Changes: cut out; a water-level gauge and a road sign painted out; the stay cables measured in the photo and
+  redrawn as clean lines; the single pylon with its main-span fan mirrored to make a two-pylon main span
+  (a composite that represents the bridge type, not a real bridge).
+- Suspension bridge (kit objects "suspension", "print_susp")
+  "Bear mountain bridge west II" by Russ, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+  https://commons.wikimedia.org/wiki/File:Bear_mountain_bridge_west_II_(14104379089).jpg
+  Changes: cut out, desaturated; the main span between the towers stretched horizontally (×1.7) so the
+  towers keep their shape at a two-kilometre span; the main cables (fitted parabolas) and the hangers
+  (measured positions) redrawn as clean lines (represents the bridge type, not a real bridge).
+The four "print_*" objects are the same photographs, uncropped, on a white photo-paper border, pinned at the
+top right of the wall. No real bridge, ship, company or place is named or readable in the film. The licence
+trail of every photo looked at is in sources/candidates/candidates.json; kit/tools/fetch_sources.py downloads
+the six used ones from Commons.
+
+The whiteboard, its light and ghosts, the frame and tray, magnets, tags, the steel ruler, the cards and sticky
+notes, the clearance sketch, the rubber stamp and all marker ink are drawn in code.
+
+FONTS (SIL Open Font License 1.1; texts in kit/fonts/; all from Google Fonts, fetched by kit/tools/fetch_fonts.py)
+- LXGW Marker Gothic, The LXGW Marker Gothic Project Authors (subset)
+- Noto Sans SC, Adobe / Google (subset)
+- Archivo, Omnibus-Type
+- IBM Plex Mono, IBM
+
+VOICE
+- Narration: Kokoro-82M text-to-speech (Apache-2.0), voice af_heart, run offline with kokoro-onnx (MIT).
+- Speech check: faster-whisper (MIT).
+
+MUSIC AND SOUND
+- Original score and procedural sound design written for this film (audio/mix.py).
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  (electric bass, contrabass, claves, hi-hat, toms, shaker, crash, suspended cymbal, gran cassa, timpani,
+  trombone, tuba, horn, tubular bells, glockenspiel, vibraphone)
+
+TOOLS
+- Segmentation: BiRefNet-general (MIT; ONNX export from https://github.com/danielgatis/rembg/releases), run through onnxruntime (MIT).
+- Rendering: headless Chromium (Playwright); ffmpeg.
+
+FACTS
+- Every number on screen and in the voice-over, including the source card and the two sticky-note sums, is sourced in FACTS.md.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: a CREDITS card on the wall: Photos — BAW – Bundesanstalt für Wasserbau, CC BY 4.0; “Bear mountain bridge west II” by Russ, CC BY 2.0; Drums — “MuldjordKit” by Lars Muldjord, CC BY 4.0.
+
+═════════════════════════════════════════════════════════════════
+11. Lemo Opuscar — Skan LiDAR (lidar-survey)
+LemoLab · The Fields Under the Forest · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/lidar-survey.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/lidar-survey/demo/CREDITS
+
+The Fields Under the Forest (林下的田) — LiDAR Survey (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+No AI-generated images, no stock footage, no commercial basemaps. Every point and every surface in the film is
+computed from public-domain airborne lidar; the opening photograph is a public-domain aerial; every line, label
+and chart is drawn in code. Facts and measured values: FACTS.md.
+
+POINT CLOUD
+- U.S. Geological Survey, 3D Elevation Program (3DEP), lidar project USGS_LPC_CT_Statewide_B8_2016 (Connecticut, 2016),
+  all returns with the provider's classification. Entwine Point Tile copy on AWS Open Data ("USGS 3DEP LiDAR Point Clouds"):
+  https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CT_Statewide_B8_2016/ept.json
+  Box lon -72.2005 … -72.1915, lat 41.8830 … 41.8920 (Ashford, Connecticut), octree depth 0–10 (full resolution), ~50 MB.
+  Public domain: "USGS-authored or produced data and information are considered to be in the U.S. Public Domain."
+  Credit: U.S. Geological Survey. Accessed 2026-10-16.
+- Scouting only (not in the film): USGS 3DEP dynamic elevation service, exportImage,
+  https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer (public domain).
+- Dataset index used to find the project: hobuinc/usgs-lidar, boundaries/resources.geojson.
+- Modifications: cropping, ground model triangulated from class-2 returns, local relief model, wall tracing and
+  snapping, a wall cross-section, height above ground for every return, display exaggeration x2 of local relief.
+
+AERIAL PHOTO
+- USDA Farm Service Agency, National Agriculture Imagery Program (NAIP), Connecticut, 2016-07-24, 0.6 m,
+  item ct_m_4107207_sw_18_.6_20160724_20160913, read and cropped through the Microsoft Planetary Computer data API
+  (https://planetarycomputer.microsoft.com, collection naip). Public domain (NAIP through 2019): "Public domain
+  information may be freely distributed or copied, but use of appropriate byline/photo/image credits is requested."
+  Credit: USDA Farm Service Agency, NAIP.
+
+FACTS
+- K. M. Johnson & W. B. Ouimet (2014), Rediscovering the lost archaeological landscape of southern New England using
+  airborne light detection and ranging (LiDAR), Journal of Archaeological Science 43: 9–20 (Ashford land area, 1870
+  improved land, 2006 forest cover; walls as ridges). US Census Bureau Geocoder (the site lies in Ashford town).
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/)
+- Noto Sans SC — Google / Adobe, variable font from github.com/google/fonts (ofl/notosanssc), subset to the
+  characters used (tools/fonts.py)
+- Barlow Condensed — The Barlow Project Authors (readings, English subtitle line), github.com/google/fonts (ofl/barlowcondensed)
+- IBM Plex Mono — IBM (instruments, source lines), github.com/google/fonts (ofl/ibmplexmono)
+  All fonts are fetched by tools/fonts.py when missing (they are not in git).
+
+VOICE
+- Kokoro-82M (hexgrad), voice bm_george, Apache License 2.0; run locally via kokoro-onnx (MIT) through the
+  library's core/tts/tts.py. Speech check: faster-whisper small.en (MIT; OpenAI Whisper weights, MIT).
+
+MUSIC AND SOUND
+- Original score and sound design, synthesised in mix.py (numpy/scipy) on the film's timeline.
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library
+  (Versilian Studios) — marimba, bowed vibraphone, timpani, bass drum, gran cassa — through core/audio/sampler.py.
+
+SOFTWARE
+- three.js 0.170.0 (MIT), playwright-core + headless Chromium, FFmpeg; laspy + lazrs (BSD-2 / Apache-2.0),
+  NumPy, SciPy, scikit-image, fontTools; Lemo-Opuscar core/ (render, tts, audio).
+
+═════════════════════════════════════════════════════════════════
+12. Lemo Opuscar — Projekcja na białej makiecie (white-model)
+LemoLab · How a Flattened City Grew Back · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/white-model.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/white-model/demo/CREDITS
+
+How a Flattened City Grew Back (被炸平的城市怎样长回来) — Projection on White Model (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+No AI-generated images, no stock footage, no photographs. The model is extruded from open building data in code; every
+light, colour, shadow, label and line is drawn by the page (three.js + 2D canvas). Download URLs are in build.sh
+(accessed 2026-10-16); the raw files are cached in assets/raw/.
+
+DATA (credited on screen top-left "3DBAG / BAG / BGT" and on the end card)
+- 3DBAG, LOD1.3 building parts with roof heights reconstructed from AHN LiDAR, by 3DGI and the 3D geoinformation
+  research group, TU Delft. https://3dbag.nl — licence CC BY 4.0. Fetched via the 3DBAG WFS (layer BAG3D:lod13).
+  Used: footprints, roof heights (b3_h_70p − b3_h_maaiveld), building identifiers.
+- BAG (Basisregistratie Adressen en Gebouwen), Kadaster: original construction year (oorspronkelijkbouwjaar),
+  delivered inside the 3DBAG attributes. Licence CC0 1.0.
+- BGT (Basisregistratie Grootschalige Topografie), collections "waterdeel" (water) and "overbruggingsdeel" (bridge
+  decks), via the PDOK OGC API https://api.pdok.nl/lv/bgt/ogc/v1 — licence CC0 1.0 (stated in the API metadata).
+- Modifications: cropped to RD x 91700–94000, y 435300–437900; extruded at 1:1000; shared walls removed; water
+  rasterised to a mask; a 2 m heightfield and noon shadow derived (tools/prep.py). The credits above still apply.
+- Sun positions computed (NOAA / Meeus solar position algorithm, tools/sun.py); RD ↔ WGS84 by the published
+  approximation formulas (tools/rd.py). No external data.
+
+FACTS
+- See FACTS.md: Stadsarchief Rotterdam (Rotterdam in oorlog; Het stadhuis tijdens het bombardement), Wikipedia
+  (De Zalmhaven; Kop van Zuid), and the measured values above.
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/; subset with the Google Fonts API &text=)
+- Noto Sans SC — Google / Adobe (labels, readouts, Chinese subtitle line, end card)
+- Inter Tight — The Inter Project Authors (figures, English subtitle line, end card)
+- IBM Plex Mono — IBM (instruments, years, coordinates)
+
+VOICE
+- Kokoro-82M (hexgrad), voice bm_george, Apache License 2.0; run locally via kokoro-onnx (MIT) through the library's
+  core/tts/tts.py. Speech check: faster-whisper small.en (MIT; OpenAI Whisper weights, MIT).
+
+MUSIC & SOUND
+- Original score and sound design, written for this film in mix.py: synthesis in numpy (projector fan hum, room tone,
+  relays, lamp strike, light-wash air swells, risers, ticks, punch) plus sampled instruments played through the
+  library's core/audio/sampler.py: bowed vibraphone, vibraphone, marimba, glockenspiel, hand chimes, glass harp,
+  tubular bells, contrabass, cellos, violins pizzicato, French horn, trombone, tuba, soft organ, timpani,
+  gran cassa, concert bass drum, gong, suspended cymbal.
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian
+  Studios), Versilian Community Sample Library (Versilian Studios).
+  Thanks to Versilian Studios / Sam Gossner; the organ samples in VSCO 2 CE are by Ivy Audio / Simon Dalzell.
+- Procedural helpers (click, clack, thump, compress) from the library's core/audio/sfx.py.
+
+CODE
+- three.js r170 (MIT), including RoomEnvironment (a procedural studio environment, no image).
+- Lemo-Opuscar core: render tools, core/three/post.js (depth of field, GTAO, bloom, grade), core/lib.js.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: 3DBAG by 3DGI and the 3D geoinformation research group, TU Delft, CC BY 4.0.
+
+═════════════════════════════════════════════════════════════════
+13. Lemo Opuscar — Dane jako przedmioty (data-physical)
+LemoLab · Two Spirals · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/data-physical.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/data-physical/demo/CREDITS
+
+Two Spirals 《两条螺旋》 — Data Physicalization demo · CREDITS
+
+DATA
+- Installed solar energy capacity (World, 2014–2025, GW): IRENA (2026) – processed by Our World in Data.
+  "Total solar capacity" [dataset]. IRENA, "Renewable Energy Statistics" [original data].
+  https://ourworldindata.org/grapher/installed-solar-pv-capacity — CC BY 4.0. Downloaded 2026-10-16 (data/).
+- Installed wind energy capacity (World, 2014–2025, GW): IRENA (2026) – processed by Our World in Data.
+  "Total wind capacity" [dataset]. IRENA, "Renewable Energy Statistics" [original data].
+  https://ourworldindata.org/grapher/cumulative-installed-wind-energy-capacity-gigawatts — CC BY 4.0. Downloaded 2026-10-16 (data/).
+
+IMAGES AND TEXTURES (CC0, Poly Haven, via the library's core/assets/polyhaven/)
+- photo_studio_loft_hall_2k.hdr — https://polyhaven.com/a/photo_studio_loft_hall (reflections)
+- american_walnut_veneer (walnut_diff / walnut_nor / walnut_rough) — https://polyhaven.com/a/american_walnut_veneer (the dial)
+Everything else (plates, acrylic, brass, the puck and its engraving, inlays, labels) is generated in code. No AI-generated images.
+
+FONTS (SIL Open Font License 1.1; subsets fetched from the Google Fonts CSS2 API by tools/fonts.mjs into fonts/)
+- Noto Sans SC, Noto Serif SC — Google / Adobe
+- Inter — Rasmus Andersson
+- JetBrains Mono — JetBrains
+
+VOICE
+- Kokoro-82M (Apache-2.0), voice af_heart, run offline through kokoro-onnx (MIT) by core/tts/tts.py.
+  Speech check: faster-whisper (MIT) with the Whisper small.en model (MIT).
+
+MUSIC AND SOUND (original score and procedural foley in demo/mix.py)
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios) — horn, trombone, timpani, bass drum, cellos;
+  Versilian Community Sample Library (Versilian Studios) — glockenspiel, marimba, vibraphone (soft, hard, bowed), harp, tubular bells, gran cassa;
+  FreePats project (freepats.zenvoid.org) — glass harp.
+  (Lines from core/audio/sampler.py credits(); all CC0.)
+- Synthesis and foley (pad, pulse bass, metal ticks, acrylic toks, punch, air, room tone): numpy/scipy, written for this film.
+
+CODE
+- three.js r170 (MIT); the library's core/three/post.js (depth of field, GTAO, grade), core/lib.js, core/render/*, core/audio/*.
+
+═════════════════════════════════════════════════════════════════
+14. Lemo Opuscar — Rozbiórka na części (teardown)
+LemoLab · 21 Keys, Opened · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/teardown.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/teardown/demo/CREDITS
+
+21 Keys, Opened (二十一键) — Exploded Teardown (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+No AI-generated images, no stock footage. Every surface is rendered in code from the files below.
+
+HARDWARE DATA (geometry, positions, counts, specifications)
+- Corne keyboard (crkbd) by foostan — https://github.com/foostan/crkbd, commit 63366fb7f51cf2a796462fdd90527e99dd126055
+  Licence: Creative Commons Attribution 4.0 (LICENSE_CC) / MIT (LICENSE_MIT), © foostan.
+  Files: pcbs/corne-cherry/hotswap/corne-cherry.kicad_pcb (rev 4.1.0); pcbs/corne-cherry/hotswap/jlcpcb/production_files/BOM-corne-cherry.csv;
+  plates/3x6/pcb/plate-top-cherrymx.kicad_pcb; cases/3x6/left.step; docs/corne-cherry/v4/buildguide_en.md; README.md.
+  Changes: left half only; panel tabs and the project logo dropped; coordinates unified; the case STEP triangulated;
+  the board outline taken from the plate outline inset 0.4 mm. Credited on the end card ("CAD：foostan/crkbd · CC BY 4.0").
+- Component facts: RP2040 datasheet (Raspberry Pi Ltd), W25Q128JV datasheet (Winbond) — quoted in FACTS.md only;
+  no logo or package marking is drawn.
+
+LIGHT
+- photo_studio_loft_hall_2k.hdr — Poly Haven, CC0 — https://polyhaven.com/a/photo_studio_loft_hall (library core/assets/polyhaven)
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/; Noto Sans SC subset with the Google Fonts API &text=)
+- Noto Sans SC — Google / Adobe (names, Chinese subtitle line, title)
+- JetBrains Mono — JetBrains (specs, numbers, dimensions)
+- Inter — The Inter Project Authors (English subtitle line, English title)
+
+MUSIC (original score, demo/mix.py; samples via the library's core/audio/sampler.py)
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios),
+  Versilian Community Sample Library (Versilian Studios). Instruments: marimba, bowed vibraphone, glass, glockenspiel,
+  electric bass, hi-hat, claves. Kick, foley and room tone are synthesised in code.
+
+VOICE
+- Kokoro-82M (hexgrad), voice am_michael, Apache License 2.0; run locally via kokoro-onnx (MIT) through core/tts/tts.py.
+  Speech check: faster-whisper small.en (MIT; OpenAI Whisper weights, MIT).
+
+SOFTWARE
+- three.js r170 (MIT); the library's core/three/post.js, core/lib.js, core/render/*, core/audio/*.
+- occt-import-js 0.0.23 (LGPL-2.1) — used offline by tools/step2mesh.mjs to triangulate the STEP; not shipped.
+
+═════════════════════════════════════════════════════════════════
+15. Lemo Opuscar — Opowieść pod mikroskopem (microscope)
+LemoLab · Measured Blue · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/microscope.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/microscope/demo/CREDITS
+
+Measured Blue (量出来的蓝) — Microscope Story (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+No AI-generated images, no stock footage. Every pixel of glass and tissue is one real whole-slide scan and the
+scanner's own photo of that slide; every line, label and number is drawn in code from the file's metadata.
+
+IMAGERY
+- Ventana-1.bif — human liver, trichrome stain, brightfield, scanned on a VENTANA DP 200
+  (XMP ScanRes 0.25 um/px at level 0; pyramid levels labelled mag=40/20/10/5/2.5/1.25 in their ImageDescription;
+  the scanner's photo of the whole slide, TIFF page "Label_Image", 21.167 um/px from its XResolution tag).
+  Credit: PathAI. Licence: CC0-1.0 (public-domain dedication), per the OpenSlide test-data index
+  https://openslide.cs.cmu.edu/download/openslide-testdata/Ventana/index.yaml
+  Downloaded 2026-10-16 from https://openslide.cs.cmu.edu/download/openslide-testdata/Ventana/Ventana-1.bif
+  sha256 2eb05cd8f628c36408c3fde09beeeebaaae90181c4f840d5475ec7594bdcbbb6
+  Hosted by the OpenSlide project (Carnegie Mellon University).
+  Modifications (tools/plates.py): crops; one shared colour grade (glass normalised to a warm white, +12 % density,
+  +10 % chroma); a 0.3 mm alpha feather at the scan edge; on the slide photo: cut out of the scanner tray (tray bars
+  replaced by the neighbouring frosted glass, tray clips at the far end filled with the glass of the same row),
+  line-sensor streaks removed column by column, and the slide maker's printed logo between label and cover glass
+  filled with the surrounding frosted glass. The slide's own label (specimen ID, barcode) is shown as photographed.
+
+MEASUREMENTS (all computed here, from the file; method and values in FACTS.md)
+- Scale bar, field of view: level-0 pixel size 0.25 um/px. Magnification readout: the "mag=" of the level on screen.
+- Tissue length 4.80 mm, collagen shares 13.5 % / 32.6 % in two 1 mm circles, nucleus 8.5 um.
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/; Chinese fonts subset with the Google Fonts API &text=)
+- Noto Sans SC — Google / Adobe (labels, subtitles)
+- Noto Serif SC — Google / Adobe (title)
+- Barlow Condensed — The Barlow Project Authors (readings, English subtitle line)
+- IBM Plex Mono — IBM (instruments, pixel counts, credit line)
+
+VOICE
+- Kokoro-82M (hexgrad), voice af_heart, Apache License 2.0; run locally via kokoro-onnx (MIT) through the
+  library's core/tts/tts.py. Speech check: faster-whisper small.en (MIT; OpenAI Whisper weights, MIT).
+
+MUSIC AND SOUND (original score and foley, made in code for this film: mix.py)
+- Sampled instruments through core/audio/sampler.py, all CC0 1.0:
+  vibraphone, vibraphone_hard, vibraphone_bowed, marimba, glockenspiel — Versilian Community Sample Library (VCSL)
+  https://github.com/sgossner/VCSL
+  glass (water glasses) — FreePats project https://freepats.zenvoid.org
+  timpani, bass_drum — VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner)
+  https://github.com/sgossner/VSCO-2-CE
+  gran_cassa, sus_cymbal — VCSL
+- Synthesized in numpy (no samples): pulse bass, objective turret click and servo, pen on glass, scan noise and
+  counter ticks, focal sweep, whooshes, riser, room tone.
+
+SOFTWARE
+- Rendering: the library's core/render (headless Chromium, canvas 2D), ffmpeg / x264, core/render/mux.sh.
+- Slide reading: tifffile + imagecodecs (BSD), numpy, scipy, Pillow.
+
+═════════════════════════════════════════════════════════════════
+16. Lemo Opuscar — Stół podświetlany archiwisty (archive-lighttable)
+LemoLab · Two Seconds Short · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/archive-lighttable.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/archive-lighttable/demo/CREDITS
+
+Two Seconds Short (差两秒) — Archive Light Table (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+An unofficial film about a real event (the Wright brothers' flights of 17 December 1903) made only from
+public-domain archive scans. No AI-generated images, no stock footage. The light table, glass, dust, loupe,
+marks, readouts and camera are drawn in code (film.js). Sources accessed 2026-10-16; catalogue records in sources/.
+
+ARCHIVE (Library of Congress; public domain in the United States. The Dayton Herald notice was published in 1903,
+before 1931. The negatives (1903, attributed to Wilbur and/or Orville Wright; the 10:35 photograph is usually credited
+to John T. Daniels) and the telegram (1903, Orville Wright) are works whose authors died in 1912 and 1948, so even as
+unpublished works their U.S. term of life + 70 years ended by 1 January 2019. The Library's records list "No known
+restrictions" for the Wright Brothers Negatives; dates are from the catalogue records in sources/.)
+- First flight, 120 feet in 12 seconds, 10:35 a.m.; Kitty Hawk, North Carolina. 1903 Dec. 17. Glass negative.
+  Prints & Photographs Division, LC-DIG-ppprs-00626, https://hdl.loc.gov/loc.pnp/ppprs.00626
+  File: https://tile.loc.gov/storage-services/master/pnp/ppprs/00600/00626u.tif
+- Distant view of the Wright airplane just after landing … the fourth and final [flight] of December 17, 1903.
+  Glass negative. LC-DIG-ppprs-00629, https://hdl.loc.gov/loc.pnp/ppprs.00629
+  File: https://tile.loc.gov/storage-services/master/pnp/ppprs/00600/00629u.tif
+- Wilbur in prone position in damaged machine … unsuccessful trial of December 14, 1903. Glass negative.
+  LC-DIG-ppprs-00610, https://hdl.loc.gov/loc.pnp/ppprs.00610
+  File: https://tile.loc.gov/storage-services/master/pnp/ppprs/00600/00610u.tif
+- Newspaper notice of Wright Bros. 1st flight: Dayton Herald, Dec. 18, 1903. LC-USZ62-70686,
+  https://hdl.loc.gov/loc.pnp/cph.3b18080
+  File: https://tile.loc.gov/storage-services/master/pnp/cph/3b10000/3b18000/3b18000/3b18080u.tif
+- Telegram from Orville Wright in Kitty Hawk, N.C., to his father announcing four successful flights, 1903 Dec. 17.
+  Wilbur and Orville Wright Papers, Manuscript Division (P&P copy LC-USZ62-65459, https://hdl.loc.gov/loc.pnp/cph.3b12982).
+  Colour scan from https://www.loc.gov/resource/mcc.061/ via Wikimedia Commons, public domain:
+  https://commons.wikimedia.org/wiki/File:Telegram_Orville_Wright_17_dec_1903.jpg
+- Modifications: inversion to a negative for the light table, emulsion masks, levels, the Flyer and Wilbur cut into
+  layers with the background filled (tools/prep.py), the telegram's scan mat trimmed.
+
+MUSIC (original score, mix.py, sampled instruments through core/audio/sampler.py)
+- Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios),
+  Versilian Community Sample Library (Versilian Studios) — strings, glass, bowed vibraphone, timpani, suspended cymbal
+- Foley and beds (light-table hum, loupe on glass, paper, ticks, pen, wind, surf): synthesised in mix.py with core/audio/sfx.py
+
+VOICE
+- Kokoro-82M (hexgrad), voice bm_george, Apache License 2.0; run locally via kokoro-onnx (MIT) through core/tts/tts.py.
+  Speech check: faster-whisper small.en (MIT; OpenAI Whisper weights, MIT).
+
+FONTS (SIL Open Font License 1.1; tools/fonts.py fetches every face from Google Fonts and the licence texts from
+github.com/google/fonts into fonts/; Chinese faces subset with the CSS2 API &text=)
+- IBM Plex Mono, IBM Plex Sans — IBM
+- Noto Sans SC, Noto Serif SC — Google / Adobe
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Piano samples: “Salamander Grand Piano V3” by Alexander Holm, CC BY 3.0.
+
+═════════════════════════════════════════════════════════════════
+17. Lemo Opuscar — Książeczka kredkami (crayon-book)
+LemoLab · The Moon Can't Sleep · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/crayon-book.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/crayon-book/demo/CREDITS
+
+The Moon Can't Sleep — Crayon Picture Book demo · LemoLab × Claude Opus 5.5
+
+Story, characters, animation, crayon/watercolour engine, sound design: original (procedural code in this folder).
+Music: original score (demo/music/score.py). Lullaby melody, motifs and arrangement are original.
+  Samples (CC0 1.0): VS Chamber Orchestra: Community Edition — Versilian Studios / Sam Gossner
+    (flute, flute staccato, clarinet, clarinet staccato);
+    Versilian Community Sample Library — Versilian Studios (glockenspiel, harp).
+  Music box: physical/modal synthesis, core/audio/pluck.py (no samples). Toy piano: numpy synthesis.
+Voice: Kokoro TTS v1.0 (Apache-2.0), voice af_heart.
+Fonts (SIL Open Font License 1.1, licence files in demo/fonts/):
+  Patrick Hand — Patrick Wagesreiter (subtitles, book text)
+  Gaegu — JIKJI SOFT (title, "The End")
+  Short Stack, Gochi Hand, Caveat Brush, Sniglet — downloaded for tests, not used in the film.
+Reference for grammar only (nothing copied): Raymond Briggs, "The Snowman" (1982).
+
+═════════════════════════════════════════════════════════════════
+18. Lemo Opuscar — Akwarela (watercolor)
+LemoLab · Follow the Rain · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/watercolor.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/watercolor/demo/CREDITS
+
+Follow the Rain (跟着雨走) — Watercolor Brush demo · asset sources and licences
+==========================================================================
+
+MUSIC
+  "Wildflowers" by Scott Buckley — Creative Commons Attribution 4.0 (CC BY 4.0)
+  https://www.scottbuckley.com.au/library/  (file: .../wp-content/uploads/2025/12/Wildflowers.mp3)
+  Edited: one beat-aligned jump (61.23 s -> 265.61 s, 0.18 s crossfade), faded out; mixed under voice and SFX.
+  Credited on the end card: MUSIC "Wildflowers" by Scott Buckley · CC BY 4.0 · scottbuckley.com.au
+
+VOICE
+  Kokoro-82M text-to-speech (hexgrad/Kokoro-82M, Apache License 2.0), run locally with
+  kokoro-onnx (thewh1teagle/kokoro-onnx, MIT). Voice "af_heart", speed 0.93. Model files: core/tts/.
+  Transcription check: faster-whisper (SYSTRAN, MIT) with the OpenAI Whisper "base.en" model (MIT).
+
+MAP DATA
+  Coastline: Natural Earth 1:50m admin-0 countries (public domain, default view), via world-atlas 2.0.2
+  (Mike Bostock, ISC licence), read from the npm CDN by extract_aus.mjs and
+  decoded with topojson-client 3.1.0 (Mike Bostock, ISC licence) -> demo/vendor/topojson-client.min.cjs.
+  Only the two Australian rings (mainland, Tasmania) are kept, in demo/aus.js; no borders are drawn.
+  Licence texts in demo/vendor/.
+  Rainfall bands: ~90 approximate long-term annual rainfall values typed in by hand (main.js STN) and
+  inverse-distance interpolated; schematic only (stated on the end card). The 50 Ma -> today map is an
+  illustrative uniform "drying" of today's pattern, not a palaeoclimate reconstruction.
+
+FONTS (SIL Open Font License 1.1, downloaded from Google Fonts by fetch_fonts.mjs into demo/fonts/)
+  Cormorant Garamond — Christian Thalmann (Catharsis Fonts)
+  Caveat — Impallari Type
+  IBM Plex Mono — IBM / Mike Abbink, Bold Monday
+  Noto Serif SC — Google / Adobe (subset to the characters used)
+
+PAPER, STROKES, PLANTS, ANIMALS, SOUND EFFECTS
+  All generated in code for this film (paper.py, engine.js, plants.js, scene.js, main.js, mix.py). No samples,
+  photographs or third-party artwork.
+
+FACTS (narration)
+  Rainfall thresholds, spinifex (~1/5 of the land), eucalypts (800+ species, ~3/4 of forests), mountain ash
+  (one of the tallest flowering plants, ~100 m), rainforest (<1 % of the land), ~50 Ma widespread rainforest: general
+  figures from standard Australian botany/ecology references (e.g. Australia's State of the Forests reports,
+  Australian National Botanic Gardens). Rounded for narration.
+
+FILM
+  Directed and coded by Claude Opus 5.5 for LemoLab.
+
+═════════════════════════════════════════════════════════════════
+19. Lemo Opuscar — Chiński tusz (ink-wash)
+LemoLab · The Swordsman and the River · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/ink-wash.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ink-wash/demo/CREDITS
+
+The Swordsman and the River — Chinese Ink Wash (Lemo-Opuscar demo)
+LemoLab × Claude Opus 5.5
+
+All imagery is generated by code in this folder (Canvas2D brush engine + WebGL rice-paper compositor). No photos, no AI-generated images.
+Characters, story, calligraphy strokes, seal design and music are original.
+
+Fonts (SIL Open Font License 1.1, license files in fonts/):
+- Cormorant Garamond / Cormorant SC — Christian Thalmann (Catharsis Fonts), fonts/OFL-Cormorant.txt
+- Ma Shan Zheng — Ma Shan Zheng, fonts/OFL-MaShanZheng.txt  (glyph "水" used only as a skeleton reference for the brush-written character; stroke centrelines were traced by hand)
+- Zhi Mang Xing — Wei Zhimang, fonts/OFL-ZhiMangXing.txt  (downloaded for comparison, not used in the film)
+
+Voice: Kokoro-82M (Apache-2.0), voice bm_george, via kokoro-onnx.
+Speech check: faster-whisper base.en (MIT).
+
+Music (original score, music/score.py):
+- Guqin: physical-model plucked string, core/audio/pluck.py (synthesis, no samples)
+- Xiao (substitute), bass drum, timpani, frame drum, small gong, contrabass:
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Sound effects: synthesized in mix.py / core/audio/sfx.py.
+
+Poem: the closing line paraphrases Li Bai (701–762), "抽刀断水水更流" (public domain); English wording by the authors.
+
+═════════════════════════════════════════════════════════════════
+20. Lemo Opuscar — Obraz olejny (impasto) (impasto)
+LemoLab · The Colour of Rain · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/impasto.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/impasto/demo/CREDITS
+
+The Colour of Rain — impasto (palette-knife)
+All pictures painted in code (engine/impasto.js + engine/plate.js). No generated images, no photos.
+Music composed and rendered in code with core/audio/sampler.py:
+  Samples (CC0): VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios); FreePats project (freepats.zenvoid.org)
+Sound effects synthesized in code (mix.py).
+Font: Cormorant Garamond / Cormorant SC — Copyright 2015 the Cormorant Project Authors, SIL Open Font License 1.1 (fonts/OFL.txt)
+
+═════════════════════════════════════════════════════════════════
+21. Lemo Opuscar — Rysunek jedną linią (one-line)
+LemoLab · The Line That Never Lifted · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/one-line.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/one-line/demo/CREDITS
+
+The Line That Never Lifted — One-line Drawing (Lemo-Opuscar · LemoLab × Claude Opus 5.5)
+
+Everything visual is drawn by code in this folder (one continuous SVG-sampled path, Canvas2D ink renderer, procedural paper).
+
+Fonts (SIL Open Font License 1.1, license texts in fonts/):
+  Caveat — Impallari Type (github.com/google/fonts/tree/main/ofl/caveat)
+  Sacramento — Astigmatic (github.com/google/fonts/tree/main/ofl/sacramento)
+
+Music: original score (music/score.py), rendered with core/audio/sampler.py
+  Samples (CC0 1.0): Versilian Studios — VS Chamber Orchestra: Community Edition (cellos, cellos_pizz)
+                     and Versilian Community Sample Library (hand_chimes)
+
+Voice: Kokoro TTS (Apache-2.0), voice am_liam; verified with faster-whisper.
+Sound effects: synthesized in mix.py (pen on paper, tap, ink bloom, room tone).
+
+═════════════════════════════════════════════════════════════════
+22. Lemo Opuscar — Objaśnianie na tablicy (whiteboard)
+LemoLab · Einstein in Your Pocket · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/whiteboard.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/whiteboard/demo/CREDITS
+
+Einstein in Your Pocket — Whiteboard Explainer v2 (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+All pictures are drawn by code (demo/engine/wb.js). No generated images, no third-party artwork.
+
+Lettering (on the board)
+  EMS Tech — SIL Open Font License 1.1. Single-line font by Sheldon B. Michaels, derived from
+  "Architects Daughter" by Kimberly Geswein; SVG conversion by Windell H. Oskay (Evil Mad Scientist).
+  Obtained from the npm package "hersheytext" (MIT, James T / techninja). License text: fonts/EMSTech.svg <metadata>.
+  EMS Readability / EMS Felix (same terms) are included but unused.
+Subtitles
+  Architects Daughter — Kimberly Geswein, SIL Open Font License 1.1 (fonts/OFL-ArchitectsDaughter.txt).
+Voice
+  Kokoro-82M (Apache 2.0) via kokoro-onnx, voice bm_george, lang en-gb.
+Music samples (CC0 1.0)
+  VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner),
+  Versilian Community Sample Library (Versilian Studios), FreePats project (freepats.zenvoid.org).
+  Instruments used: marimba, glockenspiel, vibraphone, vibraphone_bowed, harp, tubular_bells, glass,
+  cellos_pizz, contrabass_pizz, violins_pizz, violins, violas, contrabass, horn, tuba_stac, bassoon_stac,
+  clarinet, clarinet_stac, timpani, crash, sus_cymbal, gran_cassa, snare2, woodblock, claps, shaker.
+Score, foley and sound design
+  Original, synthesized in demo/music.py and demo/mix.py.
+
+═════════════════════════════════════════════════════════════════
+23. Lemo Opuscar — Szkic miejski piórem (urban-sketch)
+LemoLab · Where the Wind Went · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/urban-sketch.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/urban-sketch/demo/CREDITS
+
+Where the Wind Went — Urban Sketch · Pen & Wash (Lemo-Opuscar)
+LemoLab × Claude Opus 5.5
+
+Picture: every line, wash, figure and letter is drawn by code in this folder (engine.js, world.js, film.js). No generated or third-party images.
+
+Music & sound: original composition and procedural foley (audio/score.py, audio/foley.py).
+Instrument samples (CC0 1.0): Versilian Studios — VS Chamber Orchestra Community Edition & Versilian Community Sample Library (Sam Gossner); Karoryfer Samples — "Sneakybass" upright bass.
+  https://github.com/sgossner/VSCO-2-CE · https://github.com/sgossner/VCSL · https://github.com/sfzinstruments
+
+Fonts (SIL Open Font License 1.1, files + licences in fonts/):
+  Caveat — Impallari Type  (fonts/OFL-Caveat.txt)
+  Reenie Beanie — James Grieshaber  (fonts/OFL-ReenieBeanie.txt)
+
+═════════════════════════════════════════════════════════════════
+24. Lemo Opuscar — Tablica kredowa (chalkboard)
+LemoLab · The Story of Chinese Characters · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/chalkboard.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/chalkboard/demo/CREDITS
+
+The Story of Chinese Characters (汉字的故事) — Chalkboard (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+IMAGES, FOOTAGE, MODELS
+- None. The classroom wall, boards, frame, tray, clock, chalk and wet streak are drawn in code (js/stage.js, js/chalk.js,
+  js/app.js). No photographs, no scans, no AI-generated images, no 3D models.
+
+CHALK WRITING
+- Every Chinese character written on the board is our own stroke data (js/hz.js): a centre line and a stroke type per
+  stroke, in GF 0023-2020 stroke order, drawn by the chalk engine. While writing the data, proportions were checked by eye
+  against LXGW WenKai set behind it (check page: index.html?lab=hz); no outline was copied or traced.
+- The oracle-bone, bronze and seal forms of 射 are redrawn by hand as chalk lines (js/ancient.js); no ancient-script font.
+  What they were drawn after is in FACTS.md.
+
+FONTS (SIL Open Font License 1.1; licence texts in fonts/; not in git, build.sh downloads them)
+- EMS Delight (teacher's English on the board) and EMS Casual Hand (the child's English), single-stroke SVG fonts:
+  derivatives of Delius (Natalia Raices) and Covered By Your Grace (Kimberly Geswein); SVG conversion by Sheldon B.
+  Michaels and Windell H. Oskay, gitlab.com/oskay/svg-fonts. fonts/OFL-EMS.txt
+- LXGW WenKai v1.530 (© LXGW, github.com/lxgw/LxgwWenKai): the subtitle face, subset by tools/subset.py to the characters
+  the subtitles use (fonts/wenkai-sub.woff2); the full font is used only on the check page. fonts/OFL-LXGWWenKai.txt
+
+VOICE
+- Chinese: Edge TTS (Microsoft), zh-CN-XiaoxiaoNeural, +15 %. English version: en-US-AvaNeural, +10 %.
+  Through the library's core/tts/tts_zh.py; checked with core/tts/asr_check.py (faster-whisper, MIT; Whisper models, MIT).
+
+SOUND
+- Chalk recordings from Wikimedia Commons, cut into grains by tools/foley_lib.py (foley/lib):
+  - "chalk-on-chalkboard" by fattirewhitey (freesound.org/people/fattirewhitey/sounds/264944; Commons file
+    "264944 chalk-on-chalkboard.wav") — CC0 1.0.
+  - "Chalkboard-writing.ogg" by Tomproberts (Commons) — CC0 1.0.
+  - "WWS Chalk.ogg" by Work With Sounds / La Fonderie, provided by Work With Sounds in cooperation with Wikimedia
+    Sverige (Commons) — CC BY 4.0 (creativecommons.org/licenses/by/4.0). Cut into grains, filtered and layered.
+- Music samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library
+  (Versilian Studios) — marimba, pizzicato contrabass, vibraphone. Downloaded with sh tools/fetch.sh instruments
+  vsco2ce | vcsl.
+- Guqin: physical model (core/audio/pluck.py). Panel roll, felt wipe, corridor bell, room tone: synthesised in audio.py.
+
+FACTS
+- See FACTS.md: Shuowen Jiezi and Shuowen Xinfu as quoted on Dong Chinese; historical forms after the Academia Sinica
+  character database as shown there.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Chalk sound: “WWS Chalk” by Work With Sounds / La Fonderie, CC BY 4.0.
+
+═════════════════════════════════════════════════════════════════
+25. Lemo Opuscar — Teatr cieni (shadow-puppet)
+LemoLab · Hou Yi Shoots the Suns · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/shadow-puppet.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/shadow-puppet/demo/CREDITS
+
+Hou Yi Shoots the Suns — Shadow Puppetry demo · LemoLab × Claude Opus 5.5
+
+All puppets, scenery, carving patterns, story staging and melodies are original, generated by code in this folder.
+Traditional motifs used generically (fish-scale armour, cloud scrolls, meander, coin and lattice patterns, flame tongues); no specific historical puppet is copied.
+
+Fonts
+- Cormorant Garamond — Copyright 2015 the Cormorant Project Authors, SIL Open Font License 1.1 (fonts/OFL-CormorantGaramond.txt)
+- Ma Shan Zheng — Copyright 2018 The Ma Shan Zheng Project Authors, SIL Open Font License 1.1 (fonts/OFL-MaShanZheng.txt)
+
+Voice
+- Kokoro TTS v1.0 (Apache-2.0), voice am_michael
+
+Music samples (all CC0 1.0, via core/audio/sampler.py; instruments: gong2, sus_cymbal, crash, woodblock, frame_drum, bass_drum, log_drum, erhu, oboe, cellos, contrabass)
+- Karoryfer Samples / sfzinstruments (aliexpress-erhu)
+- VS Chamber Orchestra: Community Edition (Versilian Studios)
+- Versilian Community Sample Library (Versilian Studios)
+
+Sound effects: synthesized (numpy / core/audio/sfx.py + demo/mix.py). Score: demo/music/score.py (original composition).
+
+═════════════════════════════════════════════════════════════════
+26. Lemo Opuscar — Drzeworyt ukiyo-e (ukiyoe)
+LemoLab · Toward the Mountain · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/ukiyoe.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ukiyoe/demo/CREDITS
+
+Toward the Mountain · 山へ五景 — Ukiyo-e Lemo-Opuscar demo · asset sources & licenses
+
+Artwork     All drawn procedurally in code (print.js / nature.js / traveler.js / views.js / wave.js):
+            paper, woodgrain, baren rubbing, woodblock colour separations, characters, landscapes, the wave.
+            Original compositions; no existing print, character, logo or brand is reproduced.
+Music       Original score (music/score.py). Shamisen = physical model (core/audio/pluck.py, no samples).
+            Shakuhachi = processed samples "flute" (VSCO 2 CE, Versilian Studios, CC0 1.0) and "recorder" (VCSL, CC0 1.0).
+            Taiko / hyoshigi = synthesis + samples "gran_cassa", "toms", "frame_drum", "woodblock" (VCSL, CC0 1.0),
+            "claves" (FreePats world percussion, CC0 1.0).
+            Samples (CC0): Versilian Studios VSCO 2 CE & VCSL, FreePats — with thanks.
+Sound FX    Synthesized in code (mix.py + core/audio/sfx.py). No recordings.
+Voice       Kokoro TTS v1.0 (kokoro-onnx), Apache-2.0 — voice am_adam.
+Fonts       Shippori Mincho B1 (FONTDASU), Yuji Syuku (Kinuta Font Factory) — Google Fonts, SIL Open Font License 1.1.
+            fonts/ holds the unmodified latin subset and text= kanji subsets served by fonts.gstatic.com.
+Reference   Grammar studied (not copied): Katsushika Hokusai "Thirty-six Views of Mount Fuji", Utagawa Hiroshige
+            travel & rain prints, the anime "Mononoke" (2007), Japanese handscroll format.
+
+═════════════════════════════════════════════════════════════════
+27. Lemo Opuscar — Czerwona wycinanka (papercut-red)
+LemoLab · Nian Comes to Town · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/papercut-red.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/papercut-red/demo/CREDITS
+
+Nian Comes to Town — Red Paper-cut (Lemo-Opuscar demo)
+All visuals are procedurally generated in code (Canvas2D): paper textures, cut patterns, characters, village, lighting. No images or footage used.
+
+Fonts
+- Fraunces by Undercase Type (Phaedra Charles, Flavia Zimbardi) — SIL Open Font License 1.1 (fonts/OFL-Fraunces.txt)
+- Ma Shan Zheng by Ma Shan Zheng — SIL Open Font License 1.1 (fonts/OFL-MaShanZheng.txt)
+
+Voice
+- Kokoro-82M (hexgrad), voice af_sarah — Apache License 2.0, via kokoro-onnx (MIT)
+
+Music (original composition, music/score.py)
+- Samples (CC0 1.0): VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios / Sam Gossner) — flute, dan tranh, woodblock, gong, frame drum
+- Erhu: Karoryfer Samples "aliexpress-erhu" (CC0 1.0)
+- Pipa: physical-model plucked string (core/audio/pluck.py), original synthesis
+
+Sound effects
+- All synthesized in mix.py (numpy / scipy), original.
+
+Speech check: faster-whisper (MIT), OpenAI Whisper base.en weights (MIT)
+
+═════════════════════════════════════════════════════════════════
+28. Lemo Opuscar — Wycinanka w lampionie (paper-lantern)
+LemoLab · The Last Night Train · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/paper-lantern.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/paper-lantern/demo/CREDITS
+
+The Last Night Train · 末班夜车 — Paper-cut Lightbox 纸雕灯影 (Lemo-Opuscar demo)
+LemoLab × Claude Opus 5.5
+
+Story, picture, score and sound are made in code in this folder. Every paper layer, the train, the stations and the end card
+are drawn by src/ (Canvas2D paper layers + three.js renderer). No photos, footage or generated images are used.
+The line and its stations are fiction (see FACTS.md).
+
+Narration
+- Kokoro TTS (kokoro-onnx, model Kokoro-82M v1.0, voice bm_george), Apache License 2.0
+  https://github.com/thewh1teagle/kokoro-onnx · https://huggingface.co/hexgrad/Kokoro-82M
+  Generated offline with core/tts/tts.py and checked with core/tts/asr_check.py (faster-whisper base.en, MIT).
+
+Music (written for this film, played on sampled instruments by core/audio/sampler.py)
+- Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  Instruments: glockenspiel, bowed vibraphone, harp, flute, solo violin, violins, violins tremolo, violas, cellos, contrabass, piano.
+
+Sound effects
+- Procedural (core/audio/sfx.py and mix.py): snow wind, river, sea, room tone, wheel clacks, rumble, horn, brake hiss,
+  lamp clicks, shimmer, tunnel whooshes, paper.
+
+Fonts (SIL Open Font License 1.1; fetched into fonts/ by tools/fonts.py, licence texts alongside)
+- Cormorant Garamond — Christian Thalmann (Catharsis Fonts), https://github.com/CatharsisFonts/Cormorant
+- Noto Serif SC (subset to the characters the film uses) — Adobe / Google, https://github.com/notofonts/noto-cjk
+
+Picture engine
+- three.js r170 (MIT), loaded from the library's node_modules.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Piano: “Salamander Grand Piano V3”, Alexander Holm, CC BY 3.0.
+
+═════════════════════════════════════════════════════════════════
+29. Lemo Opuscar — Risograf (risograph)
+LemoLab · Sunday Ride · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/risograph.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/risograph/demo/CREDITS
+
+Sunday Ride — Risograph Print demo · credits
+
+All artwork, animation, character designs, music and sound effects are original and generated by code in this folder.
+
+Fonts (SIL Open Font License 1.1)
+- Jost — Owen Earl (indestructible type*) — fonts/Jost.ttf, license fonts/Jost-OFL.txt — https://github.com/google/fonts/tree/main/ofl/jost
+- Bricolage Grotesque — Mathieu Triay — fonts/Bricolage.ttf, license fonts/Bricolage-OFL.txt — https://github.com/google/fonts/tree/main/ofl/bricolagegrotesque
+
+Voice
+- Kokoro-82M (Apache-2.0) via kokoro-onnx, voice am_adam — core/tts/
+
+Music
+- Original bossa nova score, synthesized in numpy/numba (Karplus–Strong nylon guitar and upright bass, additive vibraphone, whistle, filtered-noise percussion) — music/score.py. No samples used.
+
+Sound effects
+- Synthesized in mix.py and music/bell.py (riso drum and paper feed, bicycle bell, brake, bread crunch, pigeon wings and coo, water, church bell, birds).
+
+Ink colours
+- Spot-ink hex values approximate the public Riso ink colour names Blue, Yellow and Fluorescent Pink (used as colour references only).
+
+═════════════════════════════════════════════════════════════════
+30. Lemo Opuscar — Akta w rastrze (halftone-dossier)
+LemoLab · Case File: Chubby · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/halftone-dossier.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/halftone-dossier/demo/CREDITS
+
+Halftone Dossier demo — 《胖橘案卷 Case File: Chubby》 (30.0 s)
+Credits and licences for everything used in this folder.
+
+PICTURE
+- All artwork (cat, props, halftone dots, stamps, paper texture, grain, transitions) is drawn procedurally
+  by code in index.html (SVG + Canvas 2D). No images, textures, photos or 3D assets are used.
+- Rendering: Playwright (playwright-core 1.63.0, Apache-2.0) driving Chromium headless shell;
+  encoding with FFmpeg (libx264, LGPL/GPL).
+
+MUSIC AND SOUND EFFECTS
+- Original score and all SFX synthesized from scratch by music.py (NumPy + SciPy, BSD-3-Clause).
+  No samples, loops or third-party recordings. Written for this film; free to reuse with the repo.
+
+VOICE
+- None. The film has no narration and no TTS; all storytelling is on-screen Chinese title cards.
+
+FONTS (downloaded from Google Fonts by fetch_fonts.mjs into fonts/ + fonts.css; all SIL Open Font License 1.1)
+- Noto Serif SC (weight 900)            — Google / Adobe (Source Han Serif)   — OFL 1.1   headlines 为什么 / 测试重力 / 结论
+- Noto Sans SC (weights 500, 900)       — Google / Adobe (Source Han Sans)    — OFL 1.1   captions, stamps, profile text
+- ZCOOL KuaiLe (站酷快乐体, 400)        — ZCOOL                               — OFL 1.1   cute lines 喵 / 太可爱了 / 呼噜～
+- Bagel Fat One (400)                   — Kyungwon Kim (JAMO)                 — OFL 1.1   CHUBBY, giant numerals 01/03, 99+
+- JetBrains Mono (weights 500, 800)     — JetBrains                           — OFL 1.1   case numbers, HUD, clock, cm ruler
+  OFL text: https://openfontlicense.org  ·  sources: https://fonts.google.com
+  The woff2 files in fonts/ are the unmodified Google Fonts unicode-range slices (f0–f392).
+
+CREDIT LINE IN THE FILM
+- End card (26.8–30 s): 「本片由 Claude 用代码一帧一帧画完。胖橘表示：全程没有配合。」
+  Bottom line of the end card (27.6–30 s): "LemoLab × Claude Opus 5.5".
+
+═════════════════════════════════════════════════════════════════
+31. Lemo Opuscar — Drzeworyt (woodcut)
+LemoLab · The Bell Founder · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/woodcut.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/woodcut/demo/CREDITS
+
+The Bell Founder — a Woodcut Print demo (Lemo-Opuscar · LemoLab × Claude Opus 5.5)
+
+Everything in the picture is drawn in code (engine/, *.js): no generated images, no traced artwork.
+
+Voice
+  Kokoro-82M TTS, voice am_onyx (speed 0.88) — Apache-2.0 (hexgrad/Kokoro-82M)
+
+Music (original score, music/score.py)
+  VS Chamber Orchestra: Community Edition — Versilian Studios, CC0
+  Versilian Community Sample Library (VCSL) — Versilian Studios, CC0
+  Anvil: original numpy modal synthesis (no samples)
+
+Sound effects (mix.py)
+  All foley and the bell synthesised in numpy/scipy (wood, paper, brass, clay, fire, molten metal, modal bell)
+
+Type
+  IM Fell English / IM Fell English SC / IM Fell English Italic — Igino Marini, SIL Open Font License 1.1 (fonts/OFL-IMFell.txt)
+
+Images
+  core/assets/polyhaven/walnut_diff.jpg — "American Walnut Veneer", Poly Haven, CC0 (the table under the block, 7–9 s)
+  assets/bearded_man_cc0.jpg — "Bearded man smoking pipe", CC0 photo by ThuyHaBich (Pixabay, via Wikimedia Commons),
+    https://commons.wikimedia.org/wiki/File:Bearded_man_smoking_pipe-3013924.jpg (1920 px copy, not in the repo);
+    used only for the filter test still demo/stills/frame_filter.jpg, not in the film
+
+═════════════════════════════════════════════════════════════════
+32. Lemo Opuscar — Miedzioryt (engraving)
+LemoLab · The Honeybee, Plate VII · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/engraving.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/engraving/demo/CREDITS
+
+The Honeybee, Plate VII — Copperplate Engraving (Lemo-Opuscar)
+All drawings, lettering layout, animation, sound effects and music are original and generated by code in this folder.
+
+MUSIC (music/score.py, original composition, D major, 96 BPM)
+Harpsichord; solo violin, violins, violas, cellos, contrabass (pizzicato and arco).
+Samples (CC0): VS Chamber Orchestra: Community Edition and the Versilian Community Sample Library (Versilian Studios).
+
+SOUND EFFECTS
+Synthesised in mix.py with numpy / core/audio/sfx.py: burin scrape and plate ring, swarf pings, press roller,
+paper peel, granular hatching, pen scratch, water drop, wet brush, tissue rustle, room tone.
+
+VOICE
+Kokoro-82M (Apache-2.0) via kokoro-onnx, voice bm_fable (en-gb).
+
+FONTS (SIL Open Font License 1.1, OFL.txt in fonts/)
+Bodoni Moda (engraved roman capitals and italics) · Pinyon Script (copperplate script notes and subtitles).
+
+ANATOMY REFERENCE (reference only, nothing traced or copied)
+Honeybee wing venation, hamuli and corbicula after the public-domain diagrams in R. E. Snodgrass,
+"Anatomy and Physiology of the Honeybee" (1925) and "The Anatomy of the Honey Bee" (USDA Bulletin 18, 1910).
+Facts: compound eye of the worker ≈ 5,400 ommatidia ("more than five thousand"; Streinzer et al. 2013); a worker's lifetime yield
+≈ 1/12 teaspoon of honey (commonly cited figure from beekeeping extension literature).
+
+STYLE REFERENCES (grammar only, nothing copied)
+19th-century natural-history plates (Haeckel, Audubon, Westwood, the Encyclopaedia Britannica copperplates);
+Hogarth and Doré for burin line and cross-hatching; hand-coloured plates for the watercolour washes.
+The burin line engine (engine/) grew out of an earlier, unpublished LemoLab engine; everything it needs is in this folder.
+
+═════════════════════════════════════════════════════════════════
+33. Lemo Opuscar — Plakat sitodrukowy (silkscreen-poster)
+LemoLab · The Long Way Home · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/silkscreen-poster.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/silkscreen-poster/demo/CREDITS
+
+The Long Way Home 绕远路回家 · Silkscreen Travel Poster demo
+LemoLab × Claude Opus 5.5
+
+Picture: drawn in code (Canvas 2D, engine/silk.js). Landmarks (Temple of Heaven, Hagia Sophia, Eiffel Tower, the Obelisco and
+La Boca's houses) are stylised silhouettes drawn as paths from their general shape, not traced from photographs. No logos, no brands,
+no maps. The traveller and the trip are fiction; the distances and years on the stubs are facts, with sources in FACTS.md.
+
+Fonts (SIL Open Font License 1.1; licences in fonts/, files fetched by tools/fetch_fonts.sh):
+  Big Shoulders Display — Patric King / Google Fonts
+  Outfit — Rodrigo Fuenzalida / Google Fonts
+  Noto Sans SC — Adobe / Google
+
+Voice: Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, voice bf_emma. Checked with faster-whisper (MIT), model base.en.
+
+Music (original score, music/compose.py) and sound (procedural foley and ambience, mix.py):
+  guitar_nylon, accordion, world_perc (darbuka) — FreePats project (freepats.zenvoid.org), CC0
+  jazz_bass — Karoryfer Samples "Sneakybass" / sfzinstruments, CC0
+  glockenspiel, harmonica, snare2 (taps), shaker, cajon — Versilian Community Sample Library (Versilian Studios), CC0
+  sus_cymbal — Versilian Studios Chamber Orchestra 2 Community Edition (VSCO 2 CE), CC0
+  Squeegee, ink, screen, paper, clamp, wind, water, birds, gulls, ferry horn, bicycle bell and crickets: synthesized in code
+  (core/audio/sfx.py + mix.py).
+
+═════════════════════════════════════════════════════════════════
+34. Lemo Opuscar — Długie ujęcie w druku (printed-long-take)
+LemoLab · Thirty-Three Cranes · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/printed-long-take.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/printed-long-take/demo/CREDITS
+
+Thirty-Three Cranes (三十三只) — Printed Long Take (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+A film about a real place and real counts (see FACTS.md). No photographs, footage, scans, maps, 3D models or AI-generated
+images: the valley, river, bridge, trees, cranes, sky, board and paper are drawn in code (world.js, look.js, textures.js,
+props.js, scene.js). The bridge's name on the plate is the real name; the plate, thermometer, board, notice and seal are ours.
+
+FONTS (SIL Open Font License 1.1; not in git, build.sh downloads it from github.com/google/fonts)
+- Noto Serif SC (variable, NotoSerifSC[wght].ttf) — Google, instanced at weight 700 and subset by tools/subset.py to the
+  characters the film prints (fonts/NotoSerifSC-700.woff2). Licence text: fonts/OFL-NotoSerifSC.txt
+
+NARRATION
+- Microsoft edge-tts (online neural voices): en-US-AvaNeural for the English version, zh-CN-XiaoxiaoNeural for the Chinese
+  one. The text is the film's own (lines_en.json, lines_zh.json).
+
+MUSIC & SOUND
+- Original score and sound design written for this film in audio.py: synthesis in numpy through the library's
+  core/audio/sfx.py (river, frost, wind, wings, snow, pecking, knife, block, torn paper, seal, and the cranes' calls,
+  synthesised: no recording), plus sampled instruments through core/audio/sampler.py: bowed vibraphone, harp, horn,
+  cellos, violas, violins (sustain, tremolo), contrabass (sustain, pizzicato), xylophone, glockenspiel, hand chimes,
+  timpani, gran cassa.
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library
+  (Versilian Studios). Downloaded with sh tools/fetch.sh instruments vsco2ce | vcsl.
+
+CODE
+- Rendering, speech, sampler and mastering tools from Lemo-Opuscar (MIT), used from the library. three.js (MIT).
+
+FACTS
+- Every number and claim on screen and in the narration, with its source and quoted wording: FACTS.md.
+
+═════════════════════════════════════════════════════════════════
+35. Lemo Opuscar — Szwajcarska grafika w ruchu (swiss-motion)
+LemoLab · Five Rules for a Poster · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/swiss-motion.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/swiss-motion/demo/CREDITS
+
+Five Rules for a Poster — Swiss Motion Graphics · LemoLab × Claude Opus 5.5
+
+Picture, typography, motion, score composition, foley: generated by code in this folder (original).
+
+Fonts (SIL Open Font License 1.1):
+- Archivo — The Archivo Project Authors (Omnibus-Type), https://github.com/Omnibus-Type/Archivo  (fonts/OFL-Archivo.txt)
+- UnifrakturMaguntia — j. 'mach' wust, Peter Wiegel  (fonts/OFL-UnifrakturMaguntia.txt) — only in the "wrong typeface" gag
+- DM Serif Display — Colophon Foundry / Google, based on Source Serif by Adobe  (fonts/OFL-DMSerifDisplay.txt) — only in the "wrong typeface" gag
+
+Music samples:
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- Electric bass: FreePats project (freepats.zenvoid.org), CC0 1.0
+- Glockenspiel: Versilian Community Sample Library (Versilian Studios), CC0 1.0
+- Arpeggio synth, square lead, glide: numpy synthesis (original)
+
+Voice: Kokoro-82M (Apache-2.0) via kokoro-onnx, voice af_sarah.
+Speech check: faster-whisper (MIT).
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Drums MuldjordKit / Lars Muldjord · CC BY 4.0.
+
+═════════════════════════════════════════════════════════════════
+36. Lemo Opuscar — Czołówka szpiegowska lat 60. (spy-titles)
+LemoLab · The Velvet Cipher · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/spy-titles.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/spy-titles/demo/CREDITS
+
+The Velvet Cipher — 60s Spy Title Sequence (Lemo-Opuscar · LemoLab × Claude Opus 5.5)
+
+All visuals, characters, title lettering, music and sound effects are original and generated by code in this directory.
+
+FONTS (SIL Open Font License 1.1)
+- League Gothic — The League of Moveable Type (fonts/LeagueGothic.ttf, license fonts/LeagueGothic-OFL.txt)
+- League Spartan — The League of Moveable Type (fonts/LeagueSpartan.ttf, license fonts/LeagueSpartan-OFL.txt)
+
+LIBRARIES
+- opentype.js 1.3.4 — Frederik De Bleser, MIT License (vendor/opentype.min.js, vendor/opentype-LICENSE.txt)
+
+VOICE
+- Kokoro TTS (Apache-2.0), voice bm_george
+
+MUSIC — original score by music/score.py, played with the repo sampler (core/audio):
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- Samples (CC0): FreePats project (freepats.zenvoid.org), Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios)
+
+SOUND EFFECTS — synthesized in mix.py (no recorded samples).
+
+Style references studied for grammar only (no material used): Saul Bass title sequences (North by Northwest, Anatomy of a Murder, Vertigo); Kuntzel + Deygas, Catch Me If You Can (2002).
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Drums: “MuldjordKit” by Lars Muldjord, CC BY 4.0.
+
+═════════════════════════════════════════════════════════════════
+37. Lemo Opuscar — Art déco (art-deco)
+LemoLab · Midnight at the Starlight Hotel · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/art-deco.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/art-deco/demo/CREDITS
+
+Midnight at the Starlight Hotel — Lemo-Opuscar · Art Deco demo
+LemoLab × Claude Opus 5.5
+
+Picture: everything drawn in code (Canvas2D), no generated images, no third-party artwork.
+Story, characters, score and sound design: original (Lemo-Opuscar).
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/):
+  Limelight — Nicole Fally (Sorkin Type)
+  Poiret One — Denis Masharov
+  Josefin Sans — Santiago Orozco
+  Italiana — Santiago Orozco
+
+Voices: Kokoro-82M (Apache 2.0), voices bm_fable (announcer), am_puck (bellboy).
+
+Music samples:
+  Piano: "Salamander Grand Piano V3" by Alexander Holm, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  CC0: VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios);
+       Karoryfer Samples / sfzinstruments.
+  All sound effects synthesised in code (numpy).
+
+References (grammar only, nothing copied): A. M. Cassandre posters; Chrysler Building / Rockefeller Center ornament;
+Busby Berkeley overhead choreography (1930s); The Great Gatsby (2013) title sequence; Gershwin-era symphonic jazz.
+
+═════════════════════════════════════════════════════════════════
+38. Lemo Opuscar — Rysunek techniczny (blueprint) (blueprint)
+LemoLab · Patent Pending: The Cloud Catcher · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/blueprint.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/blueprint/demo/CREDITS
+
+Blueprint · Patent Pending: The Cloud Catcher — credits
+
+Fonts (SIL Open Font License 1.1), in demo/fonts/
+- Architects Daughter — Kimberly Geswein — https://github.com/google/fonts/tree/main/ofl/architectsdaughter
+- B612 / B612 Mono — PolarSys / Airbus — https://github.com/google/fonts/tree/main/ofl/b612 , ofl/b612mono
+- Allura — Rob Leuschke (TypeSETit) — https://github.com/google/fonts/tree/main/ofl/allura
+
+Voice
+- Kokoro-82M (Apache-2.0), voice bm_daniel, via core/tts (kokoro-onnx)
+
+Music (original composition, rendered with core/audio/sampler.py)
+- Harpsichord, harp: VCSL (CC0 1.0) — https://github.com/sgossner/VCSL
+- Bassoon staccato, violins/cellos spiccato, string sustains: VSCO 2 Community Edition (CC0 1.0) — https://github.com/sgossner/VSCO-2-CE
+
+Sound effects
+- All synthesized in code (demo/mix.py, core/audio/sfx.py). No recorded samples.
+
+Everything else (paper, drawing engine, machine, characters, story) is original code in this directory.
+The fictional inventor "Cornelius Wrenfield", drawing number and dates are invented.
+
+═════════════════════════════════════════════════════════════════
+39. Lemo Opuscar — Witraż (stained-glass)
+LemoLab · The Dragon of the East Window · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/stained-glass.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/stained-glass/demo/CREDITS
+
+The Dragon of the East Window — a Stained Glass film (Lemo-Opuscar · LemoLab × Claude Opus 5.5)
+
+All images, characters, glass, lead, stone and light are drawn procedurally in code (no image assets).
+Story, melody and characters are original.
+
+Narration: Kokoro TTS (kokoro-onnx, voice bf_alice), Apache-2.0.
+Music: original score written in code with the repo sampler (core/audio/sampler.py).
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios).
+Foley: synthesized in mix.py (glass modes, crack, lead creak, air, stone hall), no recordings.
+
+Fonts (SIL Open Font License 1.1):
+- Cinzel — Natanael Gama (carved title and end card)
+- IM Fell English — Igino Marini (subtitle banderole)
+- Cormorant Garamond, Uncial Antiqua (downloaded, used only on test pages)
+Licences in demo/fonts/OFL-*.txt.
+
+═════════════════════════════════════════════════════════════════
+40. Lemo Opuscar — Piktogramy w ruchu (pictogram-motion)
+LemoLab · Left Behind · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/pictogram-motion.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/pictogram-motion/demo/CREDITS
+
+LEFT BEHIND 被落下的伞 — Pictogram Motion (象形运动图形) demo of the Lemo-Opuscar library
+LemoLab × Claude Opus 5.5
+
+Picture
+- Made entirely in code (Canvas2D): engine.js, film.js. No generated images, no photos, no third-party artwork.
+- No real event, city, brand, logo or slogan appears. "Line 4", the street names, the depot and the number 313 are fiction.
+
+Fonts (SIL Open Font License 1.1; licence texts in fonts/, files fetched by tools/fetch_fonts.sh)
+- Inter Tight — The Inter Tight Project Authors (OFL)
+- DM Mono — The DM Mono Project Authors (OFL)
+- Noto Sans SC — Google / Adobe (OFL)
+
+Voice
+- Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx (MIT), voice bf_emma. Checked with faster-whisper (MIT), model base.en.
+
+Music and sound
+- Original score and foley (mix.py): numpy/scipy synthesis plus sampled instruments.
+- Samples (CC0): FreePats project (freepats.zenvoid.org) — electric_bass, world_perc (claves);
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — crash, log_drum;
+  Versilian Community Sample Library (Versilian Studios) — marimba, vibraphone_bowed, glockenspiel, shaker, hihat, claps, frame_drum.
+
+Facts
+- None. The story is fiction; no statistic is claimed.
+
+═════════════════════════════════════════════════════════════════
+41. Lemo Opuscar — Terminal ASCII / CRT (ascii-crt)
+LemoLab · Tranquility.log · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/ascii-crt.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ascii-crt/demo/CREDITS
+
+TRANQUILITY.LOG — credits
+Font: VT323 by Peter Hull, SIL Open Font License 1.1 (demo/fonts/OFL-VT323.txt), https://github.com/google/fonts/tree/main/ofl/vt323
+Voice: Kokoro-82M (Apache-2.0) via kokoro-onnx, voice am_echo; processed in demo/voice_fx.py
+Speech check: faster-whisper base.en (MIT)
+Music: original, synthesized from scratch in demo/music/score.py (no samples)
+Foley: all synthesized in demo/mix.py (no recordings)
+Pictures: all drawn by code as characters (demo/art.js, demo/term.js, demo/main.js); continent outlines are hand-typed coarse lon/lat polygons (geographic facts)
+CRT post adapted from core/post/crt.js
+
+═════════════════════════════════════════════════════════════════
+42. Lemo Opuscar — Opowieść danymi (dataviz)
+LemoLab · A Hundred Summers · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/dataviz.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/dataviz/demo/CREDITS
+
+A Hundred Summers — Data Storytelling (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+DATA
+- NASA GISS Surface Temperature Analysis (GISTEMP v4), GISTEMP Team, NASA Goddard Institute for Space Studies.
+  File: GLB.Ts+dSST.csv (global land–ocean temperature index), column JJA (June–August mean), anomaly vs 1951–1980, °C.
+  https://data.giss.nasa.gov/gistemp/ — US Government work, public domain. Retrieved 2026-09-26; copied unchanged to data/.
+  The 2026 value (+1.28 °C) is preliminary and may be revised by later GISTEMP releases.
+- Colour ramp: ColorBrewer RdBu family (Cynthia Brewer, Apache License 2.0), used the way the "warming stripes" are made
+  (centred on a reference-period mean, symmetric span). Grammar reference only; no stripes graphic is copied.
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/)
+- Newsreader — Production Type
+- Caveat — Impallari Type
+- IBM Plex Mono — IBM
+
+VOICE
+- Kokoro-82M (hexgrad), voice af_alloy, Apache License 2.0; run locally via kokoro-onnx.
+
+MUSIC & SOUND
+- Original score and all sound effects synthesized in numpy (music/score.py, mix.py). No samples, except:
+- Music-box note (1958): physical model from core/audio/pluck.py (original code, no recording).
+
+PICTURES
+- All drawn in code (engine.js). Story and annotations are fiction; every data value is real.
+
+═════════════════════════════════════════════════════════════════
+43. Lemo Opuscar — Infografika izometryczna (iso-infographic)
+LemoLab · From Bean to Cup · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/iso-infographic.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/iso-infographic/demo/CREDITS
+
+From Bean to Cup — Isometric Infographic · Lemo-Opuscar · LemoLab × Claude Opus 5.5
+
+All picture is drawn in code (Canvas 2D). No generated or photographic imagery.
+
+Font
+- Jost (Owen Earl / indestructible type*), SIL Open Font License 1.1 — demo/fonts/Jost.ttf, licence demo/fonts/Jost-OFL.txt
+
+Voice
+- Kokoro-82M TTS (hexgrad), Apache-2.0, voice bf_alice — via core/tts (kokoro-onnx)
+
+Music (original composition, demo/music/score.py) — sampled instruments via core/audio/sampler.py
+- FreePats project (freepats.zenvoid.org): guitar_nylon, kalimba, world_perc — CC0 1.0
+- Versilian Community Sample Library (VCSL, Versilian Studios): shaker, cajon, conga — CC0 1.0
+- Karoryfer Samples / sfzinstruments (Sneakybass): jazz_bass — CC0 1.0
+
+Sound effects
+- All foley and ambience synthesised in demo/mix.py (numpy/scipy), building on core/audio/sfx.py.
+
+Isotype reference (grammar only): Otto Neurath & Gerd Arntz. All icons here are original.
+
+═════════════════════════════════════════════════════════════════
+44. Lemo Opuscar — Ciemna prezentacja produktu (dark-keynote)
+LemoLab · Room to Think · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/dark-keynote.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/dark-keynote/demo/CREDITS
+
+Room to Think — Dark Tech Keynote · Lemo-Opuscar · LemoLab × Claude Opus 5.5
+
+Picture
+- All UI, icons, photos, windows and typography layouts are drawn in code (demo/engine.js). No generated or stock images.
+- "Tidy" is a fictional app. No real product, brand, logo or system interface appears.
+
+Fonts (SIL Open Font License 1.1, licence files in demo/fonts/)
+- Inter — Rasmus Andersson (rsms/inter)
+- Inter Tight — Rasmus Andersson
+- JetBrains Mono — The JetBrains Mono Project Authors
+
+Voice
+- Kokoro TTS v1.0 (hexgrad/Kokoro-82M, Apache-2.0), voice af_kore, via kokoro-onnx
+
+Music (original composition, demo/music/score.py)
+- Samples: VCSL — Versilian Community Sample Library (CC0 1.0): marimba, vibraphone (hard mallets), vibraphone (bowed), glockenspiel
+- Pad, pulse, shaker and rise are synthesised in numpy
+
+Sound design
+- All foley and ambience synthesised in numpy (demo/mix.py, core/audio/sfx.py)
+
+═════════════════════════════════════════════════════════════════
+45. Lemo Opuscar — Żywy screencast (living-screencast)
+LemoLab · Clawd Moves In · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/living-screencast.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/living-screencast/demo/CREDITS
+
+Living Screencast · "Clawd Moves In" (59.4 s) — LemoLab × Claude Opus 5.5 · Unofficial fan film, not affiliated with Anthropic.
+Clawd and the Claude app interface are redrawn from scratch in HTML/CSS/SVG (no screenshots); they belong to Anthropic.
+
+Voice: Kokoro-82M (hexgrad, Apache 2.0) via kokoro-onnx, voice am_michael. Checked with faster-whisper medium.en.
+Fonts (SIL OFL 1.1): Inter (Rasmus Andersson), Newsreader (Production Type), JetBrains Mono (JetBrains). Licences in fonts/.
+Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Samples (CC0): Karoryfer Samples / sfzinstruments (jazz bass), VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios) — glockenspiel, violins, claps, shaker.
+Chiptune voice of Clawd, UI foley and all sound effects: synthesised in sound.py.
+
+═════════════════════════════════════════════════════════════════
+46. Lemo Opuscar — Hologram sci-fi (HUD) (hologram-hud)
+LemoLab · Volt · Spec Scan · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/hologram-hud.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/hologram-hud/demo/CREDITS
+
+Volt · Spec Scan — Sci-fi Hologram HUD · Lemo-Opuscar · LemoLab × Claude Opus 5.5
+
+Picture
+- Every wireframe, HUD element, grid and light effect is drawn in code (demo/engine/holo.js, demo/engine/hud.js). No generated or stock images.
+- "VOLT CE-01" (city e-bike) and "KITE M2" (drone, content-swap test) are fictional products; models are built from code primitives (demo/models/gen_*.mjs). No real product, brand or logo appears.
+
+Fonts (SIL Open Font License 1.1, licence files in demo/fonts/)
+- Rajdhani — Indian Type Foundry
+- Share Tech Mono — Carrois Apostrophe
+
+Voice
+- Kokoro TTS v1.0 (hexgrad/Kokoro-82M, Apache-2.0), voice af_heart, via kokoro-onnx
+
+Music
+- Original composition, synthesised in numpy (demo/music/score.py). No samples.
+
+Sound design
+- All UI sounds, mechanical foley and ambience synthesised in numpy (demo/mix.py, core/audio/sfx.py)
+
+═════════════════════════════════════════════════════════════════
+47. Lemo Opuscar — Mapa metra (transit-map)
+LemoLab · 6 Kilometres · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/transit-map.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/transit-map/demo/CREDITS
+
+6 Kilometres (6 公里) — Transit Map (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+Unofficial fan film, not affiliated with Shanghai Shentong Metro or Transport for London. No operator logo, branded
+line bullet or official map is used: the schematic, its geometry and every mark are our own drawing in code.
+Line colours and station names are public facts (see FACTS.md).
+
+IMAGES, FOOTAGE, MODELS
+- None. The map, paper, table, tunnel, counter and station plate are drawn in code (net.js, film.js, gl.js,
+  timeline.js). No photographs, no scans, no AI-generated images, no 3D models.
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/; not in git, build.sh downloads them from github.com/google/fonts)
+- Inter (variable, Inter[opsz,wght].ttf) — The Inter Project Authors (Latin text, figures, counter drums)
+  fonts/OFL-Inter.txt
+- Noto Sans SC (variable, NotoSansSC[wght].ttf) — Google / Adobe (Chinese text), subset by tools/subset.py to the
+  characters the film prints (fonts/NotoSansSC-sub.ttf)
+  fonts/OFL-NotoSansSC.txt
+
+MUSIC & SOUND
+- Original score and sound design, written for this film in audio.py: synthesis in numpy (tunnel rumble, wheel and
+  rail clacks, horn, risers, whistle, water bed, felt-tip glide, counter ticks) through the library's core/audio/sfx.py,
+  plus sampled instruments played through the library's core/audio/sampler.py:
+  bass drum, cellos (sustain, spiccato), clarinet staccato, contrabass (sustain, pizzicato), crash cymbal, flute
+  staccato, glass, glockenspiel, gran cassa, harp, hi-hat, horn (sustain, staccato), marimba, oboe staccato, snare
+  (two kits), suspended cymbal, timpani, trombone, trumpet staccato, tubular bells, vibraphone (soft, hard, bowed),
+  violas, violins (sustain, pizzicato, spiccato), woodblock, xylophone.
+- Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian
+  Studios), Versilian Community Sample Library (Versilian Studios). Downloaded with sh tools/fetch.sh instruments
+  freepats | vsco2ce | vcsl.
+
+FACTS
+- See FACTS.md: The Paper (澎湃新闻) and the Shanghai Metro official WeChat account, Xinhua, Xinmin Weekly, Jiefang
+  Daily, Beijing Youth Daily, London Transport Museum, Transport for London. Every figure on screen is quoted there.
+
+═════════════════════════════════════════════════════════════════
+48. Lemo Opuscar — Izometryczna książeczka (isometric-picture-book)
+LemoLab · Seventy-Two Seats · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/isometric-picture-book.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/isometric-picture-book/demo/CREDITS
+
+Seventy-Two Seats (七十二个座位) — Isometric Picture Book (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+IMAGES, FOOTAGE, MODELS
+- None. The apron, terminal, jet bridge, aircraft, cabin, people and every mark are drawn in code (engine.js, kit.js,
+  plane.js, places.js, film.js). No photographs, no scans, no AI-generated images, no 3D models.
+- engine.js is the iso engine of the library's Isometric Infographic demo (MIT License, Copyright (c) 2026 LemoLab).
+
+FONTS (SIL Open Font License 1.1, licence texts in fonts/; not in git, build.sh downloads them from github.com/google/fonts)
+- Noto Serif SC (variable, NotoSerifSC[wght].ttf) — Google / Adobe (Chinese type and subtitles), subset by tools/subset.py
+  to the characters the film uses (fonts/NotoSerifSC-sub.ttf)
+  fonts/OFL-NotoSerifSC.txt
+- Newsreader (variable, Newsreader[opsz,wght].ttf) — Production Type (Latin type, numbers, English subtitles)
+  fonts/OFL-Newsreader.txt
+
+NARRATION
+- Text written for this film (lines.json, lines_en.json). Voices synthesised with Microsoft edge-tts
+  (zh-CN-XiaoxiaoNeural; en-US-AvaNeural for the English version), an online service: check Microsoft's terms before
+  commercial use. build.sh generates them; the audio is not in git.
+
+MUSIC & SOUND
+- Original score and sound design written for this film in audio.py: sampled instruments played through the library's
+  core/audio/sampler.py (upright piano, grand piano, vibraphone, glockenspiel, harp, cellos, contrabass pizzicato,
+  violins pizzicato, shaker) and synthesis through core/audio/sfx.py (jet whine, brakes, chime, wheels, bin lids,
+  paper flap, clock ticks, tug, beds of air).
+- Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library
+  (Versilian Studios). Downloaded with sh tools/fetch.sh instruments vsco2ce | vcsl | salamander.
+
+FACTS
+- Steffen & Hotchkiss (2012), Journal of Air Transport Management 18(1): 64–67. Every number in the film: FACTS.md.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Piano samples: “Salamander Grand Piano V3” by Alexander Holm, CC BY 3.0.
+
+═════════════════════════════════════════════════════════════════
+49. Lemo Opuscar — Płytka drukowana (circuit-board)
+LemoLab · Seven Milliseconds · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/circuit-board.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/circuit-board/demo/CREDITS
+
+Seven Milliseconds (七毫秒) — Circuit Board (Lemo-Opuscar) · LemoLab × Claude Opus 5.5
+
+No company, brand or logo appears. Converter stations and the hydropower station are named by place only. The boards,
+their layout, the charger and every mark are our own drawing in code. Real facts and their sources: FACTS.md.
+
+IMAGES, FOOTAGE, MODELS
+- None. Every board (corridor, city, street, charger, loss board) is drawn in code (src/). No photographs, no scans,
+  no map dataset (rivers, lakes, coast and city positions are hand-routed from approximate public coordinates),
+  no AI-generated images, no 3D models.
+
+LETTERING
+- "Routed", the single-line silkscreen font (src/font.js, Latin; src/hanzi.js, the 48 hanzi the boards print, hand-routed
+  on a 0/45/90-degree grid): original drawings for this film, not traced from any font.
+
+FONTS (SIL Open Font License 1.1; not in git, build.sh downloads the source from github.com/google/fonts)
+- Noto Sans SC (variable, NotoSansSC[wght].ttf) — Google / Adobe, instanced at weight 500 and subset by tools/subset.py to
+  the characters of the subtitles (fonts/NotoSansSC-Medium-sub.ttf). Licence: fonts/OFL-NotoSansSC.txt
+
+VOICE
+- Microsoft edge-tts (online service): zh-CN-XiaoxiaoNeural (Chinese, +20%), en-US-AvaNeural (English version),
+  generated by the library's core/tts/tts_zh.py and checked with core/tts/asr_check.py.
+
+MUSIC & SOUND
+- Original score and sound design written for this film in audio.py: synthesis in numpy (tones, gates, bells,
+  glockenspiel, kick, ticks, bass, arpeggio, pads, relays, water, cicadas, hum) through the library's core/audio/sfx.py.
+  No samples.
+
+CODE
+- Easing helpers from the library's core/lib.js.
+
+═════════════════════════════════════════════════════════════════
+50. Lemo Opuscar — Kreskówka lat 30. (rubber-hose)
+LemoLab · Coffee Cup Chase · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/rubber-hose.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/rubber-hose/demo/CREDITS
+
+Coffee Cup Chase — 1930s Rubber Hose Cartoon (Lemo-Opuscar · rubber-hose)
+LemoLab × Claude Opus 5.5
+
+Picture
+- All characters, props, backgrounds, film damage and titles drawn in code (Canvas2D) — original.
+
+Music (original composition, rendered with samples; see music/score.py)
+- VS Chamber Orchestra: Community Edition — Versilian Studios — CC0 1.0
+  (upright piano, trumpet incl. mute, trombone, clarinet, tuba, snare, kick, cymbals)
+- Versilian Community Sample Library (VCSL) — Versilian Studios — CC0 1.0 (xylophone, woodblock)
+- Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version,
+  licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) (toms)
+- Banjo: physical-modelling pluck (core/audio/pluck.py), slide whistle / spring / brush swish synthesized in numpy
+
+Sound effects
+- All foley synthesized in code (mix.py, core/audio/sfx.py)
+
+Voice
+- Kokoro TTS v1.0 (Apache-2.0), voice bm_lewis
+
+Fonts (SIL Open Font License 1.1, license files in fonts/)
+- Shrikhand (Jonny Pinhorn), Limelight (Nicole Fally / Sorkin Type), IM Fell English SC (Igino Marini)
+
+═════════════════════════════════════════════════════════════════
+51. Lemo Opuscar — Anime lat 80. (cel-anime-80s)
+LemoLab · City Lights, 1987 · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/cel-anime-80s.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/cel-anime-80s/demo/CREDITS
+
+# Credits & licenses — City Lights, 1987 (80s Cel Anime demo)
+
+| Asset | Source | License |
+|---|---|---|
+| Original score (`music/score.py` → `score.wav`, stems) | synthesized from scratch in numpy/numba for this demo | same as this repository |
+| Sound design / foley (`mix.py`) | synthesized in numpy (uses `core/audio/sfx.py`) | same as this repository |
+| All drawings, backgrounds, animation, film look | Canvas 2D + WebGL code in this folder | same as this repository |
+| Voices (`voices/*.wav`) | Kokoro TTS v1.0 (hexgrad/Kokoro-82M, kokoro-onnx), voices `af_bella`, `am_michael` | Apache 2.0 |
+| Font: Dela Gothic One | artakana — Google Fonts | SIL OFL 1.1 (`fonts/OFL-DelaGothicOne.txt`) |
+| Font: Kanit | Cadson Demak — Google Fonts | SIL OFL 1.1 (`fonts/OFL-Kanit.txt`) |
+| Font: Barlow Semi Condensed | Jeremy Tribby — Google Fonts | SIL OFL 1.1 (`fonts/OFL-Barlow.txt`) |
+
+Inspired by 1980s Japanese cel animation. All characters, vehicles, places and the story are original; no existing work's characters, mecha, logos or shots are reproduced. Neon signs use generic words only.
+
+═════════════════════════════════════════════════════════════════
+52. Lemo Opuscar — Kreskówka sci-fi (scifi-toon)
+LemoLab · Coffee Run · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/scifi-toon.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/scifi-toon/demo/CREDITS
+
+Coffee Run — Sci-Fi Sitcom Toon demo · asset sources & licenses
+
+Music        Original score, synthesized in code (music/score.py, numpy). No samples.
+Sound FX     Synthesized in code (mix.py + core/audio/sfx.py). No samples.
+Voices       Kokoro TTS v1.0 (kokoro-onnx), Apache-2.0 — voices am_onyx (Vask), am_eric (Gary), af_sky +7 st (Coffee).
+Fonts        Baloo 2 (Ek Type), Titan One (Rodrigo Fuenzalida), Bungee (David Jonathan Ross), VT323 (Peter Hull) — Google Fonts, SIL Open Font License 1.1.
+             Files in fonts/ are the unmodified latin subsets served by fonts.gstatic.com.
+Artwork      All characters, creatures, props and backgrounds drawn procedurally in code (toon.js / chars.js / worlds.js).
+Style        Inspired by adult-swim-era sci-fi sitcom cartoons. No characters, names, catchphrases, logos or props from any existing show are used.
+
+═════════════════════════════════════════════════════════════════
+53. Lemo Opuscar — Kreskówka lat 50. (midcentury-toon)
+LemoLab · Meet Pip · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/midcentury-toon.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/midcentury-toon/demo/CREDITS
+
+Meet Pip — Mid-century Cartoon demo · asset sources & licenses
+
+Artwork      All characters (June, Pip), props, plans, icons and backgrounds drawn procedurally in code (engine/, film.js). No generated images.
+Music        Original score, generated in code (music/score.py). See music/CREDITS_music.txt:
+             Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+             Samples (CC0): Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition and Versilian Community Sample Library (Versilian Studios)
+Sound FX     Synthesized in code (mix.py + core/audio/sfx.py). No recorded samples.
+Voice        Kokoro-82M TTS (kokoro-onnx), Apache-2.0 — voice am_michael, speed 0.94.
+Fonts        Oleo Script (Soytutype), Alfa Slab One (JM Solé), Jost (indestructible type*) — SIL Open Font License 1.1, files + licences in fonts/.
+Product      "Pip" and "Mo" are fictional products. No real brand, product, logo or trademark appears.
+Style        Grammar learned from 1950s UPA limited animation, 1950s classroom films and mid-century illustration (Charley Harper, Mary Blair).
+             No character, design, lettering or music from any of them is reproduced.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Music: original, played in code on CC0 samples and the “MuldjordKit” drums by Lars Muldjord (CC BY 4.0).
+
+═════════════════════════════════════════════════════════════════
+54. Lemo Opuscar — Pixel art RPG 16-bit (pixel-rpg)
+LemoLab · The Last Save Point · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/pixel-rpg.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/pixel-rpg/demo/CREDITS
+
+The Last Save Point — pixel-rpg demo · credits & licenses
+
+ORIGINAL (made for this demo, by code in this folder)
+- All pixel art: characters ARLO / WREN (rig + hand-placed ASCII heads & portraits), kid and 8-bit versions,
+  the Shade, the save crystal (procedural 3D, palette-quantized), the door, corridor, village, campfire, battle,
+  UI windows, hand cursor, end card. (sprites.js, portraits.js, memsprites.js, props.js, scenes.js, memscenes.js, ui.js)
+- Pixel font (variable width, upper/lower case): font.js
+- Music: original chiptune, synthesized with numpy (music/score.py). Motif and all melodies original.
+- Sound effects: all synthesized (mix.py, using core/audio/sfx.py helpers).
+- Story, characters, place names (Hollowmere, Ember Ridge, Ashfall Keep) are original.
+
+PALETTE
+- Master palette = ENDESGA 32 by ENDESGA (public palette, lospec.com/palette-list/endesga-32), used freely as a color list.
+- 8-bit (13+2 colors), 4-color and "faded" palettes are custom values chosen for this film.
+
+VOICE
+- Kokoro-82M TTS (Apache-2.0), voice bm_george, via kokoro-onnx (MIT). core/tts/
+- Checked with faster-whisper base.en (MIT).
+
+No third-party images, fonts, samples or recordings are used.
+
+═════════════════════════════════════════════════════════════════
+55. Lemo Opuscar — HD-2D (piksele w 3D) (hd-2d)
+LemoLab · The Lampbearer · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/hd-2d.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/hd-2d/demo/CREDITS
+
+The Lampbearer — HD-2D (Lemo-Opuscar demo)
+LemoLab × Claude Opus 5.5
+
+All imagery is generated by code in this folder: three.js scenes built from primitives, pixel textures and
+pixel characters drawn procedurally per pixel (px.js, kit.js, chars.js, forest_art.js, cliff.js, harbor.js),
+custom shaders for sky, sea, beams and post-processing. No photos, no 3D asset packs, no AI-generated images.
+Story, characters (Wren, the Old Keeper), place names (Greywater, the Whisperwood, the Gale Steps) and all
+UI artwork are original.
+
+Music
+- "Precipice" by Scott Buckley — https://www.scottbuckley.com.au/library/precipice/
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+  Source file: music/src/sb_precipice.mp3 (direct link:
+  https://www.scottbuckley.com.au/library/wp-content/uploads/2021/01/sb_precipice.mp3)
+  Changes: cut, re-timed and level-automated for this film by music/edit.py (edit list in music/CUES.md).
+  Attribution is shown on screen in the title card and in music/CREDITS.txt.
+
+Fonts (SIL Open Font License 1.1; woff2 latin subsets from Google Fonts, license texts in fonts/)
+- Cinzel — The Cinzel Project Authors (Natanael Gama), fonts/h0.woff2 (500), fonts/h1.woff2 (700), fonts/OFL-Cinzel.txt
+- Cormorant Garamond — The Cormorant Project Authors (Christian Thalmann), fonts/h2–h4.woff2 (italic 500, 500, 600),
+  fonts/OFL-CormorantGaramond.txt
+
+Voices
+- Kokoro-82M (Apache-2.0) via kokoro-onnx; model files in core/tts/ (kokoro-v1.0.onnx, voices-v1.0.bin).
+  Voices: af_heart (narrator), bm_george (the Old Keeper).
+- Speech check: faster-whisper base.en (MIT).
+
+Sound effects and ambience
+- Synthesized in mix.py with core/audio/sfx.py (noise, filters, envelopes). No recorded samples.
+
+Code dependencies
+- three.js r170 (MIT), playwright-core (Apache-2.0), numpy / scipy / soundfile / librosa (BSD/ISC), ffmpeg (LGPL/GPL build).
+
+Reference (grammar only, nothing copied): the HD-2D look of Octopath Traveler (Square Enix × Acquire).
+
+═════════════════════════════════════════════════════════════════
+56. Lemo Opuscar — Szybkie minigry (microgame)
+LemoLab · Five-Second Astronaut · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/microgame.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/microgame/demo/CREDITS
+
+Five-Second Astronaut — Microgame Frenzy (Lemo-Opuscar)
+All characters, designs, animation, sound effects and music are original, generated by code in this folder.
+
+MUSIC (music/score.py, original composition)
+Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Samples (CC0): Versilian Studios VSCO 2 CE & VCSL, Karoryfer Samples (alto sax), FreePats
+Synthesized in numpy / core/audio/pluck.py: slap bass, square & pulse waves, guqin (physical model), record scratch, heartbeat.
+Applause: VCSL "claps" (CC0) layered in mix.py.
+
+VOICES
+Kokoro-82M (Apache-2.0) via kokoro-onnx: am_fenrir (Coach Tick), af_bella (Cadet Dot).
+
+FONTS (SIL Open Font License 1.1, license files in fonts/)
+Titan One (command words, titles) · Lilita One (UI, subtitles) · VT323 (ASCII terminal) · Architects Daughter (blueprint lettering) · Gochi Hand (crayon lettering) · Inter (Swiss typography) · Silkscreen
+(Five other display fonts were tried in a font test and deleted.)
+
+STYLE REFERENCES (grammar only, nothing copied)
+The seven microgame looks are simplified re-drawings written from scratch after reading this library's STYLE.md files: crayon-book, ink-wash, ascii-crt, risograph, pixel-rpg, blueprint, swiss-motion. No code or assets from those folders were copied.
+Genre reference: the WarioWare series (Nintendo) — format grammar only; no characters, UI, microgames or music reused.
+
+Code: shaders and Canvas2D renderers in this folder; core/lib.js, core/render/*, core/audio/* from this repository.
+
+ON SCREEN
+The CC BY material above is credited on the end card, in fine print held at least 2.5 s: Piano: “Salamander Grand Piano V3” by Alexander Holm, CC BY 3.0 · Drums: “MuldjordKit” by Lars Muldjord, CC BY 4.0.
+
+═════════════════════════════════════════════════════════════════
+57. Lemo Opuscar — Teleturniej (game-show)
+LemoLab · Rhythm of AI, 1997 → 2026 · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/game-show.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/game-show/demo/CREDITS
+
+AI进化节拍 (Rhythm of AI · 1997 → 2026) v3 — Game Show Flat (Lemo-Opuscar demo)
+Directed and generated entirely in code by Claude Opus 5.5 for LemoLab.
+End card: "LemoLab × Claude Opus 5.5" / "本片由 Claude Opus 5.5 全程代码生成" / "下一关：正在训练中……".
+
+Imagery
+- All pictures are SVG drawn by code in main.js / main_b.js / main_v1.js (+ frame_head.html filters and helpers). No photos, no AI-generated images, no sprites.
+- All characters are original "bean" mascots. The AI products they stand for (GPT, Claude, Gemini, Llama, DeepSeek, 文心一言, 通义千问, Mistral, Kimi, Grok, BERT, DALL·E, Midjourney, Stable Diffusion, Sora, o1, Codex, Gemini CLI, Claude Code …) appear by NAME only, on name tags. No official logos, marks or product UI are used; colours are loose nods, not brand assets.
+- Real people referenced by first name only in the 2011 quiz scene (KEN / BRAD podiums) and by name in history banners (Kasparov, Lee Sedol). Historical facts only, cartoon stand-ins, no likenesses. The quiz machine is a generic screen-faced bot, not IBM's Watson avatar.
+- Genre reference (grammar only): rhythm-action party games (call-and-response cues, "Perfect!" judgements, stage cards). No names, characters, UI, levels or music from any real game were copied, and no game is named on screen.
+
+Fonts (Google Fonts, SIL Open Font License 1.1; woff2 subsets in fonts/, declared in fonts.css — licence text not bundled, see OFL at https://openfontlicense.org)
+- Noto Sans SC (Google / Adobe) — all Chinese UI text, weight 900
+- Fredoka (Milena Brandão, Hafontia) — rounded Latin display: GAME N tags, years, "Perfect!", name tags (fonts/fr*.woff2, subsets of the Google Fonts release)
+- ZCOOL KuaiLe (Liu Zhengjiang / ZCOOL) — two hand-lettered props (Ken's sign, "9.11 和 9.9" chalkboard)
+- Noto Serif SC, Bagel Fat One, JetBrains Mono — declared in fonts.css (inherited from the frame template) but not used on screen
+
+Voices
+- Kokoro TTS v1.0 (hexgrad/Kokoro-82M, Apache-2.0), via kokoro-onnx (core/tts/), offline. 40 short English shouts listed in
+  voices/shouts.json (voices af_bella, af_kore, af_nova, af_sky, am_adam, am_echo, am_michael, am_puck, bm_fable),
+  made by make_voices.py: pitch-shifted ×0.96–1.28 with ffmpeg (asetrate/atempo), machine lines with a light echo.
+  Covered by the library's CC BY 4.0 licence for demo films like the rest of the film.
+
+Music & sound
+- Original score and every sound effect synthesized in numpy/scipy: music.py (arrangement, event → SFX mapping, ducking, mix) + synth_lib.py (instruments & SFX, adapted from the same author's Halftone Dossier demo, styles/halftone-dossier/demo/music.py). No samples, no third-party music.
+
+Software
+- Playwright-core 1.63 (Apache-2.0) driving Chrome Headless Shell; FFmpeg / libx264 / AAC; Python 3 + numpy + scipy.
+
+═════════════════════════════════════════════════════════════════
+58. Lemo Opuscar — Kino nieme lat 20. (silent-film)
+LemoLab · The Runaway Loaf · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/silent-film.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/silent-film/demo/CREDITS
+
+The Runaway Loaf — Lemo-Opuscar · 1920s Silent Film demo
+LemoLab × Claude Opus 5.5
+
+Picture: everything drawn in code (Canvas2D tonal painting → WebGL2 ink redraw → WebGL2 film-print post), no generated images.
+Story, characters, score and sound design: original (Lemo-Opuscar). No narration; intertitles only.
+
+Fonts (SIL Open Font License 1.1, licence texts in fonts/):
+  Playfair Display / Playfair Display SC — Claus Eggers Sørensen
+  Old Standard TT — Alexey Kryukov
+
+Music samples (CC0 1.0):
+  Upright piano: VS Chamber Orchestra: Community Edition (Versilian Studios)
+  Accordion (used as a reed organ): FreePats project (freepats.zenvoid.org)
+  Projector sound: synthesised in code (numpy).
+
+Redraw-mode sample (stills/frame_redraw.jpg only, not in the film):
+  "DiagonalCrosswalkYongeDundas.webm", Raysonho, CC0, Wikimedia Commons (assets/redraw_src.jpg is one frame of it).
+
+References (grammar only, nothing copied): Buster Keaton, The General (1926) and Sherlock Jr. (1924); Harold Lloyd, Safety Last! (1923);
+Georges Méliès (iris transitions); The Artist (2011); 1920s photoplay piano cue sheets.
+
+═════════════════════════════════════════════════════════════════
+59. Lemo Opuscar — Found footage (backrooms) (backrooms)
+LemoLab · Night Shift Orientation · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/backrooms.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/backrooms/demo/CREDITS
+
+Night Shift Orientation — Liminal Found Footage demo (LemoLab × Claude Opus 5.5)
+
+All visuals, the space, textures, the silhouette, the VHS camcorder look, OSD bitmap font, and all sound effects
+are generated by code in this folder. The hold music "Hold Music No. 9" is an original composition.
+
+Fonts
+- IBM Plex Sans, IBM Plex Sans Condensed, IBM Plex Mono — © IBM Corp., SIL Open Font License 1.1 (via Google Fonts)
+
+Voices
+- Kokoro TTS (kokoro-v1.0, Apache-2.0), voices af_bella / am_michael
+
+Instrument samples (music/muzak.py, and the PA chime)
+- Vibraphone: Versilian Community Sample Library (VCSL), CC0 1.0 — https://github.com/sgossner/VCSL
+- Clean electric guitar, finger electric bass: FreePats (freepats.zenvoid.org), CC0 1.0
+
+No third-party footage, images or recordings are used.
+
+═════════════════════════════════════════════════════════════════
+60. Lemo Opuscar — Klocki (brick-toy)
+LemoLab · Rocket from Spare Parts · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/brick-toy.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/brick-toy/demo/CREDITS
+
+Rocket from Spare Parts — Brick Toy demo · LemoLab × Claude Opus 5.5 · asset sources & licenses
+
+Music        Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0
+             https://creativecommons.org/licenses/by/4.0/
+             "Monkeys Spinning Monkeys", "Heroic Age" — edited to the picture by music/edit.py
+Sound FX     Synthesized in code (mix.py + core/audio/sfx.py). No samples.
+Voices       Kokoro TTS v1.0 (kokoro-onnx), Apache-2.0 — bm_george (narrator), am_adam (radio)
+3D assets    Poly Haven, CC0 (see core/assets/polyhaven/SOURCES.md):
+             photo_studio_loft_hall HDRI, american_walnut_veneer texture, tea_set_01, desk_lamp_arm_01
+Bricks       Brick geometry, characters and the rocket built procedurally in code (bricks.js / actors.js / rockets.js).
+             Generic interlocking-brick shapes only; no LEGO logos, minifigure designs or set models.
+Font         Fredoka (core/fonts) — Google Fonts, SIL Open Font License 1.1
+Code         three.js (MIT)
+
+═════════════════════════════════════════════════════════════════
+61. Lemo Opuscar — Książka pop-up (paper-popup)
+LemoLab · Pip's Paper Adventure · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/paper-popup.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/paper-popup/demo/CREDITS
+
+Paper Pop-up Book — "The Little Sprite's Adventure" (Pip's Paper Adventure) · asset credits
+==========================================================================================
+
+All characters, pop-up sets, page art, the book cover and the story are original and drawn in code
+(art.js / sets.js / book.js, Canvas2D + three.js). All sound effects and ambience are synthesized in mix.py.
+
+MUSIC — Kevin MacLeod (incompetech.com), Creative Commons Attribution 4.0 (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Used in the film (edited in music/edit.py; credited on the end card):
+  - "Dreamy Flashback"   — opening on the desk (0–16 s)            https://incompetech.com/music/royalty-free/
+  - "Jaunty Gumption"    — the paper world, bar-aligned jump cut (15.4–104.2 s)
+  - "Heartwarming"       — the real world / ending (104.8–133 s)
+  Attribution text: "<title>" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0
+  Candidates auditioned but NOT used (music/survey.py): Carefree, Easy Lemon, Fluffing a Duck, Life of Riley,
+  Merry Go, Monkeys Spinning Monkeys, Pippin the Hunchback, Sneaky Adventure, Wallpaper, Wholesome
+  — all Kevin MacLeod, CC BY 4.0. Credit them if you ever use them.
+
+3D SCENE — Poly Haven (polyhaven.com), CC0 (public domain)
+  - HDRI "Lythwood Lounge" (lythwood_lounge_2k.hdr)          https://polyhaven.com/a/lythwood_lounge
+  - Texture "American Walnut Veneer" (walnut_diff/nor/rough)  https://polyhaven.com/a/american_walnut_veneer
+  - Model "Desk Lamp Arm 01"   (desk_lamp_arm_01)             https://polyhaven.com/a/desk_lamp_arm_01
+  - Model "Tea Set 01"         (tea_set_01)                   https://polyhaven.com/a/tea_set_01
+  - Model "Alarm Clock 01"     (alarm_clock_01)               https://polyhaven.com/a/alarm_clock_01
+  - Model "Potted Plant 04"    (potted_plant_04)              https://polyhaven.com/a/potted_plant_04
+  - Test-only HDRIs (gltest.mjs / test.html, not in the film): pine_attic_2k.hdr https://polyhaven.com/a/pine_attic ,
+    wooden_lounge_2k.hdr https://polyhaven.com/a/wooden_lounge
+  (lythwood_lounge, walnut, desk lamp and tea set are byte-identical to core/assets/polyhaven/.)
+
+VOICE — Kokoro TTS
+  - Model Kokoro-82M (hexgrad), Apache-2.0 — https://huggingface.co/hexgrad/Kokoro-82M
+  - Runtime kokoro-onnx (thewh1teagle), MIT — model files shared from core/tts/ (kokoro-v1.0.onnx, voices-v1.0.bin)
+  - Voice: af_bella, speed 0.9, en-us
+  - Proof-listening: faster-whisper base.en (MIT)
+
+FONTS — Google Fonts, all SIL Open Font License 1.1 (downloaded by fetch_fonts.mjs into fonts/, CJK subset)
+  - Fredoka (subtitles, bubbles, sign)          - Lilita One (cover, chapter banners, NICE!/GREAT!, end title)
+  - IM Fell English (cover tagline, "The End" page, "The End?")  - ZCOOL KuaiLe (Chinese subtitles & bubbles)
+
+CODE
+  - three.js r170 (MIT) · playwright-core (Apache-2.0) · ffmpeg (LGPL/GPL build) for encoding
+
+═════════════════════════════════════════════════════════════════
+62. Lemo Opuscar — Miniatura tilt-shift (tilt-shift)
+LemoLab · Toy Town Rush Hour · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/tilt-shift.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/tilt-shift/demo/CREDITS
+
+Toy Town Rush Hour — Tilt-Shift Miniature demo · credits
+
+Everything visual is procedural (three.js code in this folder): city, traffic, train, ducks, sky. No image assets.
+
+Fonts
+- Overpass & Overpass Mono — Delve Withrington, Dave Bailey, Thomas Jockin (Red Hat) — SIL Open Font License 1.1 (demo/fonts/OFL-Overpass.txt)
+
+Voice
+- Kokoro-82M TTS (voice am_adam), Apache-2.0, via kokoro-onnx
+
+Music (original composition, demo/music/score.py)
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios / Sam Gossner), Versilian Community Sample Library (Versilian Studios)
+
+Sound effects
+- All synthesized in demo/mix.py with core/audio/sfx.py (no recorded samples)
+
+Libraries
+- three.js (MIT), playwright-core (Apache-2.0), ffmpeg (LGPL/GPL)
+
+═════════════════════════════════════════════════════════════════
+63. Lemo Opuscar — Wyspa low-poly (lowpoly-island)
+LemoLab · The Island That Grew · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/lowpoly-island.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/lowpoly-island/demo/CREDITS
+
+The Island That Grew — Low-poly Isometric Island (Lemo-Opuscar)
+
+3D scene, animation, post-processing: original code (three.js, MIT) — no textures, no models, no images.
+Music: original, synthesized in code (demo/music/score.py); melody generated from the film's own build events.
+  See demo/music/CREDITS_music.txt for details.
+Sound effects & ambience: original, synthesized in code (demo/mix.py, core/audio/sfx.py).
+Voice: Kokoro TTS v1.0 (Apache-2.0), voice af_sky.
+Fonts: Josefin Sans (Santiago Orozco) — SIL Open Font License 1.1; Quicksand (Andrew Paglinawan) — SIL Open Font License 1.1. Downloaded from Google Fonts into demo/fonts/.
+Style references (studied for grammar only, nothing copied): Townscaper (Oskar Stålberg), Monument Valley (ustwo games).
+
+═════════════════════════════════════════════════════════════════
+64. Lemo Opuscar — Szklany produkt (render) (glass-product)
+LemoLab · Aura — Hear the Light · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/glass-product.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/glass-product/demo/CREDITS
+
+Aura — Hear the Light · Glass Product Render demo · LemoLab × Claude Opus 5.5
+
+All 3D models, materials, lighting, caustics, typography layout and animation: generated in code (three.js) for this film. Product, brand name and design are fictional.
+Music: original composition, synthesized from scratch with numpy (music/score.py). No samples.
+Sound effects: synthesized (mix.py, core/audio/sfx.py).
+
+Font
+- Inter Tight (variable) — Tim Brown / Rasmus Andersson, SIL Open Font License 1.1 — https://fonts.google.com/specimen/Inter+Tight
+
+Voice
+- Kokoro-82M TTS (voice am_michael) — Apache-2.0 — https://huggingface.co/hexgrad/Kokoro-82M (kokoro-onnx runtime, MIT)
+- faster-whisper (base.en) used for verification only — MIT
+
+Libraries
+- three.js r170 — MIT (MeshPhysicalMaterial transmission/dispersion, Reflector, RectAreaLight, UnrealBloomPass)
+- core/three/post.js (this repo): depth of field, bloom, grade
+
+No Poly Haven assets are used in this film (the studio environment is a procedural strip-light scene baked to PMREM every frame).
+
+═════════════════════════════════════════════════════════════════
+65. Lemo Opuscar — Diorama Memphis (memphis-diorama)
+LemoLab · Four Seasons in Pomelo Town · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/memphis-diorama.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/memphis-diorama/demo/CREDITS
+
+Four Seasons in Pomelo Town (柚子城的四季) — Memphis Diorama (Lemo-Opuscar)
+Style and demo by Eian (https://github.com/YIAN6557), contributed to Lemo-Opuscar in pull request #14.
+
+No AI-generated images, no stock footage, no photographs, no samples. Every shape, colour, shadow, pattern, letter
+and sound is made by code in this folder: the scene is three.js geometry with a flat ShaderMaterial and an outline
+pass (memphis.js, main.js, people.js); the score and the foley are synthesised in numpy / scipy (music.py).
+
+LIBRARIES
+- three.js r170 (MIT), from the library's node_modules.
+- numpy, scipy (BSD), from the library's .venv.
+
+FONTS (subset by tools/fonts.py from Google Fonts; licence texts are fetched into fonts/)
+- Noto Sans SC 400 / 600 — SIL Open Font License 1.1 (fonts/OFL-notosanssc.txt)
+- Inter Tight 400 / 600 — SIL Open Font License 1.1 (fonts/OFL-intertight.txt)
+- IBM Plex Mono 400 — SIL Open Font License 1.1 (fonts/OFL-ibmplexmono.txt)
+
+PLACE
+Pomelo Town (柚子城) is fictional. The solar-term dates on screen (Spring Equinox, Minor Heat, Autumn Equinox,
+Major Snow) are the usual calendar dates of the 24 solar terms, rounded to the day.
+
+═════════════════════════════════════════════════════════════════
+66. Lemo Opuscar — Przelot nad biurkiem (desktop-flythrough)
+LemoLab · Before the Ding · CC BY 4.0
+https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/desktop-flythrough.mp4
+https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/desktop-flythrough/demo/CREDITS
+
+Desktop Flythrough 桌面穿梭 — demo film 叮之前 · Before the Ding
+
+Code: written for this film. src/post.js depth-of-field shaders are adapted from the Lemo-Opuscar library (core/three/post.js, MIT, LemoLab).
+The page contract, renderer, reading-time check, TTS and speech-check wrappers, sampler and procedural foley helpers come from the library's core/ (MIT).
+three.js (MIT), loaded from the library's node_modules.
+
+Fonts (SIL Open Font License 1.1; licence texts in fonts/; downloaded by build.sh from github.com/google/fonts):
+  Instrument Sans (fonts/InstrumentSans.ttf), IBM Plex Mono Medium and SemiBold, Noto Sans SC (subset to the characters on screen, fonts/NotoSansSC-sub.ttf).
+
+Voice-over: Microsoft neural text-to-speech via edge-tts, zh-CN-XiaoxiaoNeural (Chinese) and en-US-AvaNeural (English); an online service, check Microsoft's terms before commercial use.
+
+Music samples (CC0 1.0, no attribution required; acknowledged): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios).
+  Instruments: marimba, vibraphone, glockenspiel, contrabass, contrabass pizz, cellos, cellos pizz, violas, violins pizz, horn, timpani, suspended cymbal, claps, shaker. Fetched with tools/fetch.sh.
+Kick drum and all foley: synthesised in code (audio/compose.py, audio/foley.py, core/audio/sfx.py).
+
+Pixel art (the cat photo and its compressed copy, the bell), phone interfaces, cards, the server tower, desk props, wood and paper textures: drawn in code. No photographs, no generated images.
+Facts and their sources: FACTS.md. Fictional: 小林, the chat, the photo; the sizes 4.2 MB and 300 KB are illustrative.

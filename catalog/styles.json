@@ -1,0 +1,2845 @@
+[
+  {
+    "tool": "anidoodle",
+    "id": "mechanizm",
+    "name": "Mechanizm korbowy",
+    "description": "Koło, korbowód, prowadnica i wykres wspólnie pokazują przemianę ruchu.",
+    "use": "Budowa i działanie urządzenia.",
+    "direction": "Narysuj osie i punkty podparcia. Zachowaj geometrię styku w całym cyklu.",
+    "format": "16:9",
+    "source": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "label": "AniDoodle",
+    "code": "AD01",
+    "key": "anidoodle/mechanizm",
+    "engine": "anidoodle",
+    "examples": [
+      {
+        "code": "AD01",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD01-mechanizm.mp4",
+        "name": "AD01 AniDoodle — Mechanizm · korba i suwak.mp4",
+        "duration": 16
+      },
+      {
+        "code": "AD06",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD06-wahadlo-v1.mp4",
+        "name": "AD06 AniDoodle — Mechanizm · wahadło v1.mp4",
+        "duration": 20
+      },
+      {
+        "code": "AD07",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD07-wahadlo-v2.mp4",
+        "name": "AD07 AniDoodle — Mechanizm · wahadło v2.mp4",
+        "duration": 22
+      }
+    ]
+  },
+  {
+    "tool": "anidoodle",
+    "id": "nauka",
+    "name": "Budowa neuronu",
+    "description": "Rysowanie dendrytów, aksonu i kierunku sygnału.",
+    "use": "Biologia i wyjaśnianie budowy struktur.",
+    "direction": "Najpierw sylwetka, potem podpisy i kierunek ruchu. Zaznacz uproszczenia modelu.",
+    "format": "16:9",
+    "source": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "label": "AniDoodle",
+    "code": "AD02",
+    "key": "anidoodle/nauka",
+    "engine": "anidoodle",
+    "examples": [
+      {
+        "code": "AD02",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD02-nauka.mp4",
+        "name": "AD02 AniDoodle — Nauka · budowa neuronu.mp4",
+        "duration": 16
+      }
+    ]
+  },
+  {
+    "tool": "anidoodle",
+    "id": "historia",
+    "name": "Rysowana historia",
+    "description": "Postać w pracowni zapisuje i porządkuje pomysł.",
+    "use": "Anegdota, zmiana stanu, proces twórczy.",
+    "direction": "Niech gest bohatera otwiera następny etap opowieści.",
+    "format": "16:9",
+    "source": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "label": "AniDoodle",
+    "code": "AD03",
+    "key": "anidoodle/historia",
+    "engine": "anidoodle",
+    "examples": [
+      {
+        "code": "AD03",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD03-historia.mp4",
+        "name": "AD03 AniDoodle — Historia · postać w pracowni.mp4",
+        "duration": 16
+      }
+    ]
+  },
+  {
+    "tool": "anidoodle",
+    "id": "proces",
+    "name": "Proces z rozgałęzieniem",
+    "description": "Od zapytania i wyszukiwania do weryfikacji i poprawy wyniku.",
+    "use": "Algorytmy, automatyzacja i obieg informacji.",
+    "direction": "Wyróżniaj bieżący węzeł, pokaż decyzję i znaczenie pętli.",
+    "format": "16:9",
+    "source": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "label": "AniDoodle",
+    "code": "AD04",
+    "key": "anidoodle/proces",
+    "engine": "anidoodle",
+    "examples": [
+      {
+        "code": "AD04",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD04-proces.mp4",
+        "name": "AD04 AniDoodle — Proces · jak działa agent.mp4",
+        "duration": 16
+      }
+    ]
+  },
+  {
+    "tool": "anidoodle",
+    "id": "foto",
+    "name": "Wyjaśnienie na zdjęciu",
+    "description": "Całe zdjęcie, wskazanie detalu, powiększenie i dopiski piórem.",
+    "use": "Wyjaśnianie konkretnych elementów zdjęcia.",
+    "direction": "Użyj własnego zdjęcia. Ustaw punkt focus, sprawdź strzałki i zaktualizuj szkic do tematu.",
+    "format": "16:9",
+    "source": "https://github.com/alexgreensh/anidoodle/tree/4ae27d2c281fcfd01bce87ab13dc5ad4df81a795",
+    "label": "AniDoodle",
+    "code": "AD05",
+    "key": "anidoodle/foto",
+    "engine": "anidoodle",
+    "examples": [
+      {
+        "code": "AD05",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD05-foto.mp4",
+        "name": "AD05 AniDoodle — Foto · fotografia i rysowane wyjaśnienie.mp4",
+        "duration": 16
+      },
+      {
+        "code": "AD08",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AD08-foto-notatki.mp4",
+        "name": "AD08 AniDoodle — Foto · strzałki i notatki.mp4",
+        "duration": 16
+      }
+    ]
+  },
+  {
+    "id": "cut-paper",
+    "name": "Wycinanka",
+    "description": "Nakładane warstwy papieru, krajobraz i rozwijające się kwiaty.",
+    "use": "Historia, rozwój pomysłu, otwarcie rozdziału.",
+    "direction": "Zmieniaj głębię ruchem planów i podkreślaj skalę poszarpaną krawędzią.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN01",
+    "key": "animate/cut-paper",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN01",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN01-cut-paper.mp4",
+        "name": "AN01 Animate — Wycinanka (cut-paper).mp4",
+        "duration": 8
+      },
+      {
+        "code": "AN08",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN08-cut-paper.mp4",
+        "name": "AN08 Animate — Wycinanka · historia AI · 60 s (cut-paper).mp4",
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "crosshatch",
+    "name": "Kreskowanie tuszem",
+    "description": "Księżyc z grawerowanym światłocieniem i satelitą na eliptycznej orbicie.",
+    "use": "Astronomia, fizyka i historia odkryć.",
+    "direction": "Utrzymaj pojedynczy akcent na czerni. Buduj półton gęstością kreski.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN02",
+    "key": "animate/crosshatch",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN02",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN02-crosshatch.mp4",
+        "name": "AN02 Animate — Kreskowanie tuszem (crosshatch).mp4",
+        "duration": 6
+      }
+    ]
+  },
+  {
+    "id": "riso",
+    "name": "Risograf",
+    "description": "Plakat drukowany przesuniętymi warstwami barw z rastrem i koszem owoców.",
+    "use": "Kultura, rynek i sezonowość.",
+    "direction": "Oddziel tła od figur kolorem farby, pokaż raster przy zbliżeniu.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN03",
+    "key": "animate/riso",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN03",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN03-riso.mp4",
+        "name": "AN03 Animate — Risografia (riso).mp4",
+        "duration": 6
+      }
+    ]
+  },
+  {
+    "id": "sketchbook",
+    "name": "Szkicownik",
+    "description": "Na kartce w spirali pojawia się szkic rośliny z dopiskami.",
+    "use": "Etapy wzrostu i notatki popularnonaukowe.",
+    "direction": "Najpierw kreśl kontur, potem dodawaj wypełnienia i wskazówki.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN04",
+    "key": "animate/sketchbook",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN04",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN04-sketchbook.mp4",
+        "name": "AN04 Animate — Szkicownik (sketchbook).mp4",
+        "duration": 6
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "name": "Matematyka",
+    "description": "Okrąg jednostkowy, obracający się promień i zmienne rzuty na osie.",
+    "use": "Trygonometria, zależności matematyczne.",
+    "direction": "Wiąż współrzędne i kolorowe odcinki z tą samą wartością kąta.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN05",
+    "key": "animate/math",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN05",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN05-math.mp4",
+        "name": "AN05 Animate — Matematyka · Manim (math).mp4",
+        "duration": 6
+      }
+    ]
+  },
+  {
+    "id": "pixel",
+    "name": "Pixel art",
+    "description": "Pikselowa rakieta startuje nad nocnym miastem wśród gwiazd.",
+    "use": "Technologia, gry i osiągnięcia.",
+    "direction": "Buduj scenę na stałej siatce i unikaj rozmycia krawędzi.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN06",
+    "key": "animate/pixel",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN06",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN06-pixel.mp4",
+        "name": "AN06 Animate — Pixel art (pixel).mp4",
+        "duration": 6
+      }
+    ]
+  },
+  {
+    "id": "isometric",
+    "name": "Izometria",
+    "description": "Moduły architektury wyrastają na przestrzennej makiecie.",
+    "use": "Infrastruktura, urbanistyka, skalowanie.",
+    "direction": "Zachowaj wspólny rzut osi, kierunek światła i kolejność zasłaniania brył.",
+    "tool": "animate",
+    "format": "9:16",
+    "label": "Animate",
+    "code": "AN07",
+    "key": "animate/isometric",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "AN07",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/AN07-isometric.mp4",
+        "name": "AN07 Animate — Izometria (isometric).mp4",
+        "duration": 6
+      }
+    ]
+  },
+  {
+    "id": "graph",
+    "name": "Wykres z licznikiem",
+    "description": "Wykres z punktem biegnącym po danych i aktualizowaną wartością.",
+    "use": "Zmiana w czasie, wyniki badań i metryki.",
+    "direction": "Nie wygładzaj załamań danych. Pokaż jednostkę oraz czytelne wartości graniczne.",
+    "tool": "claude-animation-skills",
+    "format": "9:16",
+    "label": "Claude Animation Skills",
+    "code": "CA01",
+    "key": "claude-animation-skills/graph",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "CA01",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/CA01-graph.mp4",
+        "name": "CA01 Claude Animation Skills — Wykres z licznikiem (graph).mp4",
+        "duration": 4
+      }
+    ]
+  },
+  {
+    "id": "map-route",
+    "name": "Trasa na mapie",
+    "description": "Droga między punktami na schematycznym planie miasta z przestrzenną zabudową.",
+    "use": "Dojazd, przemieszczanie i logistyka.",
+    "direction": "Prowadź widza ciągłym śladem trasy. Ten plan jest poglądowy.",
+    "tool": "claude-animation-skills",
+    "format": "9:16",
+    "label": "Claude Animation Skills",
+    "code": "CA02",
+    "key": "claude-animation-skills/map-route",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "CA02",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/CA02-map-route.mp4",
+        "name": "CA02 Claude Animation Skills — Trasa na mapie 3D (map-route).mp4",
+        "duration": 4
+      }
+    ]
+  },
+  {
+    "id": "breakdown",
+    "name": "Rozłożenie na części",
+    "description": "Warstwy telefonu rozsuwają się z jednego obrysu. Podpisy wskazują konkretne części.",
+    "use": "Budowa urządzenia i prezentacja produktu.",
+    "direction": "Przypinaj każdą linię do właściwej powierzchni w trakcie ruchu.",
+    "tool": "claude-animation-skills",
+    "format": "9:16",
+    "label": "Claude Animation Skills",
+    "code": "CA03",
+    "key": "claude-animation-skills/breakdown",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "CA03",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/CA03-breakdown.mp4",
+        "name": "CA03 Claude Animation Skills — Telefon rozłożony na części (breakdown).mp4",
+        "duration": 4.2
+      }
+    ]
+  },
+  {
+    "id": "minimalistic-graphics",
+    "name": "Minimalistyczna kreska",
+    "description": "Jasny punkt przeskakuje po kilku stopniach na czerni.",
+    "use": "Prosty proces, postęp i krótka puenta.",
+    "direction": "Wykorzystaj puste tło i jedną rzecz w ruchu.",
+    "tool": "claude-animation-skills",
+    "format": "9:16",
+    "label": "Claude Animation Skills",
+    "code": "CA04",
+    "key": "claude-animation-skills/minimalistic-graphics",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "CA04",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/CA04-minimalistic-graphics.mp4",
+        "name": "CA04 Claude Animation Skills — Minimalistyczna kreska (minimalistic-graphics).mp4",
+        "duration": 3.8
+      }
+    ]
+  },
+  {
+    "id": "stick-figure",
+    "name": "Rysowane ludziki",
+    "description": "Kilka prostych postaci podskakuje w różnych fazach w otwartym plenerze.",
+    "use": "Objaśnienie zachowania grupy i krótkie historie.",
+    "direction": "Zsynchronizuj odbicie, lot, lądowanie i cień postaci.",
+    "tool": "claude-animation-skills",
+    "format": "9:16",
+    "label": "Claude Animation Skills",
+    "code": "CA05",
+    "key": "claude-animation-skills/stick-figure",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "CA05",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/CA05-stick-figure.mp4",
+        "name": "CA05 Claude Animation Skills — Ludziki · skok ludzkości (stick-figure).mp4",
+        "duration": 35.598
+      }
+    ]
+  },
+  {
+    "id": "zach-d-films",
+    "name": "Kreskówka przestrzenna",
+    "description": "Stylizowany przekrój planety z tunelem i podróżnikiem. Przestrzenne cieniowanie Canvas.",
+    "use": "Pytania co by było, gdyby i przekroje obiektów.",
+    "direction": "Zmieniaj przekrój wraz z akcją. To ilustracja poglądowa z umowną skalą czasu.",
+    "tool": "claude-animation-skills",
+    "format": "9:16",
+    "label": "Claude Animation Skills",
+    "code": "CA06",
+    "key": "claude-animation-skills/zach-d-films",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "CA06",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/CA06-zach-d-films.mp4",
+        "name": "CA06 Claude Animation Skills — Kreskówka 3D · tunel przez Ziemię (zach-d-films).mp4",
+        "duration": 36.4
+      }
+    ]
+  },
+  {
+    "id": "A01",
+    "name": "Licznik",
+    "description": "Licznik na papierowej etykiecie i parujący kubek.",
+    "use": "Liczba, cena, rekord, wzrost.",
+    "direction": "Prowadź licznik do konkretnej wartości. Wyróżnij jednostkę.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR01",
+    "key": "brolle/A01",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR01",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR01-A01.mp4",
+        "name": "BR01 Brolle — Licznik.mp4",
+        "duration": 8
+      },
+      {
+        "code": "BR01a",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR01a-A01.mov",
+        "name": "BR01a Brolle — Licznik · przezroczyste tło · ProRes 4444.mov",
+        "duration": 8
+      },
+      {
+        "code": "BR01b",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR01b-A01.mp4",
+        "name": "BR01b Brolle — Licznik · podgląd na filmie.mp4",
+        "duration": 8
+      }
+    ]
+  },
+  {
+    "id": "A02",
+    "name": "Wykres liniowy",
+    "description": "Ręcznie stawiana linia i ruchoma etykieta na papierowej siatce.",
+    "use": "Trend, skok, historia ceny.",
+    "direction": "Zachowaj proporcje osi, a etykietę przesuń wraz z punktem.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR02",
+    "key": "brolle/A02",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR02",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR02-A02.mp4",
+        "name": "BR02 Brolle — Wykres liniowy.mp4",
+        "duration": 12
+      }
+    ]
+  },
+  {
+    "id": "A03",
+    "name": "Mapa ze strzałkami",
+    "description": "Poglądowe kontynenty, znaczniki dwóch regionów i fizyczna trasa między nimi.",
+    "use": "Łańcuch dostaw i powiązania geograficzne.",
+    "direction": "Dobierz współrzędne do źródeł. Kontury są celowo schematyczne.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR03",
+    "key": "brolle/A03",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR03",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR03-A03.mp4",
+        "name": "BR03 Brolle — Mapa ze strzałkami.mp4",
+        "duration": 14
+      }
+    ]
+  },
+  {
+    "id": "A04",
+    "name": "Stos haseł",
+    "description": "Kolejne wydarte paski z hasłami i prostymi strzałkami.",
+    "use": "Przyczyny zjawiska, lista i argumenty.",
+    "direction": "Odsłaniaj po jednej pozycji we wspólnym rytmie.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR04",
+    "key": "brolle/A04",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR04",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR04-A04.mp4",
+        "name": "BR04 Brolle — Stos haseł.mp4",
+        "duration": 8
+      },
+      {
+        "code": "BR04a",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR04a-A04.mov",
+        "name": "BR04a Brolle — Stos haseł · przezroczyste tło · ProRes 4444.mov",
+        "duration": 8
+      },
+      {
+        "code": "BR04b",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR04b-A04.mp4",
+        "name": "BR04b Brolle — Stos haseł · podgląd na filmie.mp4",
+        "duration": 8
+      }
+    ]
+  },
+  {
+    "id": "A05",
+    "name": "Rozdarcie papieru",
+    "description": "Nieregularna krawędź odsłania wynik i jednostkę na kontrastowej warstwie.",
+    "use": "Zaskakująca liczba i zmiana punktu widzenia.",
+    "direction": "Zgraj rozdarty papier z ujawnieniem wyniku.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR05",
+    "key": "brolle/A05",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR05",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR05-A05.mp4",
+        "name": "BR05 Brolle — Rozdarcie papieru i licznik.mp4",
+        "duration": 12
+      }
+    ]
+  },
+  {
+    "id": "A06",
+    "name": "Anatomia ceny",
+    "description": "Słupek dzieli się na kolorowe części z opisami i udziałami.",
+    "use": "Budżet, struktura kosztów i skład produktu.",
+    "direction": "Długość każdego segmentu wynika z jego wartości. Udziały są obliczane z sumy.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR06",
+    "key": "brolle/A06",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR06",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR06-A06.mp4",
+        "name": "BR06 Brolle — Anatomia ceny.mp4",
+        "duration": 16
+      }
+    ]
+  },
+  {
+    "id": "A07",
+    "name": "Porównanie dwóch obiektów",
+    "description": "Dwa kubki o powierzchni proporcjonalnej do wartości na wspólnej podstawie.",
+    "use": "Zestawienie kosztów, zakresów i wyników.",
+    "direction": "Porównuj tę samą jednostkę i nazwij obie strony.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR07",
+    "key": "brolle/A07",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR07",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR07-A07.mp4",
+        "name": "BR07 Brolle — Porównanie obiektów.mp4",
+        "duration": 12
+      }
+    ]
+  },
+  {
+    "id": "A08",
+    "name": "Tekst kinetyczny",
+    "description": "Kolejne części wypowiedzi wchodzą na ekran, po czym czerwony marker zaznacza puentę.",
+    "use": "Cytat, sprostowanie, wniosek.",
+    "direction": "Podziel tekst na krótkie frazy. Zostaw czas na końcowe słowo.",
+    "tool": "brolle",
+    "format": "16:9",
+    "label": "Brolle",
+    "code": "BR08",
+    "key": "brolle/A08",
+    "engine": "studio",
+    "examples": [
+      {
+        "code": "BR08",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/BR08-A08.mp4",
+        "name": "BR08 Brolle — Tekst kinetyczny.mp4",
+        "duration": 8
+      }
+    ]
+  },
+  {
+    "id": "caption-news",
+    "number": 1,
+    "name": "Newsy z napisami",
+    "category": "Montaż i dokument",
+    "description": "Krótka informacja przyklejona do dolnej krawędzi kadru; duży kontrast i wyraźne wyróżnienie czasownika.",
+    "use": "Aktualności, fakty dnia i wyniki raportu.",
+    "direction": "Zacznij od ujęcia sytuacji. Odsłoń dwa wiersze informacji, podkreśl liczbę i utrzymaj ją po cięciu.",
+    "palette": [
+      "#101f26",
+      "#f5faf5",
+      "#ffd543",
+      "#55b3aa"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/caption-news/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/caption-news.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/caption-news/demo/CREDITS",
+    "reference_title": "The Bee Ledger",
+    "reference_frame_seconds": 22.3,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO01",
+    "key": "lemo-opuscar/caption-news",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO01",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO01-caption-news.mp4",
+        "name": "LO01 Lemo Opuscar — Newsy z napisami (caption-news).mp4",
+        "duration": 59.5
+      }
+    ]
+  },
+  {
+    "id": "newsreel",
+    "number": 2,
+    "name": "Kronika filmowa lat 20.",
+    "category": "Montaż i dokument",
+    "description": "Zużyta taśma, ramka projekcji, wysoki kontrast i ozdobna plansza rozdziałowa.",
+    "use": "Historia miasta, archiwa i kalendaria.",
+    "direction": "Otwórz przysłonę nad archiwalnym planem. Przeplataj krótkie obserwacje kartami z datą, unikając współczesnych ozdobników.",
+    "palette": [
+      "#302c25",
+      "#f2e1c1",
+      "#d1ad73",
+      "#8e846c"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/newsreel/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/newsreel.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/newsreel/demo/CREDITS",
+    "reference_title": "Knock-Knee Alert",
+    "reference_frame_seconds": 30.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO02",
+    "key": "lemo-opuscar/newsreel",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO02",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO02-newsreel.mp4",
+        "name": "LO02 Lemo Opuscar — Kronika filmowa lat 20. (newsreel).mp4",
+        "duration": 54.583
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "number": 3,
+    "name": "Odliczanie na dzielonym ekranie",
+    "category": "Montaż i dokument",
+    "description": "Równoległe akcje rozdzielone wyrazistymi liniami i wspólnym odliczaniem.",
+    "use": "Synchronizacja zdarzeń, wyścig i porównanie terminów.",
+    "direction": "Zacznij od jednej osi czasu. Rozsuń ją na panele i połącz zdarzenia w momencie dojścia do zera.",
+    "palette": [
+      "#141931",
+      "#fffbea",
+      "#ff5b42",
+      "#8dacf9"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/countdown/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/countdown.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/countdown/demo/CREDITS",
+    "reference_title": "Counting Itself Down",
+    "reference_frame_seconds": 28.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO03",
+    "key": "lemo-opuscar/countdown",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO03",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO03-countdown.mp4",
+        "name": "LO03 Lemo Opuscar — Odliczanie na dzielonym ekranie (countdown).mp4",
+        "duration": 59.5
+      }
+    ]
+  },
+  {
+    "id": "city-symphony",
+    "number": 4,
+    "name": "Symfonia miasta (timelapse)",
+    "category": "Montaż i dokument",
+    "description": "Stała geometria budynków, płynący ruch ulic i zmiana barwy światła.",
+    "use": "Transport, rytm dobowy i urbanistyka.",
+    "direction": "Zakotwicz kamerę na linii dachów. Przyspiesz chmury, światła i przejazdy, a ostatni plan utrzymaj nieruchomo.",
+    "palette": [
+      "#132338",
+      "#fdeedb",
+      "#fe9d62",
+      "#4c9cc6"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/city-symphony/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/city-symphony.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/city-symphony/demo/CREDITS",
+    "reference_title": "One Day in New York",
+    "reference_frame_seconds": 11.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO04",
+    "key": "lemo-opuscar/city-symphony",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO04",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO04-city-symphony.mp4",
+        "name": "LO04 Lemo Opuscar — Symfonia miasta (timelapse) (city-symphony).mp4",
+        "duration": 52
+      }
+    ]
+  },
+  {
+    "id": "visual-investigation",
+    "number": 5,
+    "name": "Śledztwo wizualne",
+    "category": "Montaż i dokument",
+    "description": "Fotografie, wycinki i podpisy łączone liniami na wspólnej powierzchni.",
+    "use": "Weryfikacja źródeł i rekonstrukcja wydarzeń.",
+    "direction": "Pokaż dwa niezależne ślady. Zbliż wspólny szczegół, obwiedź go i dopiero teraz połącz dokumenty.",
+    "palette": [
+      "#e6e1d5",
+      "#192821",
+      "#bb402c",
+      "#708d75"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/visual-investigation/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/visual-investigation.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/visual-investigation/demo/CREDITS",
+    "reference_title": "The Hindenburg: Four Minutes, 32 Seconds",
+    "reference_frame_seconds": 30.9,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO05",
+    "key": "lemo-opuscar/visual-investigation",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO05",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO05-visual-investigation.mp4",
+        "name": "LO05 Lemo Opuscar — Śledztwo wizualne (visual-investigation).mp4",
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "kino-montage",
+    "number": 6,
+    "name": "Montaż konstruktywistyczny",
+    "category": "Montaż i dokument",
+    "description": "Kontrastowe wycinki, ostre kliny i ukośne osie w czerwieni i czerni.",
+    "use": "Historia przemysłu, manifest lub szybki skrót zmian.",
+    "direction": "Wprowadź klin po przekątnej. Przetnij go kołem, zderz dwa odmienne ujęcia i zatrzymaj kompozycję jak plakat.",
+    "palette": [
+      "#e9debf",
+      "#1d1e1b",
+      "#c4392c",
+      "#918e74"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/kino-montage/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/kino-montage.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/kino-montage/demo/CREDITS",
+    "reference_title": "410 Days",
+    "reference_frame_seconds": 2.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO06",
+    "key": "lemo-opuscar/kino-montage",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO06",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO06-kino-montage.mp4",
+        "name": "LO06 Lemo Opuscar — Montaż konstruktywistyczny (kino-montage).mp4",
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "telestrator",
+    "number": 7,
+    "name": "Analiza sportowa (telestrator)",
+    "category": "Montaż i dokument",
+    "description": "Zatrzymany plan boiska z odręczną trajektorią i wyróżnionymi pozycjami.",
+    "use": "Analiza taktyki, ruchu i strategii.",
+    "direction": "Zatrzymaj akcję przed decyzją. Narysuj trasę i otwartą przestrzeń, a potem pokaż skutek.",
+    "palette": [
+      "#103d37",
+      "#f6f6e5",
+      "#ffe55b",
+      "#28765d"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/telestrator/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/telestrator.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/telestrator/demo/CREDITS",
+    "reference_title": "Freeze Frame",
+    "reference_frame_seconds": 13.6,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO07",
+    "key": "lemo-opuscar/telestrator",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO07",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO07-telestrator.mp4",
+        "name": "LO07 Lemo Opuscar — Analiza sportowa (telestrator) (telestrator).mp4",
+        "duration": 54.4
+      }
+    ]
+  },
+  {
+    "id": "news-package",
+    "number": 8,
+    "name": "Materiał do wiadomości TV",
+    "category": "Montaż i dokument",
+    "description": "Wiadomości studyjne z czołówką przestrzenną, belką i niewielkim paskiem danych.",
+    "use": "Podsumowanie dnia, biuletyn, raport redakcyjny.",
+    "direction": "Zbuduj glob z południków. Odsuń go w bok i wsuń dwupoziomowy podpis informacyjny.",
+    "palette": [
+      "#0d2344",
+      "#f7fbff",
+      "#ee3944",
+      "#478de9"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/news-package/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/news-package.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/news-package/demo/CREDITS",
+    "reference_title": "The Week in AI",
+    "reference_frame_seconds": 18.4,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO08",
+    "key": "lemo-opuscar/news-package",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO08",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO08-news-package.mp4",
+        "name": "LO08 Lemo Opuscar — Materiał do wiadomości TV (news-package).mp4",
+        "duration": 53.5
+      }
+    ]
+  },
+  {
+    "id": "satellite-briefing",
+    "number": 9,
+    "name": "Odprawa satelitarna",
+    "category": "Filmy dowodowe",
+    "description": "Topograficzne warstwy, kadrownik i punkt na obrazie satelitarnym.",
+    "use": "Analizy terenu, klimatu i zmian zasięgu.",
+    "direction": "Przejdź z zasięgu całego regionu do granicy badanego zjawiska. Przy zoomie utrzymaj skalę i wskazanie celu.",
+    "palette": [
+      "#152827",
+      "#e7f2ce",
+      "#f1cc65",
+      "#578178"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/satellite-briefing/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/satellite-briefing.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/satellite-briefing/demo/CREDITS",
+    "reference_title": "The Map Still Says Sea",
+    "reference_frame_seconds": 13.6,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO09",
+    "key": "lemo-opuscar/satellite-briefing",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO09",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO09-satellite-briefing.mp4",
+        "name": "LO09 Lemo Opuscar — Odprawa satelitarna (satellite-briefing).mp4",
+        "duration": 37.792
+      }
+    ]
+  },
+  {
+    "id": "briefing-board",
+    "number": 10,
+    "name": "Tablica inżynierska",
+    "category": "Filmy dowodowe",
+    "description": "Plansza robocza z osiami wymiarowymi i zestawieniem widoków przedmiotu.",
+    "use": "Analizy konstrukcji, makiety i przegląd projektu.",
+    "direction": "Ustaw widok z góry i profil na wspólnej osi. Zaznacz odchylenie i pokaż, które części obejmuje wymiar.",
+    "palette": [
+      "#202b32",
+      "#f3e6cb",
+      "#ff9842",
+      "#87a9b3"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/briefing-board/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/briefing-board.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/briefing-board/demo/CREDITS",
+    "reference_title": "The Ship Decides",
+    "reference_frame_seconds": 39.9,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO10",
+    "key": "lemo-opuscar/briefing-board",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO10",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO10-briefing-board.mp4",
+        "name": "LO10 Lemo Opuscar — Tablica inżynierska (briefing-board).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "lidar-survey",
+    "number": 11,
+    "name": "Skan LiDAR",
+    "category": "Filmy dowodowe",
+    "description": "Gęsta chmura punktów empirycznych, ciemna przestrzeń i czytelna fala pomiaru.",
+    "use": "Geometria przestrzenna, topografia i sensory.",
+    "direction": "Przesuń pionową płaszczyznę pomiaru przez obiekt. Zbuduj z punktów czytelną sylwetkę i zatrzymaj widok.",
+    "palette": [
+      "#07181d",
+      "#dbffff",
+      "#45dfdc",
+      "#28789c"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/lidar-survey/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/lidar-survey.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/lidar-survey/demo/CREDITS",
+    "reference_title": "The Fields Under the Forest",
+    "reference_frame_seconds": 18.6,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO11",
+    "key": "lemo-opuscar/lidar-survey",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO11",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO11-lidar-survey.mp4",
+        "name": "LO11 Lemo Opuscar — Skan LiDAR (lidar-survey).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "white-model",
+    "number": 12,
+    "name": "Projekcja na białej makiecie",
+    "category": "Filmy dowodowe",
+    "description": "Biała makieta o miękkim cieniu, na którą pada pojedyncza kolorowa projekcja.",
+    "use": "Przebudowa przestrzeni i warianty architektoniczne.",
+    "direction": "Utrzymaj jednolite światło na bryłach. Przesuń przez nie barwny przekrój i wyodrębnij jeden obszar.",
+    "palette": [
+      "#d7dbde",
+      "#1c2d3c",
+      "#ff573c",
+      "#879aa7"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/white-model/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/white-model.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/white-model/demo/CREDITS",
+    "reference_title": "How a Flattened City Grew Back",
+    "reference_frame_seconds": 30.4,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO12",
+    "key": "lemo-opuscar/white-model",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO12",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO12-white-model.mp4",
+        "name": "LO12 Lemo Opuscar — Projekcja na białej makiecie (white-model).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "data-physical",
+    "number": 13,
+    "name": "Dane jako przedmioty",
+    "category": "Filmy dowodowe",
+    "description": "Porównywalne fizyczne przedmioty tworzące przestrzenny wykres.",
+    "use": "Ilości, proporcje i skala produkcji.",
+    "direction": "Zdefiniuj jedną jednostkę w kadrze. Układaj identyczne elementy w stosy i utrzymaj widok do policzenia.",
+    "palette": [
+      "#e9dfc9",
+      "#273c38",
+      "#e4573b",
+      "#5e9586"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/data-physical/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/data-physical.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/data-physical/demo/CREDITS",
+    "reference_title": "Two Spirals",
+    "reference_frame_seconds": 37.8,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO13",
+    "key": "lemo-opuscar/data-physical",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO13",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO13-data-physical.mp4",
+        "name": "LO13 Lemo Opuscar — Dane jako przedmioty (data-physical).mp4",
+        "duration": 39.375
+      }
+    ]
+  },
+  {
+    "id": "teardown",
+    "number": 14,
+    "name": "Rozbiórka na części",
+    "category": "Filmy dowodowe",
+    "description": "Rozłożony obiekt i odsunięte od siebie warstwy ze wspólną osią montażu.",
+    "use": "Anatomia sprzętu, urządzeń i opakowań.",
+    "direction": "Pokaż zamknięty obiekt. Rozsuń warstwy wzdłuż jednej osi, zaznacz element i odwróć ruch.",
+    "palette": [
+      "#181e24",
+      "#e4eff3",
+      "#f7a641",
+      "#637b99"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/teardown/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/teardown.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/teardown/demo/CREDITS",
+    "reference_title": "21 Keys, Opened",
+    "reference_frame_seconds": 9.75,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO14",
+    "key": "lemo-opuscar/teardown",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO14",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO14-teardown.mp4",
+        "name": "LO14 Lemo Opuscar — Rozbiórka na części (teardown).mp4",
+        "duration": 38.75
+      }
+    ]
+  },
+  {
+    "id": "microscope",
+    "number": 15,
+    "name": "Opowieść pod mikroskopem",
+    "category": "Filmy dowodowe",
+    "description": "Okrąg pola widzenia, zmiana ostrości i półprzejrzyste struktury komórkowe.",
+    "use": "Biologia, materiały i skala mikro.",
+    "direction": "Ujawnij pole widzenia i uchwyć ostrość na jednej strukturze. Prowadź widza od całości do detalu, podając umowną skalę.",
+    "palette": [
+      "#101e24",
+      "#e2f8ed",
+      "#ffad79",
+      "#469a89"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/microscope/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/microscope.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/microscope/demo/CREDITS",
+    "reference_title": "Measured Blue",
+    "reference_frame_seconds": 24.6,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO15",
+    "key": "lemo-opuscar/microscope",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO15",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO15-microscope.mp4",
+        "name": "LO15 Lemo Opuscar — Opowieść pod mikroskopem (microscope).mp4",
+        "duration": 39.5
+      }
+    ]
+  },
+  {
+    "id": "archive-lighttable",
+    "number": 16,
+    "name": "Stół podświetlany archiwisty",
+    "category": "Filmy dowodowe",
+    "description": "Podświetlone negatywy, przesuwana lupa i układ porównawczy klatek.",
+    "use": "Czytanie archiwów, porównywanie ujęć, wyjaśnianie różnic.",
+    "direction": "Wyrównaj dwie klatki na stole. Przesuń lupę do rozstrzygającego szczegółu i utrzymaj go w powiększeniu.",
+    "palette": [
+      "#2a2721",
+      "#f7edcb",
+      "#f4b743",
+      "#97865e"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/archive-lighttable/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/archive-lighttable.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/archive-lighttable/demo/CREDITS",
+    "reference_title": "Two Seconds Short",
+    "reference_frame_seconds": 22.3,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO16",
+    "key": "lemo-opuscar/archive-lighttable",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO16",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO16-archive-lighttable.mp4",
+        "name": "LO16 Lemo Opuscar — Stół podświetlany archiwisty (archive-lighttable).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "crayon-book",
+    "number": 17,
+    "name": "Książeczka kredkami",
+    "category": "Rysunek i malarstwo",
+    "description": "Nieregularna krawędź woskowej kredki i przewijana książeczka na ciepłym papierze.",
+    "use": "Wyjaśnienia dla dzieci i wspomnienia.",
+    "direction": "Naszkicuj ślad po śladzie sylwetę, wypełnij ją krótkimi ruchami kredki i obróć kartkę.",
+    "palette": [
+      "#f8eac9",
+      "#35372b",
+      "#e34c3f",
+      "#4b93a1"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/crayon-book/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/crayon-book.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/crayon-book/demo/CREDITS",
+    "reference_title": "The Moon Can't Sleep",
+    "reference_frame_seconds": 43.68,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO17",
+    "key": "lemo-opuscar/crayon-book",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO17",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO17-crayon-book.mp4",
+        "name": "LO17 Lemo Opuscar — Książeczka kredkami (crayon-book).mp4",
+        "duration": 52
+      }
+    ]
+  },
+  {
+    "id": "watercolor",
+    "number": 18,
+    "name": "Akwarela",
+    "category": "Rysunek i malarstwo",
+    "description": "Nakładające się plamy pigmentu z miękkimi brzegami i prześwitem papieru.",
+    "use": "Krajobraz, przyroda i spokojne wprowadzenie.",
+    "direction": "Rozprowadź rozcieńczone tło. Pozwól wilgotnym plamom nachodzić na siebie i zakończ cienkim konturem.",
+    "palette": [
+      "#f5f1e6",
+      "#233f40",
+      "#d96756",
+      "#649d9a"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/watercolor/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/watercolor.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/watercolor/demo/CREDITS",
+    "reference_title": "Follow the Rain",
+    "reference_frame_seconds": 68.16,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO18",
+    "key": "lemo-opuscar/watercolor",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO18",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO18-watercolor.mp4",
+        "name": "LO18 Lemo Opuscar — Akwarela (watercolor).mp4",
+        "duration": 113.6
+      }
+    ]
+  },
+  {
+    "id": "ink-wash",
+    "number": 19,
+    "name": "Chiński tusz",
+    "category": "Rysunek i malarstwo",
+    "description": "Puste pole, warstwowe pasma tuszu i oszczędny akcent pieczęci.",
+    "use": "Pejzaż, poezja oraz spokojna obserwacja.",
+    "direction": "Prowadź pędzel zmiennym naciskiem, zostaw mgłę między planami i dodaj pieczęć po wyschnięciu kreski.",
+    "palette": [
+      "#eee9dc",
+      "#202622",
+      "#b44534",
+      "#83918a"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ink-wash/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/ink-wash.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ink-wash/demo/CREDITS",
+    "reference_title": "The Swordsman and the River",
+    "reference_frame_seconds": 34.56,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO19",
+    "key": "lemo-opuscar/ink-wash",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO19",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO19-ink-wash.mp4",
+        "name": "LO19 Lemo Opuscar — Chiński tusz (ink-wash).mp4",
+        "duration": 48
+      }
+    ]
+  },
+  {
+    "id": "impasto",
+    "number": 20,
+    "name": "Obraz olejny (impasto)",
+    "category": "Rysunek i malarstwo",
+    "description": "Gęste ślady farby olejnej, kierunkowy impast i kontrastowe refleksy.",
+    "use": "Sztuka, portret miejsca i plastyczna metafora.",
+    "direction": "Buduj scenę pasmami farby. Zmień kierunek pociągnięć na styku planów i dodaj światło na zgrubieniach.",
+    "palette": [
+      "#202d3e",
+      "#f2e6cd",
+      "#ffbd4b",
+      "#468192"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/impasto/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/impasto.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/impasto/demo/CREDITS",
+    "reference_title": "The Colour of Rain",
+    "reference_frame_seconds": 28.58,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO20",
+    "key": "lemo-opuscar/impasto",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO20",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO20-impasto.mp4",
+        "name": "LO20 Lemo Opuscar — Obraz olejny (impasto) (impasto).mp4",
+        "duration": 39.667
+      }
+    ]
+  },
+  {
+    "id": "one-line",
+    "number": 21,
+    "name": "Rysunek jedną linią",
+    "category": "Rysunek i malarstwo",
+    "description": "Jedna nieprzerwana linia, której koniec prowadzi wzrok przez całą historię.",
+    "use": "Metafory, związki przyczynowe i rysowane przejścia.",
+    "direction": "Rozrysuj kontur bez podnoszenia pióra. Sprawdź drogę końcówki i domknij kształt ostatnim łukiem.",
+    "palette": [
+      "#f7f2e8",
+      "#212521",
+      "#d25442",
+      "#8fa197"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/one-line/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/one-line.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/one-line/demo/CREDITS",
+    "reference_title": "The Line That Never Lifted",
+    "reference_frame_seconds": 39.9,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO21",
+    "key": "lemo-opuscar/one-line",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO21",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO21-one-line.mp4",
+        "name": "LO21 Lemo Opuscar — Rysunek jedną linią (one-line).mp4",
+        "duration": 47.5
+      }
+    ]
+  },
+  {
+    "id": "whiteboard",
+    "number": 22,
+    "name": "Objaśnianie na tablicy",
+    "category": "Rysunek i malarstwo",
+    "description": "Czarny marker na białej powierzchni, proste schematy i kolorowe podkreślenia.",
+    "use": "Proces, instrukcja i wyjaśnianie pojęć.",
+    "direction": "Narysuj pojęcia, potem relacje. Wyróżnij tylko najważniejszą strzałkę i zostaw czas na odczyt.",
+    "palette": [
+      "#f5f5ed",
+      "#182c36",
+      "#eb4c32",
+      "#37798e"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/whiteboard/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/whiteboard.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/whiteboard/demo/CREDITS",
+    "reference_title": "Einstein in Your Pocket",
+    "reference_frame_seconds": 55.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO22",
+    "key": "lemo-opuscar/whiteboard",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO22",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO22-whiteboard.mp4",
+        "name": "LO22 Lemo Opuscar — Objaśnianie na tablicy (whiteboard).mp4",
+        "duration": 111
+      }
+    ]
+  },
+  {
+    "id": "urban-sketch",
+    "number": 23,
+    "name": "Szkic miejski piórem",
+    "category": "Rysunek i malarstwo",
+    "description": "Szybkie, miejscami podwójne linie pióra, perspektywa ulicy i barwne podmalówki.",
+    "use": "Architektura, spacer po mieście i relacja z podróży.",
+    "direction": "Zaznacz punkt zbiegu. Uzupełnij fasady z ręki, zostaw niedomknięte linie i dołóż jedną barwną plamę.",
+    "palette": [
+      "#efe6cb",
+      "#233a45",
+      "#d96943",
+      "#89a5a8"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/urban-sketch/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/urban-sketch.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/urban-sketch/demo/CREDITS",
+    "reference_title": "Where the Wind Went",
+    "reference_frame_seconds": 16.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO23",
+    "key": "lemo-opuscar/urban-sketch",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO23",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO23-urban-sketch.mp4",
+        "name": "LO23 Lemo Opuscar — Szkic miejski piórem (urban-sketch).mp4",
+        "duration": 33.417
+      }
+    ]
+  },
+  {
+    "id": "chalkboard",
+    "number": 24,
+    "name": "Tablica kredowa",
+    "category": "Rysunek i malarstwo",
+    "description": "Ślady kredy na zielonej tablicy, pył, linie pomocnicze i ręcznie zaznaczony wynik.",
+    "use": "Geometria, fizyka i kolejne etapy rozwiązania.",
+    "direction": "Rozrysuj figurę i konstrukcję pomocniczą. Wyróżnij szukany kąt, zetrzyj zbędne linie i utrzymaj wynik.",
+    "palette": [
+      "#153c36",
+      "#f9f3d5",
+      "#f4cd5d",
+      "#7eb4ab"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/chalkboard/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/chalkboard.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/chalkboard/demo/CREDITS",
+    "reference_title": "The Story of Chinese Characters",
+    "reference_frame_seconds": 42.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO24",
+    "key": "lemo-opuscar/chalkboard",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO24",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO24-chalkboard.mp4",
+        "name": "LO24 Lemo Opuscar — Tablica kredowa (chalkboard).mp4",
+        "duration": 49.233
+      }
+    ]
+  },
+  {
+    "id": "shadow-puppet",
+    "number": 25,
+    "name": "Teatr cieni",
+    "category": "Tradycje Azji Wschodniej",
+    "description": "Podświetlony ekran, płaskie sylwetki i kończyny pracujące wokół widocznych osi.",
+    "use": "Opowieści historyczne, przypowieści i sylwetki bohaterów.",
+    "direction": "Zasłoń ekran kurtyną, wprowadź postać od boku i połącz dwa czytelne gesty ruchem drążków.",
+    "palette": [
+      "#f1d495",
+      "#351d1b",
+      "#a93525",
+      "#b7883e"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/shadow-puppet/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/shadow-puppet.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/shadow-puppet/demo/CREDITS",
+    "reference_title": "Hou Yi Shoots the Suns",
+    "reference_frame_seconds": 21.76,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO25",
+    "key": "lemo-opuscar/shadow-puppet",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO25",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO25-shadow-puppet.mp4",
+        "name": "LO25 Lemo Opuscar — Teatr cieni (shadow-puppet).mp4",
+        "duration": 54.375
+      }
+    ]
+  },
+  {
+    "id": "ukiyoe",
+    "number": 26,
+    "name": "Drzeworyt ukiyo-e",
+    "category": "Tradycje Azji Wschodniej",
+    "description": "Ciemny obrys, pasy gradientu drukarskiego, stylizowana fala i płaskie plany.",
+    "use": "Morskie opowieści, podróż, historia grafiki.",
+    "direction": "Złóż góry i wodę z osobnych matryc. Przesuń warstwy z różną prędkością, a pianę ujawnij na końcu.",
+    "palette": [
+      "#efe0bb",
+      "#233850",
+      "#b54633",
+      "#3d7c94"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ukiyoe/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/ukiyoe.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ukiyoe/demo/CREDITS",
+    "reference_title": "Toward the Mountain",
+    "reference_frame_seconds": 26.4,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO26",
+    "key": "lemo-opuscar/ukiyoe",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO26",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO26-ukiyoe.mp4",
+        "name": "LO26 Lemo Opuscar — Drzeworyt ukiyo-e (ukiyoe).mp4",
+        "duration": 44
+      }
+    ]
+  },
+  {
+    "id": "papercut-red",
+    "number": 27,
+    "name": "Czerwona wycinanka",
+    "category": "Tradycje Azji Wschodniej",
+    "description": "Symetryczne motywy wycięte w czerwonym papierze, prześwitujące ażurowe otwory.",
+    "use": "Święta, ornament oraz opowieści o rękodziele.",
+    "direction": "Otwórz złożony arkusz, powtórz wycięcie lustrzanie i podnieś ażurowy wzór nad tłem.",
+    "palette": [
+      "#f4e2bf",
+      "#8a1f20",
+      "#c12526",
+      "#d28c6f"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/papercut-red/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/papercut-red.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/papercut-red/demo/CREDITS",
+    "reference_title": "Nian Comes to Town",
+    "reference_frame_seconds": 35.28,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO27",
+    "key": "lemo-opuscar/papercut-red",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO27",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO27-papercut-red.mp4",
+        "name": "LO27 Lemo Opuscar — Czerwona wycinanka (papercut-red).mp4",
+        "duration": 49
+      }
+    ]
+  },
+  {
+    "id": "paper-lantern",
+    "number": 28,
+    "name": "Wycinanka w lampionie",
+    "category": "Tradycje Azji Wschodniej",
+    "description": "Wewnętrzne ciepłe światło, warstwy papieru z ostrym konturem i głębokim cieniem.",
+    "use": "Baśnie, natura i kameralne przejścia.",
+    "direction": "Rozświetl wnętrze, odsuń kolejne ramy papieru i odsłoń ostatni plan pomiędzy gałęziami.",
+    "palette": [
+      "#251425",
+      "#ffdfa1",
+      "#f6994c",
+      "#974442"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/paper-lantern/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/paper-lantern.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/paper-lantern/demo/CREDITS",
+    "reference_title": "The Last Night Train",
+    "reference_frame_seconds": 9.6,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO28",
+    "key": "lemo-opuscar/paper-lantern",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO28",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO28-paper-lantern.mp4",
+        "name": "LO28 Lemo Opuscar — Wycinanka w lampionie (paper-lantern).mp4",
+        "duration": 51
+      }
+    ]
+  },
+  {
+    "id": "risograph",
+    "number": 29,
+    "name": "Risograf",
+    "category": "Druk i grafika warsztatowa",
+    "description": "Dwie nasycone farby, przesunięte matryce, szum i ich optyczna mieszanka.",
+    "use": "Plakaty, kultura, zwięzłe porównania.",
+    "direction": "Nanieś pierwszą farbę, przesuń drugą o kilka pikseli i pokaż trzeci ton na przecięciu.",
+    "palette": [
+      "#f5e9ca",
+      "#2a3264",
+      "#ee3f51",
+      "#358b9c"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/risograph/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/risograph.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/risograph/demo/CREDITS",
+    "reference_title": "Sunday Ride",
+    "reference_frame_seconds": 28.8,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO29",
+    "key": "lemo-opuscar/risograph",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO29",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO29-risograph.mp4",
+        "name": "LO29 Lemo Opuscar — Risograf (risograph).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "halftone-dossier",
+    "number": 30,
+    "name": "Akta w rastrze",
+    "category": "Druk i grafika warsztatowa",
+    "description": "Ostro cięte wycinki z widoczną siatką rastra, czerwone znaki i numerowane akta.",
+    "use": "Reportaż, dokumenty i dochodzenie.",
+    "direction": "Połóż wycinek na aktach, przejdź na zbliżenie rastra, podkreśl dowód i przybij pieczęć.",
+    "palette": [
+      "#eadcc2",
+      "#28262c",
+      "#b42e2e",
+      "#8f8b7f"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/halftone-dossier/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/halftone-dossier.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/halftone-dossier/demo/CREDITS",
+    "reference_title": "Case File: Chubby",
+    "reference_frame_seconds": 9,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO30",
+    "key": "lemo-opuscar/halftone-dossier",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO30",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO30-halftone-dossier.mp4",
+        "name": "LO30 Lemo Opuscar — Akta w rastrze (halftone-dossier).mp4",
+        "duration": 30
+      }
+    ]
+  },
+  {
+    "id": "woodcut",
+    "number": 31,
+    "name": "Drzeworyt",
+    "category": "Druk i grafika warsztatowa",
+    "description": "Mocna czerń, nieregularne rowki deski i wycięte światła.",
+    "use": "Przyroda, historia rzemiosła i legenda.",
+    "direction": "Prowadź żłobienia zgodnie z kierunkiem kształtu. Odsłoń odbitkę od dolnej krawędzi papieru.",
+    "palette": [
+      "#e6d6ac",
+      "#242d23",
+      "#a93a29",
+      "#657054"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/woodcut/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/woodcut.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/woodcut/demo/CREDITS",
+    "reference_title": "The Bell Founder",
+    "reference_frame_seconds": 49.14,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO31",
+    "key": "lemo-opuscar/woodcut",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO31",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO31-woodcut.mp4",
+        "name": "LO31 Lemo Opuscar — Drzeworyt (woodcut).mp4",
+        "duration": 58.5
+      }
+    ]
+  },
+  {
+    "id": "engraving",
+    "number": 32,
+    "name": "Miedzioryt",
+    "category": "Druk i grafika warsztatowa",
+    "description": "Cienka linia rylca, gęste kreskowanie krzyżowe i obrys jak w dawnej rycinie.",
+    "use": "Atlas, historia nauki i portrety dawnych urządzeń.",
+    "direction": "Zacznij od owalu i konturu. Zwiększ gęstość kresek w cieniu i zostaw bliki z koloru papieru.",
+    "palette": [
+      "#efe5c9",
+      "#342e27",
+      "#927345",
+      "#988c76"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/engraving/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/engraving.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/engraving/demo/CREDITS",
+    "reference_title": "The Honeybee, Plate VII",
+    "reference_frame_seconds": 34,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO32",
+    "key": "lemo-opuscar/engraving",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO32",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO32-engraving.mp4",
+        "name": "LO32 Lemo Opuscar — Miedzioryt (engraving).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "silkscreen-poster",
+    "number": 33,
+    "name": "Plakat sitodrukowy",
+    "category": "Druk i grafika warsztatowa",
+    "description": "Plakat podróżniczy ze zdecydowanych płaszczyzn i niewielu farb kryjących.",
+    "use": "Miejsca, turystyka i wydarzenia.",
+    "direction": "Nałóż rozległe tło, wsuń pierwszoplanową sylwetę i dołóż ostatnią warstwę typografii.",
+    "palette": [
+      "#eee3c0",
+      "#192f47",
+      "#e86436",
+      "#2f8f82"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/silkscreen-poster/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/silkscreen-poster.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/silkscreen-poster/demo/CREDITS",
+    "reference_title": "The Long Way Home",
+    "reference_frame_seconds": 44.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO33",
+    "key": "lemo-opuscar/silkscreen-poster",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO33",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO33-silkscreen-poster.mp4",
+        "name": "LO33 Lemo Opuscar — Plakat sitodrukowy (silkscreen-poster).mp4",
+        "duration": 50
+      }
+    ]
+  },
+  {
+    "id": "printed-long-take",
+    "number": 34,
+    "name": "Długie ujęcie w druku",
+    "category": "Druk i grafika warsztatowa",
+    "description": "Pojedynczy płynny najazd po świecie z drukowanych pasów i wyciętych liter.",
+    "use": "Narracja przestrzenna i przejście między skalami.",
+    "direction": "Zaplanuj nieprzerwaną drogę kamery. Niech obrys pierwszego elementu stanie się ramą następnego planu.",
+    "palette": [
+      "#ded6b7",
+      "#1d3539",
+      "#e15130",
+      "#58817d"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/printed-long-take/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/printed-long-take.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/printed-long-take/demo/CREDITS",
+    "reference_title": "Thirty-Three Cranes",
+    "reference_frame_seconds": 15.4,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO34",
+    "key": "lemo-opuscar/printed-long-take",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO34",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO34-printed-long-take.mp4",
+        "name": "LO34 Lemo Opuscar — Długie ujęcie w druku (printed-long-take).mp4",
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "swiss-motion",
+    "number": 35,
+    "name": "Szwajcarska grafika w ruchu",
+    "category": "Grafika i typografia",
+    "description": "Modularna siatka, asymetryczny skład bezszeryfowy i aktywna biała przestrzeń.",
+    "use": "Typografia, daty i porównanie danych.",
+    "direction": "Wsuń formy tylko po osiach siatki. Połącz przesunięcie kolumn ze zmianą skali pojedynczej liczby.",
+    "palette": [
+      "#edebdc",
+      "#15171a",
+      "#eb402e",
+      "#69818c"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/swiss-motion/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/swiss-motion.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/swiss-motion/demo/CREDITS",
+    "reference_title": "Five Rules for a Poster",
+    "reference_frame_seconds": 31.68,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO35",
+    "key": "lemo-opuscar/swiss-motion",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO35",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO35-swiss-motion.mp4",
+        "name": "LO35 Lemo Opuscar — Szwajcarska grafika w ruchu (swiss-motion).mp4",
+        "duration": 44
+      }
+    ]
+  },
+  {
+    "id": "spy-titles",
+    "number": 36,
+    "name": "Czołówka szpiegowska lat 60.",
+    "category": "Grafika i typografia",
+    "description": "Koncentryczne maski, wyraziste sylwetki i ukośnie przecinane napisy.",
+    "use": "Czołówka, tajemnica i napięcie w reportażu.",
+    "direction": "Zbuduj wizjer z obrotowych wycinków koła. Przesuń sylwetę przez kolejne maski i odsłoń tytuł.",
+    "palette": [
+      "#121720",
+      "#f1ddbc",
+      "#c33039",
+      "#4e6676"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/spy-titles/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/spy-titles.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/spy-titles/demo/CREDITS",
+    "reference_title": "The Velvet Cipher",
+    "reference_frame_seconds": 26.46,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO36",
+    "key": "lemo-opuscar/spy-titles",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO36",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO36-spy-titles.mp4",
+        "name": "LO36 Lemo Opuscar — Czołówka szpiegowska lat 60. (spy-titles).mp4",
+        "duration": 44.042
+      }
+    ]
+  },
+  {
+    "id": "art-deco",
+    "number": 37,
+    "name": "Art déco",
+    "category": "Grafika i typografia",
+    "description": "Złote wachlarze, stopniowane obramowanie i ścisła symetria.",
+    "use": "Premiera, eleganckie zaproszenie i architektura.",
+    "direction": "Rozwiń wachlarz od jednej osi. Zablokuj ruch, kiedy obie połowy ramy spotkają się na środku.",
+    "palette": [
+      "#141e2c",
+      "#f4dba2",
+      "#d5a348",
+      "#476262"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/art-deco/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/art-deco.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/art-deco/demo/CREDITS",
+    "reference_title": "Midnight at the Starlight Hotel",
+    "reference_frame_seconds": 17.52,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO37",
+    "key": "lemo-opuscar/art-deco",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO37",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO37-art-deco.mp4",
+        "name": "LO37 Lemo Opuscar — Art déco (art-deco).mp4",
+        "duration": 58.375
+      }
+    ]
+  },
+  {
+    "id": "blueprint",
+    "number": 38,
+    "name": "Rysunek techniczny (blueprint)",
+    "category": "Grafika i typografia",
+    "description": "Białe linie techniczne na pruskim błękicie, linie wymiarowe i szrafowanie.",
+    "use": "Urządzenia, mechanizmy i prezentacja konstrukcji.",
+    "direction": "Kreśl kolejno osie, kontur, detale, wymiary i odnośniki. Jeden barwny znak przeznacz na końcowy werdykt.",
+    "palette": [
+      "#173865",
+      "#e2f4ff",
+      "#fe7262",
+      "#6b9dcc"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/blueprint/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/blueprint.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/blueprint/demo/CREDITS",
+    "reference_title": "Patent Pending: The Cloud Catcher",
+    "reference_frame_seconds": 33.62,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO38",
+    "key": "lemo-opuscar/blueprint",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO38",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO38-blueprint.mp4",
+        "name": "LO38 Lemo Opuscar — Rysunek techniczny (blueprint) (blueprint).mp4",
+        "duration": 46.667
+      }
+    ]
+  },
+  {
+    "id": "stained-glass",
+    "number": 39,
+    "name": "Witraż",
+    "category": "Grafika i typografia",
+    "description": "Kolorowe pola szkła rozdzielone grubą ołowianą linią i światło od tyłu.",
+    "use": "Architektura, motywy symboliczne i święta.",
+    "direction": "Ułóż pola promieniście. Po złożeniu witraża przesuń przez nie smugę światła, zachowując ciemne łączenia.",
+    "palette": [
+      "#151f32",
+      "#f8e1a8",
+      "#f88349",
+      "#42829c"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/stained-glass/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/stained-glass.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/stained-glass/demo/CREDITS",
+    "reference_title": "The Dragon of the East Window",
+    "reference_frame_seconds": 40.68,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO39",
+    "key": "lemo-opuscar/stained-glass",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO39",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO39-stained-glass.mp4",
+        "name": "LO39 Lemo Opuscar — Witraż (stained-glass).mp4",
+        "duration": 56.5
+      }
+    ]
+  },
+  {
+    "id": "pictogram-motion",
+    "number": 40,
+    "name": "Piktogramy w ruchu",
+    "category": "Grafika i typografia",
+    "description": "Jednakowa grubość znaków, uproszczone sylwetki i kroki po pojedynczej osi.",
+    "use": "Ruch uczestników, instrukcje i informacje publiczne.",
+    "direction": "Wprowadź znaki według wspólnego modułu, zachowaj ich proporcje i przenieś akcent na jeden obiekt.",
+    "palette": [
+      "#f1e9d5",
+      "#16304a",
+      "#f08a38",
+      "#388e94"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/pictogram-motion/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/pictogram-motion.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/pictogram-motion/demo/CREDITS",
+    "reference_title": "Left Behind",
+    "reference_frame_seconds": 9.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO40",
+    "key": "lemo-opuscar/pictogram-motion",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO40",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO40-pictogram-motion.mp4",
+        "name": "LO40 Lemo Opuscar — Piktogramy w ruchu (pictogram-motion).mp4",
+        "duration": 50
+      }
+    ]
+  },
+  {
+    "id": "ascii-crt",
+    "number": 41,
+    "name": "Terminal ASCII / CRT",
+    "category": "Grafika i typografia",
+    "description": "Siatka znaków o stałej szerokości, luminofor, linie skanowania i kursor.",
+    "use": "Kod, diagnostyka i historia komputerów.",
+    "direction": "Przelicz jasność obiektu na stopień wypełnienia znaku. Pokaż przebieg skanowania i wygaszający się ślad.",
+    "palette": [
+      "#071f19",
+      "#b3fcd2",
+      "#56ff98",
+      "#297254"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ascii-crt/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/ascii-crt.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/ascii-crt/demo/CREDITS",
+    "reference_title": "Tranquility.log",
+    "reference_frame_seconds": 50.23,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO41",
+    "key": "lemo-opuscar/ascii-crt",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO41",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO41-ascii-crt.mp4",
+        "name": "LO41 Lemo Opuscar — Terminal ASCII – CRT (ascii-crt).mp4",
+        "duration": 59.792
+      }
+    ]
+  },
+  {
+    "id": "dataviz",
+    "number": 42,
+    "name": "Opowieść danymi",
+    "category": "Informacja i prezentacje",
+    "description": "Czytelna oś i kontrastowy ślad danych prowadzony do jednego wniosku.",
+    "use": "Szeregi czasowe, trendy, badania i dane finansowe.",
+    "direction": "Pokaż skalę i jednostkę, rozwiń linię zgodnie z wartościami, potem wydobądź najbardziej istotny punkt.",
+    "palette": [
+      "#111e33",
+      "#e7f5f1",
+      "#63e2b2",
+      "#6a82aa"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/dataviz/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/dataviz.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/dataviz/demo/CREDITS",
+    "reference_title": "A Hundred Summers",
+    "reference_frame_seconds": 42,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO42",
+    "key": "lemo-opuscar/dataviz",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO42",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO42-dataviz.mp4",
+        "name": "LO42 Lemo Opuscar — Opowieść danymi (dataviz).mp4",
+        "duration": 50
+      }
+    ]
+  },
+  {
+    "id": "iso-infographic",
+    "number": 43,
+    "name": "Infografika izometryczna",
+    "category": "Informacja i prezentacje",
+    "description": "Wspólne równoległe osie izometryczne, modularne bloki i czytelne połączenia.",
+    "use": "Zasoby, proces przemysłowy i przestrzenne porównania.",
+    "direction": "Ustaw podstawę, wznieś bryły w proporcji do wartości i poprowadź między nimi przepływ.",
+    "palette": [
+      "#e4eadf",
+      "#183343",
+      "#ef6743",
+      "#4b9694"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/iso-infographic/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/iso-infographic.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/iso-infographic/demo/CREDITS",
+    "reference_title": "From Bean to Cup",
+    "reference_frame_seconds": 35.28,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO43",
+    "key": "lemo-opuscar/iso-infographic",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO43",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO43-iso-infographic.mp4",
+        "name": "LO43 Lemo Opuscar — Infografika izometryczna (iso-infographic).mp4",
+        "duration": 58.792
+      }
+    ]
+  },
+  {
+    "id": "dark-keynote",
+    "number": 44,
+    "name": "Ciemna prezentacja produktu",
+    "category": "Informacja i prezentacje",
+    "description": "Ciemna scena, cienka krawędź światła i duża powierzchnia pozostawiona na obiekt.",
+    "use": "Funkcja produktu, premiera i detal materiału.",
+    "direction": "Wyprowadź produkt z ciemności smugą na krawędzi. Obróć do czytelnego profilu i dopiero wtedy dodaj parametr.",
+    "palette": [
+      "#101117",
+      "#f8f8f5",
+      "#828ffc",
+      "#444b64"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/dark-keynote/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/dark-keynote.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/dark-keynote/demo/CREDITS",
+    "reference_title": "Room to Think",
+    "reference_frame_seconds": 8.4,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO44",
+    "key": "lemo-opuscar/dark-keynote",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO44",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO44-dark-keynote.mp4",
+        "name": "LO44 Lemo Opuscar — Ciemna prezentacja produktu (dark-keynote).mp4",
+        "duration": 42
+      }
+    ]
+  },
+  {
+    "id": "living-screencast",
+    "number": 45,
+    "name": "Żywy screencast",
+    "category": "Informacja i prezentacje",
+    "description": "Okno interfejsu z rzeczywistą hierarchią, kursorem i powiększeniem aktywnego elementu.",
+    "use": "Tutorial, demonstracja działania aplikacji i obsługa formularza.",
+    "direction": "Pokaż punkt startowy, wykonaj pojedynczą akcję kursora i daj widzowi czas na odczyt zmiany stanu.",
+    "palette": [
+      "#e8edf4",
+      "#192842",
+      "#3b6df6",
+      "#87a5da"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/living-screencast/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/living-screencast.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/living-screencast/demo/CREDITS",
+    "reference_title": "Clawd Moves In",
+    "reference_frame_seconds": 5.94,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO45",
+    "key": "lemo-opuscar/living-screencast",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO45",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO45-living-screencast.mp4",
+        "name": "LO45 Lemo Opuscar — Żywy screencast (living-screencast).mp4",
+        "duration": 59.4
+      }
+    ]
+  },
+  {
+    "id": "hologram-hud",
+    "number": 46,
+    "name": "Hologram sci-fi (HUD)",
+    "category": "Informacja i prezentacje",
+    "description": "Świecące koncentryczne skale, znaczniki parametrów i półprzejrzyste przekroje.",
+    "use": "Schemat przestrzenny, skan i wizualna metafora diagnostyki.",
+    "direction": "Zbuduj siatkę perspektywy. Przeskanuj przedmiot, zablokuj wskaźniki na jego powierzchni i wygaszaj je kolejno.",
+    "palette": [
+      "#081729",
+      "#aeeffc",
+      "#23daff",
+      "#3874bb"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/hologram-hud/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/hologram-hud.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/hologram-hud/demo/CREDITS",
+    "reference_title": "Volt · Spec Scan",
+    "reference_frame_seconds": 25.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO46",
+    "key": "lemo-opuscar/hologram-hud",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO46",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO46-hologram-hud.mp4",
+        "name": "LO46 Lemo Opuscar — Hologram sci-fi (HUD) (hologram-hud).mp4",
+        "duration": 39
+      }
+    ]
+  },
+  {
+    "id": "transit-map",
+    "number": 47,
+    "name": "Mapa metra",
+    "category": "Informacja i prezentacje",
+    "description": "Prosta topologia z odcinkami co 45 stopni, węzłami i kolorem każdej linii.",
+    "use": "Drogi wyboru, przepływ informacji i kontekst przestrzenny.",
+    "direction": "Rozwiń linię od stacji do stacji. Podkreśl przesiadkę i wygaszaj nieaktywne odgałęzienia.",
+    "palette": [
+      "#f0eee3",
+      "#172a43",
+      "#e34c3c",
+      "#33879b"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/transit-map/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/transit-map.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/transit-map/demo/CREDITS",
+    "reference_title": "6 Kilometres",
+    "reference_frame_seconds": 36.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO47",
+    "key": "lemo-opuscar/transit-map",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO47",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO47-transit-map.mp4",
+        "name": "LO47 Lemo Opuscar — Mapa metra (transit-map).mp4",
+        "duration": 47
+      }
+    ]
+  },
+  {
+    "id": "isometric-picture-book",
+    "number": 48,
+    "name": "Izometryczna książeczka",
+    "category": "Informacja i prezentacje",
+    "description": "Izometryczny wycinek świata z czytelnymi mieszkańcami, domami i drzewami.",
+    "use": "Opowieść lokalna, życie codzienne i przyczynowość w przestrzeni.",
+    "direction": "Odsłoń niewielką okolicę. Śledź jednego bohatera, którego ruch wpływa na sąsiednie części sceny.",
+    "palette": [
+      "#fae3b9",
+      "#273949",
+      "#dd5a44",
+      "#6a9c85"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/isometric-picture-book/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/isometric-picture-book.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/isometric-picture-book/demo/CREDITS",
+    "reference_title": "Seventy-Two Seats",
+    "reference_frame_seconds": 37.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO48",
+    "key": "lemo-opuscar/isometric-picture-book",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO48",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO48-isometric-picture-book.mp4",
+        "name": "LO48 Lemo Opuscar — Izometryczna książeczka (isometric-picture-book).mp4",
+        "duration": 59.833
+      }
+    ]
+  },
+  {
+    "id": "circuit-board",
+    "number": 49,
+    "name": "Płytka drukowana",
+    "category": "Informacja i prezentacje",
+    "description": "Ścieżki przewodzące pod kątem 45 stopni, pola lutownicze i układ w centrum.",
+    "use": "Elektronika, dane sprzętowe i przepływ sygnałów.",
+    "direction": "Poprowadź impuls między węzłami i pokaż, co zasilają kolejne rozgałęzienia.",
+    "palette": [
+      "#072c29",
+      "#d7f8c7",
+      "#f8b84b",
+      "#35966e"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/circuit-board/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/circuit-board.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/circuit-board/demo/CREDITS",
+    "reference_title": "Seven Milliseconds",
+    "reference_frame_seconds": 58,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO49",
+    "key": "lemo-opuscar/circuit-board",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO49",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO49-circuit-board.mp4",
+        "name": "LO49 Lemo Opuscar — Płytka drukowana (circuit-board).mp4",
+        "duration": 59.967
+      }
+    ]
+  },
+  {
+    "id": "rubber-hose",
+    "number": 50,
+    "name": "Kreskówka lat 30.",
+    "category": "Kreskówka i anime",
+    "description": "Elastyczne przewody kończyn, duże rękawiczki i sprężyste uproszczone pozy.",
+    "use": "Krótki gag, zaskoczenie i zabawne porównanie.",
+    "direction": "Zbuduj czytelną pozę, wykonaj przygotowanie do ruchu i odbij postać po kontakcie z podłożem.",
+    "palette": [
+      "#f1e3c2",
+      "#202327",
+      "#c55037",
+      "#797657"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/rubber-hose/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/rubber-hose.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/rubber-hose/demo/CREDITS",
+    "reference_title": "Coffee Cup Chase",
+    "reference_frame_seconds": 30,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO50",
+    "key": "lemo-opuscar/rubber-hose",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO50",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO50-rubber-hose.mp4",
+        "name": "LO50 Lemo Opuscar — Kreskówka lat 30. (rubber-hose).mp4",
+        "duration": 50
+      }
+    ]
+  },
+  {
+    "id": "cel-anime-80s",
+    "number": 51,
+    "name": "Anime lat 80.",
+    "category": "Kreskówka i anime",
+    "description": "Malowane tło, twarde granice cienia, dynamiczna perspektywa i linie prędkości.",
+    "use": "Podróż, miejska noc i krótki pościg.",
+    "direction": "Przesuwaj odległe plany z różną prędkością. Akcję zawieś w kluczowej pozie, po czym zmień kąt kamery.",
+    "palette": [
+      "#172449",
+      "#fce7d3",
+      "#fb6080",
+      "#48a9be"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/cel-anime-80s/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/cel-anime-80s.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/cel-anime-80s/demo/CREDITS",
+    "reference_title": "City Lights, 1987",
+    "reference_frame_seconds": 17.7,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO51",
+    "key": "lemo-opuscar/cel-anime-80s",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO51",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO51-cel-anime-80s.mp4",
+        "name": "LO51 Lemo Opuscar — Anime lat 80. (cel-anime-80s).mp4",
+        "duration": 59
+      }
+    ]
+  },
+  {
+    "id": "scifi-toon",
+    "number": 52,
+    "name": "Kreskówka sci-fi",
+    "category": "Kreskówka i anime",
+    "description": "Komiksowe kontury, obce planety, nasycone światło i wyrazista mimika.",
+    "use": "Kosmos, humor sytuacyjny i spekulacyjne wyjaśnienie.",
+    "direction": "Narysuj planetę i małego bohatera w osobnych planach. Odwróć jego wzrok ku zdarzeniu, a potem pokaż reakcję.",
+    "palette": [
+      "#121837",
+      "#e4f2f2",
+      "#91ea70",
+      "#8564af"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/scifi-toon/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/scifi-toon.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/scifi-toon/demo/CREDITS",
+    "reference_title": "Coffee Run",
+    "reference_frame_seconds": 11.5,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO52",
+    "key": "lemo-opuscar/scifi-toon",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO52",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO52-scifi-toon.mp4",
+        "name": "LO52 Lemo Opuscar — Kreskówka sci-fi (scifi-toon).mp4",
+        "duration": 57.5
+      }
+    ]
+  },
+  {
+    "id": "midcentury-toon",
+    "number": 53,
+    "name": "Kreskówka lat 50.",
+    "category": "Kreskówka i anime",
+    "description": "Płaskie asymetryczne bryły, ostre kąty i przesunięta barwna faktura.",
+    "use": "Komedia codzienna i krótkie scenki retro.",
+    "direction": "Zacznij od sylwety. Zmień pozę jednym ruchem oraz zatrzymaj ją na czas odczytu żartu.",
+    "palette": [
+      "#f4d9aa",
+      "#273941",
+      "#dc573f",
+      "#34868b"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/midcentury-toon/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/midcentury-toon.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/midcentury-toon/demo/CREDITS",
+    "reference_title": "Meet Pip",
+    "reference_frame_seconds": 3.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO53",
+    "key": "lemo-opuscar/midcentury-toon",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO53",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO53-midcentury-toon.mp4",
+        "name": "LO53 Lemo Opuscar — Kreskówka lat 50. (midcentury-toon).mp4",
+        "duration": 40
+      }
+    ]
+  },
+  {
+    "id": "pixel-rpg",
+    "number": 54,
+    "name": "Pixel art RPG 16-bit",
+    "category": "Gry",
+    "description": "Kafelki terenu, pikselowe postacie i czytelne kroki po siatce.",
+    "use": "Wyprawa, zdobywanie etapów i grywalizacja.",
+    "direction": "Przesuwaj postać całkowitymi pikselami. Odsłoń drogę między przeszkodami i zaznacz dotarcie do celu.",
+    "palette": [
+      "#172342",
+      "#f9dda2",
+      "#7bd973",
+      "#388c8f"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/pixel-rpg/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/pixel-rpg.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/pixel-rpg/demo/CREDITS",
+    "reference_title": "The Last Save Point",
+    "reference_frame_seconds": 27.25,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO54",
+    "key": "lemo-opuscar/pixel-rpg",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO54",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO54-pixel-rpg.mp4",
+        "name": "LO54 Lemo Opuscar — Pixel art RPG 16-bit (pixel-rpg).mp4",
+        "duration": 54.5
+      }
+    ]
+  },
+  {
+    "id": "hd-2d",
+    "number": 55,
+    "name": "HD-2D (piksele w 3D)",
+    "category": "Gry",
+    "description": "Pikselowe postaci na kilku planach głębi z wolumetryczną poświatą.",
+    "use": "Baśniowa podróż, odkrywanie świata i zmiana skali.",
+    "direction": "Zbuduj przestrzenne warstwy od nieba po trawę. Zachowaj ostrość postaci przy przesuwaniu kamery przez pierwszy plan.",
+    "palette": [
+      "#1b2740",
+      "#fce5b7",
+      "#ef9a53",
+      "#5c9e8a"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/hd-2d/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/hd-2d.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/hd-2d/demo/CREDITS",
+    "reference_title": "The Lampbearer",
+    "reference_frame_seconds": 55.08,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO55",
+    "key": "lemo-opuscar/hd-2d",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO55",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO55-hd-2d.mp4",
+        "name": "LO55 Lemo Opuscar — HD-2D (piksele w 3D) (hd-2d).mp4",
+        "duration": 76.5
+      }
+    ]
+  },
+  {
+    "id": "microgame",
+    "number": 56,
+    "name": "Szybkie minigry",
+    "category": "Gry",
+    "description": "Pojedyncze krótkie zadanie, duży obiekt i błyskawiczna reakcja graficzna.",
+    "use": "Test reakcji, quiz i szybka demonstracja mechanizmu.",
+    "direction": "Pokaż cel, przesuń znacznik i wyraźnie zaznacz trafienie. Odczekaj chwilę przed kolejnym zadaniem.",
+    "palette": [
+      "#f8dd44",
+      "#14172f",
+      "#fa486b",
+      "#5b70f2"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/microgame/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/microgame.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/microgame/demo/CREDITS",
+    "reference_title": "Five-Second Astronaut",
+    "reference_frame_seconds": 23.92,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO56",
+    "key": "lemo-opuscar/microgame",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO56",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO56-microgame.mp4",
+        "name": "LO56 Lemo Opuscar — Szybkie minigry (microgame).mp4",
+        "duration": 59.792
+      }
+    ]
+  },
+  {
+    "id": "game-show",
+    "number": 57,
+    "name": "Teleturniej",
+    "category": "Gry",
+    "description": "Rozświetlona plansza odpowiedzi, wyraźne pola wyboru i czytelny wynik.",
+    "use": "Zagadka, pytanie do widza i sprawdzian.",
+    "direction": "Odsłoń odpowiedzi po kolei. Utrzymaj równą wagę pól do końca czasu, a następnie pokaż jedno rozstrzygnięcie.",
+    "palette": [
+      "#211445",
+      "#fdf0d2",
+      "#ffc247",
+      "#8551d1"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/game-show/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/game-show.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/game-show/demo/CREDITS",
+    "reference_title": "Rhythm of AI, 1997 → 2026",
+    "reference_frame_seconds": 74.4,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO57",
+    "key": "lemo-opuscar/game-show",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO57",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO57-game-show.mp4",
+        "name": "LO57 Lemo Opuscar — Teleturniej (game-show).mp4",
+        "duration": 148.8
+      }
+    ]
+  },
+  {
+    "id": "silent-film",
+    "number": 58,
+    "name": "Kino nieme lat 20.",
+    "category": "Kino i epoki",
+    "description": "Monochromatyczny kadr z winietą, przesuw taśmy i teatralnie czytelne gesty.",
+    "use": "Humor wizualny, pantomima i rekonstrukcja epoki.",
+    "direction": "Ustaw nieruchomą kamerę i pozwól postaci wejść w kadr. Po puencie wprowadź kartę tytułową przez zwężenie przysłony.",
+    "palette": [
+      "#282520",
+      "#f0dfb9",
+      "#b3a379",
+      "#706651"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/silent-film/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/silent-film.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/silent-film/demo/CREDITS",
+    "reference_title": "The Runaway Loaf",
+    "reference_frame_seconds": 39.02,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO58",
+    "key": "lemo-opuscar/silent-film",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO58",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO58-silent-film.mp4",
+        "name": "LO58 Lemo Opuscar — Kino nieme lat 20. (silent-film).mp4",
+        "duration": 54.208
+      }
+    ]
+  },
+  {
+    "id": "backrooms",
+    "number": 59,
+    "name": "Found footage (backrooms)",
+    "category": "Kino i epoki",
+    "description": "Powtarzalne korytarze, blade światło jarzeniowe, perspektywa nagrania z ręki.",
+    "use": "Niepokój, labirynt i narracja obserwacyjna.",
+    "direction": "Przejdź blisko ściany. Zachowaj drobne drganie kamery i wyeksponuj brak oczekiwanej zmiany w kolejnym korytarzu.",
+    "palette": [
+      "#2d2a1c",
+      "#f7efb2",
+      "#eacd5d",
+      "#a3985c"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/backrooms/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/backrooms.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/backrooms/demo/CREDITS",
+    "reference_title": "Night Shift Orientation",
+    "reference_frame_seconds": 35.82,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO59",
+    "key": "lemo-opuscar/backrooms",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO59",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO59-backrooms.mp4",
+        "name": "LO59 Lemo Opuscar — Found footage (backrooms) (backrooms).mp4",
+        "duration": 59.667
+      }
+    ]
+  },
+  {
+    "id": "brick-toy",
+    "number": 60,
+    "name": "Klocki",
+    "category": "Materiały i 3D",
+    "description": "Precyzyjne moduły z wypustkami, połysk plastiku i montaż skokowy.",
+    "use": "Konstrukcja, składniki procesu i edukacja techniczna.",
+    "direction": "Wprowadzaj klocki nad właściwe miejsca. Zatrzymaj każdy połączeniem z siatką i pokaż czytelny efekt złożenia.",
+    "palette": [
+      "#e5e7dc",
+      "#1c3249",
+      "#ef4538",
+      "#3479ab"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/brick-toy/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/brick-toy.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/brick-toy/demo/CREDITS",
+    "reference_title": "Rocket from Spare Parts",
+    "reference_frame_seconds": 38.88,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO60",
+    "key": "lemo-opuscar/brick-toy",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO60",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO60-brick-toy.mp4",
+        "name": "LO60 Lemo Opuscar — Klocki (brick-toy).mp4",
+        "duration": 54
+      }
+    ]
+  },
+  {
+    "id": "paper-popup",
+    "number": 61,
+    "name": "Książka pop-up",
+    "category": "Materiały i 3D",
+    "description": "Papierowe zakładki unoszone przez grzbiet książki, zagięcia i miękkie cienie.",
+    "use": "Opowiadanie historii, krajobraz i otwarcie rozdziału.",
+    "direction": "Otwórz dwie strony, obróć ilustrację wokół osi zgięcia i dopiero po rozłożeniu odsłoń skrajne warstwy.",
+    "palette": [
+      "#efe5cc",
+      "#163d48",
+      "#db5140",
+      "#5e9376"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/paper-popup/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/paper-popup.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/paper-popup/demo/CREDITS",
+    "reference_title": "Pip's Paper Adventure",
+    "reference_frame_seconds": 26.6,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO61",
+    "key": "lemo-opuscar/paper-popup",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO61",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO61-paper-popup.mp4",
+        "name": "LO61 Lemo Opuscar — Książka pop-up (paper-popup).mp4",
+        "duration": 133
+      }
+    ]
+  },
+  {
+    "id": "tilt-shift",
+    "number": 62,
+    "name": "Miniatura tilt-shift",
+    "category": "Materiały i 3D",
+    "description": "Wąski poziomy pas ostrości, uproszczone sylwety i ruch w przyspieszeniu.",
+    "use": "Makieta miasta, infrastruktura i ruch drogowy.",
+    "direction": "Wybierz wysoki punkt obserwacji. Utrzymaj ostry pas na akcji, pozostawiając dalsze i bliższe plany rozmyte.",
+    "palette": [
+      "#b9d9d0",
+      "#223c42",
+      "#f07634",
+      "#548b75"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/tilt-shift/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/tilt-shift.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/tilt-shift/demo/CREDITS",
+    "reference_title": "Toy Town Rush Hour",
+    "reference_frame_seconds": 22.8,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO62",
+    "key": "lemo-opuscar/tilt-shift",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO62",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO62-tilt-shift.mp4",
+        "name": "LO62 Lemo Opuscar — Miniatura tilt-shift (tilt-shift).mp4",
+        "duration": 38
+      }
+    ]
+  },
+  {
+    "id": "lowpoly-island",
+    "number": 63,
+    "name": "Wyspa low-poly",
+    "category": "Materiały i 3D",
+    "description": "Fasetowane trójkąty, miękkie tło i wyspa zawieszona nad cieniem.",
+    "use": "Ekosystem, modele terenu i abstrakcyjna przestrzeń.",
+    "direction": "Unieś wyspę, rozłóż na niej różne wysokości terenu i zaznacz światłem poszczególne stoki.",
+    "palette": [
+      "#d5eae2",
+      "#153946",
+      "#f08a45",
+      "#398a79"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/lowpoly-island/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/lowpoly-island.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/lowpoly-island/demo/CREDITS",
+    "reference_title": "The Island That Grew",
+    "reference_frame_seconds": 21.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO63",
+    "key": "lemo-opuscar/lowpoly-island",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO63",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO63-lowpoly-island.mp4",
+        "name": "LO63 Lemo Opuscar — Wyspa low-poly (lowpoly-island).mp4",
+        "duration": 53
+      }
+    ]
+  },
+  {
+    "id": "glass-product",
+    "number": 64,
+    "name": "Szklany produkt (render)",
+    "category": "Materiały i 3D",
+    "description": "Przezroczystość szkła, jasne krawędzie i optyczne przesunięcie tła.",
+    "use": "Prezentacja materiałów, kosmetyki i obiekty wzornicze.",
+    "direction": "Zbuduj kontrast światłem konturowym. Przesuń odbicie wzdłuż kształtu i zakończ na spokojnym portrecie produktu.",
+    "palette": [
+      "#121c31",
+      "#edfaff",
+      "#6de2d3",
+      "#5c7ca4"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/glass-product/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/glass-product.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/glass-product/demo/CREDITS",
+    "reference_title": "Aura — Hear the Light",
+    "reference_frame_seconds": 19.2,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO64",
+    "key": "lemo-opuscar/glass-product",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO64",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO64-glass-product.mp4",
+        "name": "LO64 Lemo Opuscar — Szklany produkt (render) (glass-product).mp4",
+        "duration": 32
+      }
+    ]
+  },
+  {
+    "id": "memphis-diorama",
+    "number": 65,
+    "name": "Diorama Memphis",
+    "category": "Materiały i 3D",
+    "description": "Bryły geometryczne na scenie, łuki oraz kontrastowe wzory w skali zabawki.",
+    "use": "Energetyczna czołówka, design i abstrakcyjne pojęcia.",
+    "direction": "Zestaw dwie skale wzoru. Przetocz kulę przez łuk i utrzymaj cień dokładnie na podeście.",
+    "palette": [
+      "#ffe2c9",
+      "#26234b",
+      "#e75072",
+      "#5e75d8"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/memphis-diorama/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/memphis-diorama.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/memphis-diorama/demo/CREDITS",
+    "reference_title": "Four Seasons in Pomelo Town",
+    "reference_frame_seconds": 25,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO65",
+    "key": "lemo-opuscar/memphis-diorama",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO65",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO65-memphis-diorama.mp4",
+        "name": "LO65 Lemo Opuscar — Diorama Memphis (memphis-diorama).mp4",
+        "duration": 45
+      }
+    ]
+  },
+  {
+    "id": "desktop-flythrough",
+    "number": 66,
+    "name": "Przelot nad biurkiem",
+    "category": "Materiały i 3D",
+    "description": "Niski przelot między przedmiotami biurka, mocna perspektywa i zmiana punktu ostrości.",
+    "use": "Kulisy pracy, warsztat i droga od szkicu do efektu.",
+    "direction": "Ustaw przedmioty wzdłuż osi ruchu. Przeleć od narzędzia nad kartką do miejsca, w którym pojawia się wynik.",
+    "palette": [
+      "#e7d4ad",
+      "#293945",
+      "#d85a46",
+      "#638a86"
+    ],
+    "source": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/desktop-flythrough/STYLE.md",
+    "demo_url": "https://github.com/lemomo-ai/lemo-opuscar/releases/download/films/desktop-flythrough.mp4",
+    "credits_url": "https://github.com/lemomo-ai/lemo-opuscar/blob/9eb7739a0fca4c6990fe966cb8b87b1930f7193a/styles/desktop-flythrough/demo/CREDITS",
+    "reference_title": "Before the Ding",
+    "reference_frame_seconds": 56.85,
+    "tool": "lemo-opuscar",
+    "format": "16:9",
+    "label": "Lemo Opuscar",
+    "code": "LO66",
+    "key": "lemo-opuscar/desktop-flythrough",
+    "engine": "lemo",
+    "examples": [
+      {
+        "code": "LO66",
+        "url": "https://github.com/dekoder12345/animation-kit-public/releases/download/v1.0.0/LO66-desktop-flythrough.mp4",
+        "name": "LO66 Lemo Opuscar — Przelot nad biurkiem (desktop-flythrough).mp4",
+        "duration": 59.967
+      }
+    ]
+  }
+]
